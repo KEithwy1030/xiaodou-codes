@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "DS4Q8N",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-29T09:52:14+00:00"
+    },
+    {
       "code": "V7L2ND",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1021,5 +1027,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-29T17:51:08+08:00"
+  "updated_at": "2026-11-29T17:56:25+08:00"
 }
