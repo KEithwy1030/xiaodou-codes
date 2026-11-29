@@ -115,6 +115,12 @@
       "found_at": "2026-11-29T18:53:20+08:00"
     },
     {
+      "code": "FRHRX2",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-29T16:14:29+00:00"
+    },
+    {
       "code": "7F9E5Z",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1249,5 +1255,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-29T14:56:03+00:00"
+  "updated_at": "2026-11-29T16:16:07+00:00"
 }
