@@ -1,6 +1,18 @@
 {
   "codes": [
     {
+      "code": "Z34KSM",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-29T10:57:57+00:00"
+    },
+    {
+      "code": "G34ISM",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-29T10:57:17+00:00"
+    },
+    {
       "code": "47Z5E5",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1057,5 +1069,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-29T18:46:01+08:00"
+  "updated_at": "2026-11-29T19:01:01+08:00"
 }
