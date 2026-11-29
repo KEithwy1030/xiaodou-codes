@@ -7,6 +7,12 @@
       "found_at": "2026-11-29T08:32:02+08:00"
     },
     {
+      "code": "NMGBD6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-29T07:08:51+00:00"
+    },
+    {
       "code": "K1SKBL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -937,5 +943,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-29T14:36:29+08:00"
+  "updated_at": "2026-11-29T15:11:19+08:00"
 }
