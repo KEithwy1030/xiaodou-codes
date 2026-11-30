@@ -121,6 +121,12 @@
       "found_at": "2026-11-30T14:50:10+08:00"
     },
     {
+      "code": "HUZ79S",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-30T14:42:23+00:00"
+    },
+    {
       "code": "E6BTSN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1741,5 +1747,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-30T13:50:58+00:00"
+  "updated_at": "2026-11-30T22:46:02+08:00"
 }
