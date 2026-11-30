@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "HVYBD2",
+      "source": "good1uck（X @Steve202333)",
+      "source_url": "https://x.com/Steve202333/status/2127311182587715706",
+      "found_at": "2026-11-30T15:58:04+08:00"
+    },
+    {
       "code": "8V4FZT",
       "source": "good1uck（X @kundocs)",
       "source_url": "https://x.com/kundocs/status/2127309379296977000",
@@ -1567,5 +1573,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-30T08:01:11+00:00"
+  "updated_at": "2026-11-30T08:11:00+00:00"
 }
