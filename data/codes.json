@@ -121,6 +121,12 @@
       "found_at": "2026-11-30T09:14:11+08:00"
     },
     {
+      "code": "C030AC",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-11-30T08:50:26+00:00"
+    },
+    {
       "code": "NN3AH2",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1645,5 +1651,5 @@
       "found_at": "2026-11-24T05:37:00+08:00"
     }
   ],
-  "updated_at": "2026-11-30T08:46:11+00:00"
+  "updated_at": "2026-11-30T08:51:01+00:00"
 }
