@@ -19,10 +19,22 @@
       "found_at": "2026-12-01T08:28:46+08:00"
     },
     {
+      "code": "SUWR4A",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T03:39:06+00:00"
+    },
+    {
       "code": "QQC3QH",
       "source": "good1uck（X @menmer0859)",
       "source_url": "https://x.com/menmer0859/status/2127487585224413656",
       "found_at": "2026-12-01T03:39:01+08:00"
+    },
+    {
+      "code": "N89CCE",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T03:37:54+00:00"
     },
     {
       "code": "6WPASZ",
@@ -1879,5 +1891,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T11:20:58+08:00"
+  "updated_at": "2026-12-01T11:40:56+08:00"
 }
