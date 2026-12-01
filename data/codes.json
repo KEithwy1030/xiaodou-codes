@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "PE2FMV",
+      "source": "good1uck（X @geddy)",
+      "source_url": "https://x.com/geddy/status/2127762718346428591",
+      "found_at": "2026-12-01T21:52:18+08:00"
+    },
+    {
       "code": "7VVY6L",
       "source": "good1uck（X @McdonaldEd6535)",
       "source_url": "https://x.com/McdonaldEd6535/status/2127757526213255588",
@@ -2101,5 +2107,5 @@
       "found_at": "2026-11-24T23:19:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T21:51:01+08:00"
+  "updated_at": "2026-12-01T22:01:21+08:00"
 }
