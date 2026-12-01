@@ -67,6 +67,12 @@
       "found_at": "2026-12-01T11:43:03+08:00"
     },
     {
+      "code": "YU29DN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T10:20:45+00:00"
+    },
+    {
       "code": "TJFUR3",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2041,5 +2047,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T18:16:10+08:00"
+  "updated_at": "2026-12-01T18:21:10+08:00"
 }
