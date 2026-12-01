@@ -67,6 +67,12 @@
       "found_at": "2026-12-01T11:43:03+08:00"
     },
     {
+      "code": "EUC56A",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T10:35:53+00:00"
+    },
+    {
       "code": "NCD6PR",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2071,5 +2077,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T18:26:08+08:00"
+  "updated_at": "2026-12-01T18:36:10+08:00"
 }
