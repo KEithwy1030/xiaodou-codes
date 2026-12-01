@@ -49,6 +49,12 @@
       "found_at": "2026-12-01T14:22:28+08:00"
     },
     {
+      "code": "QJF864",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T13:49:46+00:00"
+    },
+    {
       "code": "M8ND9V",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2095,5 +2101,5 @@
       "found_at": "2026-11-24T23:19:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T21:41:01+08:00"
+  "updated_at": "2026-12-01T21:51:01+08:00"
 }
