@@ -191,6 +191,14 @@
   .filters input { width: 16px; height: 16px; accent-color: var(--blue); }
   .return-note { font-size: 14px; color: var(--ink2); margin: 12px 0 4px; line-height: 1.6; }
   .return-note a { color: var(--blue); }
+  .group-card { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 16px 18px; margin: 16px 0 4px; }
+  .group-card-title { font-size: 17px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+  .group-card-lead { font-size: 15px; color: var(--ink2); margin: 0 0 10px; line-height: 1.6; }
+  .group-card-list { margin: 0 0 12px; padding-left: 20px; font-size: 15px; line-height: 1.7; color: var(--ink); }
+  .group-card-list li { margin-bottom: 4px; }
+  .group-card-price { font-size: 14px; font-weight: 700; color: var(--blue-dark); margin-bottom: 12px; }
+  .group-card-btn { display: inline-block; padding: 10px 22px; border-radius: 10px; font-size: 16px; font-weight: 700; background: var(--blue); color: #fff; }
+  .group-card-btn:hover { background: var(--blue-dark); }
 </style>
 </head>
 <body>
@@ -256,7 +264,17 @@
       <a class="ns-item" href="https://keithwy1030.github.io/baipiao-site/" target="_blank" rel="noopener"><b>免费雷达</b><span>免费试用、免费额度、创业扶持、比赛奖金，每天上新</span><i>→</i></a>
     </div>
     <p class="return-note">都试过了还不行？公开的码几分钟就被领走，新码一直在进，明天再来；<a href="/guides/how-to-enter.html#invalid">码提示无效怎么办 →</a></p>
-    <p class="return-note">不想天天刷站？<a href="/group-buy.html">进群，新码一到群里先说，¥19.9（前 100 人）→</a></p>
+    <div class="group-card">
+      <div class="group-card-title">不想天天刷站？进小豆玩家群</div>
+      <p class="group-card-lead">新码一到，群里先说。群友找到的码、踩过的坑，也在群里先传。</p>
+      <ul class="group-card-list">
+        <li>每天新码汇总，不用自己刷站</li>
+        <li>群友互传找到的码和心得</li>
+        <li>新 AI 玩法、新羊毛群里先说</li>
+      </ul>
+      <div class="group-card-price">¥19.9 一次买断 · 前 100 人 · 满 100 人涨到 ¥29.9</div>
+      <a class="group-card-btn" href="/group-buy.html">进群 →</a>
+    </div>
   </section>
 
   <!-- 广告位预留 1：AdSense 上线后在此处放广告代码，现在先占位防页面跳动 -->
