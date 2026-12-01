@@ -12,6 +12,10 @@
 <meta property="og:image" content="https://www.xiaodouzhinan.com/xiaodou-mascot.jpg">
 <meta property="og:url" content="https://www.xiaodouzhinan.com/">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.xiaodouzhinan.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"小豆指南","url":"https://www.xiaodouzhinan.com/","description":"小豆（豆包旗下 AI 个人助理）邀请码聚合，实时更新的公开邀请码；还有用法攻略、指令模板和更新动态。","inLanguage":"zh-CN"}
+</script>
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
 <script>
@@ -181,6 +185,9 @@
 
   footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
   footer a { color: var(--muted); text-decoration: underline; }
+  .filters { display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--ink2); margin: 10px 0 2px; }
+  .filters label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  .filters input { width: 16px; height: 16px; accent-color: var(--blue); }
 </style>
 </head>
 <body>
@@ -226,10 +233,11 @@
   <!-- 码池 -->
   <section id="codes">
     <h2>最新邀请码</h2>
-    <p class="sec-sub">点一下码就能复制，去小豆 App 里填。公开的码几分钟内就会被领走，看到就尽快填。</p>
-    <div class="warn">⚠️ <b>一个码只能用一次，看到就尽快填。</b>先下载小豆 App（<a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener">App Store 下载</a>；安卓去应用商店搜“小豆”），再填码。豆包 App 里填不了码。</div>
+    <p class="sec-sub">先挑最上面最新鲜的，公开的码几分钟内就会被领走。</p>
+    <div class="warn">⚠️ 先下载小豆 App（<a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener">App Store 下载</a>；安卓去应用商店搜“小豆”），再填码。豆包 App 里填不了码。</div>
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
-    <div id="list"><div class="loading">正在拉取最新码…</div></div>
+    <div class="filters"><label><input type="checkbox" id="freshOnly" onchange="renderCodes()"> 只看 1 小时内新码</label></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="PPRGB3" onclick="copyCode('PPRGB3', this)"><div class="row"><div><span class="code">PPRGB3<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('PPRGB3', this.closest('.card'))">复制</button></div><div class="fresh-line">19 分钟前发现 · 还剩约 47 小时 <span class="tag fresh-new">刚刚到</span></div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="CGVDT6" onclick="copyCode('CGVDT6', this)"><div class="row"><div><span class="code">CGVDT6<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('CGVDT6', this.closest('.card'))">复制</button></div><div class="fresh-line">23 分钟前发现 · 还剩约 47 小时 <span class="tag fresh-new">刚刚到</span></div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="VYUW3C" onclick="copyCode('VYUW3C', this)"><div class="row"><div><span class="code">VYUW3C<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('VYUW3C', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前发现 · 还剩约 46 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="ZY5DVQ" onclick="copyCode('ZY5DVQ', this)"><div class="row"><div><span class="code">ZY5DVQ<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('ZY5DVQ', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前发现 · 还剩约 46 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="LG8XDE" onclick="copyCode('LG8XDE', this)"><div class="row"><div><span class="code">LG8XDE<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('LG8XDE', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前发现 · 还剩约 46 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="K6SDTX" onclick="copyCode('K6SDTX', this)"><div class="row"><div><span class="code">K6SDTX<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('K6SDTX', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前发现 · 还剩约 45 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="CU2G5R" onclick="copyCode('CU2G5R', this)"><div class="row"><div><span class="code">CU2G5R<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('CU2G5R', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前发现 · 还剩约 45 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="H3XXM7" onclick="copyCode('H3XXM7', this)"><div class="row"><div><span class="code">H3XXM7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('H3XXM7', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前发现 · 还剩约 45 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="VQUP6M" onclick="copyCode('VQUP6M', this)"><div class="row"><div><span class="code">VQUP6M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('VQUP6M', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前发现 · 还剩约 44 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><div class="card" data-code="P2RSQS" onclick="copyCode('P2RSQS', this)"><div class="row"><div><span class="code">P2RSQS<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('P2RSQS', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前发现 · 还剩约 44 小时</div><div class="votes" onclick="event.stopPropagation()"><button disabled>👍 能用</button><button disabled>👎 失效</button><span class="count">投票 12 月 4 日恢复</span></div><div class="next-guide" style="display:none">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -301,7 +309,7 @@
   <!-- 模板库预览 -->
   <section id="templates">
     <h2>交代小豆的 100 件事</h2>
-    <p class="sec-sub">小豆最难的不是不会用，是想不到让它干什么。复制就能用，先从这 6 条开始。</p>
+    <p class="sec-sub">小豆最难的不是不会用，是想不到让它干什么。先从这 6 条开始，<a href="/templates.html">看全部 24 条模板 →</a></p>
     <div class="tpl-grid">
       <div class="tpl-card" onclick="copyTpl(this)">
         <p class="tpl-text">“每天早上 9 点，把昨天的行业动态整理成 5 条简报发我。”</p>
@@ -345,7 +353,7 @@
   <section id="share">
     <div class="share">
       <h2>分享我的邀请码</h2>
-      <p>你激活小豆后会得到自己的邀请码，多余的可以贴进来帮下一个人。提交后会直接进码池，别人投“失效”多了会自动灰掉。</p>
+      <p>你激活小豆后会得到自己的邀请码，多余的可以贴进来帮下一个人。提交后会直接进码池，48 小时后过期自动变灰。</p>
       <input id="shareInput" maxlength="6" placeholder="6 位邀请码" autocomplete="off">
       <button onclick="submitCode()">提交进码池</button>
       <div class="msg" id="shareMsg"></div>
@@ -405,18 +413,22 @@ function cardHtml(c) {
     '<div class="fresh-line">' + esc(f.ageText) + ' · ' + esc(f.remainText) +
     (f.isNew && !stale ? ' <span class="tag fresh-new">刚刚到</span>' : '') +
     (stale ? ' <span class="tag stale-tag">可能已过期</span>' : '') + '</div>' +
-    '<div class="info">来源：' + esc(c.source || '未知') + (c.source_url ? ' · <a href="' + esc(c.source_url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">原帖/来源 ↗</a>' : '') + '</div>' +
     '<div class="votes" onclick="event.stopPropagation()">' +
-      '<button ' + (myVote ? 'disabled' : '') + ' onclick="vote(\'' + esc(c.code) + '\', \'up\', this)">👍 能用（' + (c.up || 0) + '）</button>' +
-      '<button ' + (myVote ? 'disabled' : '') + ' onclick="vote(\'' + esc(c.code) + '\', \'down\', this)">👎 失效（' + (c.down || 0) + '）</button>' +
-      '<span class="count">' + (myVote ? '你已投票：' + (myVote === 'up' ? '能用' : '失效') : '用过的人投一票，帮后面的人排雷') + '</span>' +
+      '<button disabled>👍 能用</button>' +
+      '<button disabled>👎 失效</button>' +
+      '<span class="count">投票 12 月 4 日恢复</span>' +
     '</div>' +
-    '<div class="next-guide" style="display:' + (justCopied ? 'block' : 'none') + '">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a></div></div>';
+    '<div class="next-guide" style="display:' + (justCopied ? 'block' : 'none') + '">复制好了 → 下一步：<a href="/guides/how-to-enter.html" onclick="event.stopPropagation()">5 步填码</a> · <a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener" onclick="event.stopPropagation()">没装 App？点这里下载</a></div></div>';
 }
 
 function renderCodes() {
   const list = document.getElementById('list');
-  const fresh = allCodes.filter(c => !c.likely_expired);
+  let fresh = allCodes.filter(c => !c.likely_expired);
+  const freshOnlyEl = document.getElementById('freshOnly');
+  if (freshOnlyEl && freshOnlyEl.checked) {
+    const now = Date.now();
+    fresh = fresh.filter(c => { const t = new Date(c.found_at).getTime(); return t && (now - t) < 3600 * 1000; });
+  }
   const stale = allCodes.filter(c => c.likely_expired);
   if (!allCodes.length) {
     list.innerHTML = '<div class="empty">码池现在是空的。<br>新码一出现就会自动上架，稍后再来刷，或者把你的多余码分享进来。</div>';
@@ -557,7 +569,7 @@ async function submitCode() {
   try {
     const r = await fetch('/api/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code }) });
     const d = await r.json();
-    if (d.ok) { msg.textContent = '已进码池，谢谢！码被人领走后它会自动变灰。'; msg.style.color = '#1F66D1'; input.value = ''; loadCodes(true); }
+    if (d.ok) { msg.textContent = '已进码池，谢谢！48 小时后过期自动变灰。'; msg.style.color = '#1F66D1'; input.value = ''; loadCodes(true); }
     else { msg.textContent = d.error || '提交失败'; msg.style.color = '#C8401F'; }
   } catch (e) { msg.textContent = '网络问题，没提交成功'; msg.style.color = '#C8401F'; }
 }
