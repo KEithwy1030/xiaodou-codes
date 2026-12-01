@@ -49,6 +49,18 @@
       "found_at": "2026-12-01T08:28:46+08:00"
     },
     {
+      "code": "VQUP6M",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T04:15:15+00:00"
+    },
+    {
+      "code": "P2RSQS",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T04:12:52+00:00"
+    },
+    {
       "code": "SUWR4A",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1921,5 +1933,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T12:10:58+08:00"
+  "updated_at": "2026-12-01T12:16:02+08:00"
 }
