@@ -61,6 +61,12 @@
       "found_at": "2026-12-01T08:28:46+08:00"
     },
     {
+      "code": "PPRGB3",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-01T07:04:25+00:00"
+    },
+    {
       "code": "CGVDT6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1975,5 +1981,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T15:01:09+08:00"
+  "updated_at": "2026-12-01T15:06:01+08:00"
 }
