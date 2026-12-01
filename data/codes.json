@@ -1,6 +1,18 @@
 {
   "codes": [
     {
+      "code": "HERMES",
+      "source": "good1uck（X @KhoaMinh88704)",
+      "source_url": "https://x.com/KhoaMinh88704/status/2127609566032695718",
+      "found_at": "2026-12-01T11:43:44+08:00"
+    },
+    {
+      "code": "MDSLHC",
+      "source": "good1uck（X @DeSantaArthur1)",
+      "source_url": "https://x.com/DeSantaArthur1/status/2127609394854838688",
+      "found_at": "2026-12-01T11:43:03+08:00"
+    },
+    {
       "code": "ESJX5V",
       "source": "good1uck（X @zaraxxxra)",
       "source_url": "https://x.com/zaraxxxra/status/2127564045108818423",
@@ -1891,5 +1903,5 @@
       "found_at": "2026-11-24T21:39:00+08:00"
     }
   ],
-  "updated_at": "2026-12-01T11:40:56+08:00"
+  "updated_at": "2026-12-01T11:55:57+08:00"
 }
