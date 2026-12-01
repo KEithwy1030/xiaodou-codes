@@ -92,11 +92,11 @@ module.exports = async (req, res) => {
   for (const c of pool) {
     if (!/^[A-Z0-9]{6}$/.test(c.code)) continue;
     const prev = byCode.get(c.code);
-    if (!prev || (c.found_at && prev.found_at && c.found_at < prev.found_at)) byCode.set(c.code, c);
+    if (!prev || (c.found_at && prev.found_at && new Date(c.found_at).getTime() < new Date(prev.found_at).getTime())) byCode.set(c.code, c);
     else if (!prev) byCode.set(c.code, c);
   }
   const codes = [...byCode.values()]
-    .sort((a, b) => String(b.found_at || '').localeCompare(String(a.found_at || '')))
+    .sort((a, b) => new Date(b.found_at || 0).getTime() - new Date(a.found_at || 0).getTime())
     .slice(0, 100)
     .map(c => {
       const t = c.found_at ? new Date(c.found_at).getTime() : 0;
