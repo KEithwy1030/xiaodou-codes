@@ -312,31 +312,41 @@
       "code": "4AVHK8",
       "source": "Jimeng（B站评论）",
       "source_url": "https://www.bilibili.com/video/BV1Zn11zsESK/?replyId=321855665249",
-      "found_at": "2026-12-01T15:01:29+08:00"
+      "found_at": "2026-12-01T15:01:29+08:00",
+      "expires_at": "2026-12-03T07:00:11+00:00",
+      "expires_exact": true
     },
     {
       "code": "L4UUDL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T14:55:05+00:00"
+      "found_at": "2026-12-01T14:55:05+00:00",
+      "expires_at": "2026-12-01T18:30:45+00:00",
+      "expires_exact": true
     },
     {
       "code": "YWLUN5",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T14:46:57+00:00"
+      "found_at": "2026-12-01T14:46:57+00:00",
+      "expires_at": "2026-12-03T10:52:14+00:00",
+      "expires_exact": true
     },
     {
       "code": "VYUW3C",
       "source": "good1uck（X @David_Apple_)",
       "source_url": "https://x.com/David_Apple_/status/2127649512789590173",
-      "found_at": "2026-12-01T14:22:28+08:00"
+      "found_at": "2026-12-01T14:22:28+08:00",
+      "expires_at": "2026-12-03T05:42:10+00:00",
+      "expires_exact": true
     },
     {
       "code": "QJF864",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T13:49:46+00:00"
+      "found_at": "2026-12-01T13:49:46+00:00",
+      "expires_at": "2026-12-03T13:41:48+00:00",
+      "expires_exact": true
     },
     {
       "code": "M8ND9V",
@@ -2277,5 +2287,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T18:26:27+08:00"
+  "updated_at": "2026-12-02T18:31:32+08:00"
 }
