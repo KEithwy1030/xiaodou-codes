@@ -105,6 +105,30 @@
       "expires_exact": true
     },
     {
+      "code": "ZGWFZL",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1100418-1",
+      "found_at": "2026-12-02T08:13:26+00:00",
+      "expires_at": "2026-12-04T08:15:27+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "Y97N7N",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1100418-1",
+      "found_at": "2026-12-02T08:13:26+00:00",
+      "expires_at": "2026-12-04T08:16:46+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "NSD3SY",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1100418-1",
+      "found_at": "2026-12-02T08:13:26+00:00",
+      "expires_at": "2026-12-04T08:18:58+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2Q5EME",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -664,13 +688,17 @@
       "code": "BBEGH7",
       "source": "Keenable 搜索",
       "source_url": "https://nodeseek.com/post-1096455-1",
-      "found_at": "2026-12-01T03:21:05+00:00"
+      "found_at": "2026-12-01T03:21:05+00:00",
+      "expires_at": "2026-12-02T09:56:11+00:00",
+      "expires_exact": true
     },
     {
       "code": "6WPASZ",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T03:18:41+00:00"
+      "found_at": "2026-12-01T03:18:41+00:00",
+      "expires_at": "2026-12-03T02:24:27+00:00",
+      "expires_exact": true
     },
     {
       "code": "UMXUQ8",
@@ -2359,5 +2387,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T19:11:33+08:00"
+  "updated_at": "2026-12-02T19:16:34+08:00"
 }
