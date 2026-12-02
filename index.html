@@ -104,7 +104,7 @@
   .ns-item i { font-style: normal; color: var(--blue); font-weight: 800; }
 
   /* ---- 通用区块 ---- */
-  h2 { font-size: 23px; margin: 18px 0 4px; border-top: 1px solid var(--line); padding-top: 12px; }
+  h2 { font-size: 23px; margin: 12px 0 4px; border-top: 1px solid var(--line); padding-top: 8px; }
   .sec-sub { font-size: 14px; color: var(--ink2); margin: 0 0 8px; }
   .warn { background: var(--warn-bg); border: 1px solid var(--warn-line); border-left: 4px solid var(--vermillion); color: #7A4A21; border-radius: var(--radius); padding: 12px 14px; font-size: 15px; line-height: 1.6; margin: 16px 0; }
   .warn b { color: var(--vermillion); }
@@ -116,10 +116,10 @@
   .card { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); cursor: pointer; }
   .card.stale { opacity: .55; }
   .card.copied { border-color: var(--blue); border-width: 2px; padding: 11px 13px; box-shadow: 0 0 0 3px var(--blue-soft); }
-  .code { font-size: 28px; font-weight: 800; letter-spacing: 4px; cursor: pointer; color: var(--blue); }
-  .code small { display: block; font-size: 12px; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-top: 2px; }
+  .code { font-size: 28px; font-weight: 800; letter-spacing: 4px; cursor: pointer; color: var(--blue); line-height: 1.2; }
+  .code small { display: inline; font-size: 12px; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-left: 8px; }
   .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-  .copy-btn { flex: none; border: none; background: var(--blue); color: #fff; border-radius: 10px; padding: 12px 20px; min-height: 44px; font-size: 16px; font-weight: 700; cursor: pointer; }
+  .copy-btn { flex: none; border: none; background: var(--blue); color: #fff; border-radius: 10px; padding: 9px 20px; min-height: 44px; font-size: 16px; font-weight: 700; cursor: pointer; }
   .copy-btn:hover { background: var(--blue-dark); }
   .copy-btn.done { background: var(--blue-dark); }
   .fresh-line { font-size: 14px; color: var(--ink2); margin-top: 6px; line-height: 1.6; }
@@ -149,7 +149,7 @@
 
   /* ---- 攻略单行列表（一篇一行：标题 + 一句话用处） ---- */
   .guide-list { display: flex; flex-direction: column; }
-  .guide-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 8px 2px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+  .guide-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 6px 2px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
   .guide-row:first-child { border-top: none; }
   a.guide-row:hover b { color: var(--blue); }
   .guide-row b { color: var(--ink); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
