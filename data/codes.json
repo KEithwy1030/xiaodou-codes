@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "KYGEW6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T01:26:32+00:00"
+    },
+    {
       "code": "QP2M9L",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2161,5 +2167,5 @@
       "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T09:25:58+08:00"
+  "updated_at": "2026-12-02T09:31:24+08:00"
 }
