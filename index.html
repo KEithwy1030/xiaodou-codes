@@ -211,6 +211,7 @@
   @media (min-width: 1024px) {
     .bar, .wrap { max-width: 1160px; }
     .layout { display: flex; gap: 28px; align-items: flex-start; }
+    .main-col { flex: 1; min-width: 0; }
     #codes { flex: 1; min-width: 0; }
     #more { width: 360px; flex: none; position: sticky; top: 70px; }
     /* 群那行在 360 宽里叠起来：标题一行、好处换行不截断、进群做成按钮 */
@@ -240,6 +241,9 @@
 
 <div class="wrap">
 
+  <!-- 码池 -->
+  <div class="layout">
+  <div class="main-col">
   <!-- Hero -->
   <div class="hero">
     <div class="hero-top">
@@ -249,9 +253,6 @@
     <div class="pool-big"><span class="num" id="heroCount">100</span><span class="lbl">个邀请码在池子里<br>一个码只能用一次，48 小时过期</span></div>
     <div class="hero-meta">池子里 <b id="freshPool">100</b> 个码 · 今天新增 <b id="freshToday">6</b> 个 · 最新 1 个 <b id="freshNewest">1 小时前</b>到</div>
   </div>
-
-  <!-- 码池 -->
-  <div class="layout">
   <section id="codes">
     <h2>最新邀请码</h2>
     <div class="warn">⚠️ 先下好<a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener">小豆 App</a>再填码（安卓去应用商店搜“小豆”），豆包 App 里填不了。</div>
@@ -263,6 +264,7 @@
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
   </section>
+  </div>
 
   <!-- 拿到码之后：把一次领码变成一次多看一页 -->
   <!-- 除了码，还有这些：渐进披露——每组先露头一行，其余点“更多”原地展开 -->
