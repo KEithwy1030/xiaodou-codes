@@ -31,6 +31,12 @@
       "found_at": "2026-12-02T02:42:58+00:00"
     },
     {
+      "code": "CDHGV9",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1099365-1",
+      "found_at": "2026-12-02T02:11:37+00:00"
+    },
+    {
       "code": "KYGEW6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -247,6 +253,12 @@
       "found_at": "2026-12-01T11:11:54+00:00"
     },
     {
+      "code": "5KV3P3",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1097812-1",
+      "found_at": "2026-12-01T10:44:50+00:00"
+    },
+    {
       "code": "EUC56A",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -361,6 +373,12 @@
       "found_at": "2026-12-01T06:19:16+00:00"
     },
     {
+      "code": "9698LD",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1096854-1",
+      "found_at": "2026-12-01T05:45:22+00:00"
+    },
+    {
       "code": "K6SDTX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -403,10 +421,22 @@
       "found_at": "2026-12-01T03:37:54+00:00"
     },
     {
+      "code": "BBEGH7",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1096455-1",
+      "found_at": "2026-12-01T03:21:05+00:00"
+    },
+    {
       "code": "6WPASZ",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-01T03:18:41+00:00"
+    },
+    {
+      "code": "UMXUQ8",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1096262-1",
+      "found_at": "2026-12-01T02:24:36+00:00"
     },
     {
       "code": "ND3UCR",
@@ -2095,5 +2125,5 @@
       "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T13:02:46+08:00"
+  "updated_at": "2026-12-02T13:16:01+08:00"
 }
