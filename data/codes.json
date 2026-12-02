@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "G9SXN6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T10:16:33+00:00",
+      "expires_at": "2026-12-02T09:47:51+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "S32XUB",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T10:16:33+00:00",
+      "expires_at": "2026-12-04T09:44:29+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "UUMB2G",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -238,13 +254,17 @@
       "code": "53EM4N",
       "source": "good1uck（X @d515399)",
       "source_url": "https://x.com/d515399/status/2127702198385836034",
-      "found_at": "2026-12-01T17:51:49+08:00"
+      "found_at": "2026-12-01T17:51:49+08:00",
+      "expires_at": "2026-12-03T08:29:32+00:00",
+      "expires_exact": true
     },
     {
       "code": "NESH2N",
       "source": "good1uck（X @miaodouo)",
       "source_url": "https://x.com/miaodouo/status/2127697842815057962",
-      "found_at": "2026-12-01T17:34:31+08:00"
+      "found_at": "2026-12-01T17:34:31+08:00",
+      "expires_at": "2026-12-03T03:04:37+00:00",
+      "expires_exact": true
     },
     {
       "code": "FGUGV1",
@@ -2251,5 +2271,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T18:16:26+08:00"
+  "updated_at": "2026-12-02T18:21:29+08:00"
 }
