@@ -259,7 +259,7 @@
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月5日 02:13</div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：约12月5日</div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 13:56</div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月5日 02:13</div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：约12月5日</div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 13:56</div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -419,7 +419,7 @@ function cardHtml(c) {
   const f = freshness(c);
   const justCopied = c.code === lastCopiedCode;
   return '<div class="card' + (stale ? ' stale' : '') + (justCopied ? ' copied' : '') + '" data-code="' + esc(c.code) + '" onclick="copyCode(\'' + esc(c.code) + '\', this)">' +
-    '<div class="row"><div><span class="code">' + esc(c.code) + '<small>' + (justCopied ? '已复制，去小豆 App 里填' : '点一下复制') + '</small></span></div>' +
+    '<div class="row"><div><span class="code">' + esc(c.code) + '</span></div>' +
     '<button class="copy-btn' + (justCopied ? ' done' : '') + '" onclick="event.stopPropagation(); copyCode(\'' + esc(c.code) + '\', this.closest(\'.card\'))">' + (justCopied ? '已复制 ✓' : '复制') + '</button></div>' +
     '<div class="fresh-line">' + esc(f.ageText) + ' · ' + esc(f.expiryText) +
     (f.isNew && !stale ? ' <span class="tag fresh-new">刚刚到</span>' : '') +
@@ -521,21 +521,17 @@ async function loadCodes(force) {
 function copyCode(code, cardEl) {
   if (!cardEl || !cardEl.querySelector) return;
   const btn = cardEl.querySelector('.copy-btn');
-  const hint = cardEl.querySelector('.code small');
   const done = () => {
     // 清掉上一张卡的已复制状态（新复制一张，旧的就恢复）
     const prev = document.querySelector('.card.copied');
     if (prev && prev !== cardEl) {
       prev.classList.remove('copied');
       const pb = prev.querySelector('.copy-btn');
-      const ph = prev.querySelector('.code small');
       if (pb) { pb.textContent = '复制'; pb.classList.remove('done'); }
-      if (ph) ph.textContent = '点一下复制';
     }
     lastCopiedCode = code;
     cardEl.classList.add('copied');
     if (btn) { btn.textContent = '已复制 ✓'; btn.classList.add('done'); }
-    if (hint) hint.textContent = '已复制，去小豆 App 里填';
     // 下一步固定在码池顶部，一直留着，直到再复制下一张
     const bar = document.getElementById('copyNextBar');
     if (bar) {
