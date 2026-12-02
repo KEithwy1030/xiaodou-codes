@@ -155,6 +155,22 @@
   .guide-row b { color: var(--ink); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .guide-row span { flex: none; color: var(--muted); font-size: 13px; white-space: nowrap; }
 
+  /* ---- 除了码，还有这些（渐进披露：每组先露头一行） ---- */
+  .guide-row i { font-style: normal; color: var(--blue); font-weight: 800; flex: none; }
+  a.guide-row.group-row { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 10px 12px; margin: 6px 0 2px; }
+  a.guide-row.group-row b { flex: none; overflow: visible; }
+  a.guide-row.group-row span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  #more #faq, #more #guides { border-top: 1px solid var(--line); }
+  .more-details { border-top: 1px solid var(--line); }
+  .more-details > summary { list-style: none; cursor: pointer; }
+  .more-details > summary::-webkit-details-marker { display: none; }
+  .more-details > summary::marker { display: none; }
+  .more-details .chev { display: inline-block; transition: transform .15s; }
+  .more-details[open] .chev { transform: rotate(180deg); }
+  .more-details .faq-item { padding: 6px 0 6px 2px; }
+  .more-details .faq-date { font-size: 13px; color: var(--muted); padding: 6px 2px 2px; }
+  .more-details .share { margin: 8px 0 2px; }
+
   /* ---- 分享 ---- */
   .share { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin: 18px 0; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); }
   .share h2 { margin-top: 0; border-top: none; padding-top: 0; }
@@ -228,69 +244,67 @@
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月5日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月4日 13:56 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="UJX9PN" onclick="copyCode('UJX9PN', this)"><div class="row"><div><span class="code">UJX9PN<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('UJX9PN', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：12月4日 20:53 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="ISJS3A" onclick="copyCode('ISJS3A', this)"><div class="row"><div><span class="code">ISJS3A<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('ISJS3A', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：约12月4日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="2PJU6F" onclick="copyCode('2PJU6F', this)"><div class="row"><div><span class="code">2PJU6F<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('2PJU6F', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：12月4日 20:43 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月5日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月4日 13:56 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="UJX9PN" onclick="copyCode('UJX9PN', this)"><div class="row"><div><span class="code">UJX9PN<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('UJX9PN', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：12月4日 20:53 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="ISJS3A" onclick="copyCode('ISJS3A', this)"><div class="row"><div><span class="code">ISJS3A<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('ISJS3A', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：约12月4日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="2PJU6F" onclick="copyCode('2PJU6F', this)"><div class="row"><div><span class="code">2PJU6F<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('2PJU6F', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 20:43 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
   </section>
 
   <!-- 拿到码之后：把一次领码变成一次多看一页 -->
-  <section class="after-codes">
-    <h2>拿到码，小豆能帮你干这些</h2>
-    <div class="next-steps">
-      <a class="ns-item" href="/templates.html"><b>① 打电话订位</b><span>问餐厅今晚 7 点有没有位</span><i>→</i></a>
-      <a class="ns-item" href="/templates.html"><b>② 盯着降价</b><span>耳机降到 1500 以下通知我</span><i>→</i></a>
-      <a class="ns-item" href="/guides/how-to-enter.html"><b>③ 码怎么输入？</b><span>登录后 5 步，照着做</span><i>→</i></a>
-      <a class="ns-item" href="https://keithwy1030.github.io/baipiao-site/" target="_blank" rel="noopener"><b>免费雷达</b><span>免费试用、额度、奖金每天上新</span><i>→</i></a>
-      <a class="ns-item" href="/guides/how-to-enter.html#invalid"><b>没抢到码？</b><span>新码一直在进，明天再来</span><i>→</i></a>
-    </div>
-    <div class="group-card">
-      <div class="group-card-title">不想天天刷站？进小豆玩家群</div>
-      <p class="group-card-lead">新码一到群里先说，每天汇总，不用刷站。</p>
-      <a class="group-card-btn" href="/group-buy.html">进群 ¥19.9 一次买断 →</a>
-    </div>
-    <div class="faq" id="faq">
-      <div class="faq-title">常见问题（<span id="faqUpdated">2026 年 12 月 3 日</span>更新）</div>
-      <div class="faq-item">
-        <div class="faq-q">小豆邀请码在哪领？</div>
-        <div class="faq-a">首页码池免费领，今天已新增 <span id="faqTodayNew">5</span> 个。</div>
+  <!-- 除了码，还有这些：渐进披露——每组先露头一行，其余点“更多”原地展开 -->
+  <section id="more">
+    <h2>除了码，还有这些</h2>
+    <div class="guide-list">
+      <a class="guide-row group-row" href="/group-buy.html"><b>小豆玩家群 ¥19.9 一次买断</b><span>每天新码汇总、群友互传码</span><i>进群 →</i></a>
+      <a class="guide-row" href="/templates.html"><b>打电话订位</b><span>问餐厅今晚 7 点有没有位</span><i>→</i></a>
+      <a class="guide-row" href="/templates.html"><b>盯着降价</b><span>耳机降到 1500 以下通知我</span><i>→</i></a>
+      <a class="guide-row" href="/guides/how-to-enter.html#invalid"><b>没抢到？</b><span>新码一直在进，明天再来</span><i>→</i></a>
+      <a class="guide-row" href="https://keithwy1030.github.io/baipiao-site/" target="_blank" rel="noopener"><b>免费雷达</b><span>免费试用、额度、奖金每天上新</span><i>→</i></a>
+      <div id="faq">
+        <a class="guide-row" href="/guides/how-to-enter.html#invalid"><b>码提示无效怎么办</b><span>失效了回本站等新码</span><i>→</i></a>
+        <details class="more-details">
+          <summary class="guide-row"><b>更多问题</b><span>还有 2 条</span><i class="chev">▾</i></summary>
+          <div class="faq-item">
+            <div class="faq-q">小豆邀请码在哪领？</div>
+            <div class="faq-a">首页码池免费领，今天已新增 <span id="faqTodayNew">5</span> 个。</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">小豆邀请码怎么用？</div>
+            <div class="faq-a">复制码 → App 登录页点“我有邀请码”粘贴。</div>
+          </div>
+          <div class="faq-date">更新于 <span id="faqUpdated">2026 年 12 月 3 日</span></div>
+        </details>
       </div>
-      <div class="faq-item">
-        <div class="faq-q">小豆邀请码怎么用？</div>
-        <div class="faq-a">复制码 → App 登录页点“我有邀请码”粘贴。</div>
+      <div id="guides">
+        <a class="guide-row" href="/guides/how-to-enter.html"><b>小豆邀请码怎么输入？</b><span>登录后 5 步</span><i>→</i></a>
+        <a class="guide-row" href="/guides/dont-pay-for-codes.html"><b>别花钱买小豆邀请码</b><span>闲鱼 80 元是坑</span><i>→</i></a>
+        <details class="more-details">
+          <summary class="guide-row"><b>更多攻略</b><span>还有 5 篇</span><i class="chev">▾</i></summary>
+          <a class="guide-row" href="/guides/xiaodou-vs-doubao.html"><b>小豆和豆包到底差在哪？</b><span>一张表说清</span><i>→</i></a>
+          <a class="guide-row" href="/guides/xiaodou-20-things.html"><b>小豆能帮你做的 20 件事</b><span>每件一句话</span><i>→</i></a>
+          <a class="guide-row" href="/guides/xiaodou-500-yuan.html"><b>小豆 500 元/月值不值？</b><span>68 元档到顶</span><i>→</i></a>
+          <a class="guide-row" href="/guides/no-code-path.html"><b>不用邀请码，也能进小豆？</b><span>三条路</span><i>→</i></a>
+          <a class="guide-row" href="/guides/xiaodou-hands-on.html"><b>实测小豆</b><span>3 处翻车 2 处惊喜</span><i>→</i></a>
+        </details>
       </div>
-      <div class="faq-item">
-        <div class="faq-q">小豆邀请码失效了怎么办？</div>
-        <div class="faq-a">失效了回本站等新码，明天再来。</div>
-      </div>
+      <a class="guide-row" id="templates" href="/templates.html"><b>交代小豆的 24 件事</b><span>想不到让它干什么</span><i>→</i></a>
+      <details class="more-details" id="share">
+        <summary class="guide-row"><b>分享我的邀请码</b><span>帮下一个人</span><i class="chev">▾</i></summary>
+        <div class="share">
+          <p>你激活小豆后会得到自己的邀请码，多余的可以贴进来帮下一个人。提交后会直接进码池，48 小时后过期自动变灰。</p>
+          <input id="shareInput" maxlength="6" placeholder="6 位邀请码" autocomplete="off">
+          <button onclick="submitCode()">提交进码池</button>
+          <div class="msg" id="shareMsg"></div>
+        </div>
+      </details>
     </div>
   </section>
 
   <!-- 广告位预留 1：AdSense 上线后在此处放广告代码，现在先占位防页面跳动 -->
   <div class="ad-slot" data-ad-slot="home-after-codes"></div>
 
-  <!-- 攻略 -->
-  <section id="guides">
-    <h2>攻略</h2>
-    <div class="guide-list">
-      <a class="guide-row" href="/guides/how-to-enter.html"><b>小豆邀请码怎么输入？</b><span>登录后 5 步</span></a>
-      <a class="guide-row" href="/guides/xiaodou-vs-doubao.html"><b>小豆和豆包到底差在哪？</b><span>一张表说清</span></a>
-      <a class="guide-row" href="/guides/xiaodou-20-things.html"><b>小豆能帮你做的 20 件事</b><span>每件一句话</span></a>
-      <a class="guide-row" href="/guides/xiaodou-500-yuan.html"><b>小豆 500 元/月值不值？</b><span>68 元档到顶</span></a>
-      <a class="guide-row" href="/guides/no-code-path.html"><b>不用邀请码，也能进小豆？</b><span>三条路</span></a>
-      <a class="guide-row" href="/guides/dont-pay-for-codes.html"><b>别花钱买小豆邀请码</b><span>闲鱼 80 元是坑</span></a>
-      <a class="guide-row" href="/guides/xiaodou-hands-on.html"><b>实测小豆</b><span>3 处翻车 2 处惊喜</span></a>
-    </div>
-  </section>
-
   <!-- 广告位预留 2：AdSense 上线后在此处放广告代码，现在先占位防页面跳动 -->
   <div class="ad-slot" data-ad-slot="home-after-guides"></div>
-
-  <!-- 模板库预览 -->
-  <section id="templates">
-    <h2>交代小豆的 24 件事</h2>
-    <p class="sec-sub">想不到让它干什么？<a href="/templates.html">看全部 24 条模板 →</a></p>
-  </section>
 
   <!-- 更新动态已从首页拿掉（2026-12-03 压短），内容保留在此处，需要时恢复：
   <section id="updates">
@@ -304,16 +318,6 @@
   </section>
   -->
 
-  <!-- 分享我的码 -->
-  <section id="share">
-    <div class="share">
-      <h2>分享我的邀请码</h2>
-      <p>你激活小豆后会得到自己的邀请码，多余的可以贴进来帮下一个人。提交后会直接进码池，48 小时后过期自动变灰。</p>
-      <input id="shareInput" maxlength="6" placeholder="6 位邀请码" autocomplete="off">
-      <button onclick="submitCode()">提交进码池</button>
-      <div class="msg" id="shareMsg"></div>
-    </div>
-  </section>
 
   <footer>
     小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系。<br>
