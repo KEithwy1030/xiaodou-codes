@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "2PJU6F",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T13:12:52+00:00",
+      "expires_at": "2026-12-04T12:43:50+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "8XBMYX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2469,5 +2477,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T20:16:08+08:00"
+  "updated_at": "2026-12-02T21:16:24+08:00"
 }
