@@ -25,6 +25,12 @@
       "found_at": "2026-12-02T08:34:10+08:00"
     },
     {
+      "code": "2Q5EME",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T07:18:17+00:00"
+    },
+    {
       "code": "KB7M2W",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2155,5 +2161,5 @@
       "found_at": "2026-11-25T17:35:18+08:00"
     }
   ],
-  "updated_at": "2026-12-02T15:01:17+08:00"
+  "updated_at": "2026-12-02T15:21:14+08:00"
 }
