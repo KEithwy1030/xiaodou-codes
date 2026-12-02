@@ -33,6 +33,14 @@
       "expires_exact": true
     },
     {
+      "code": "KJTS72",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T18:16:24+00:00",
+      "expires_at": "2026-12-04T18:13:24+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "TV026M",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2531,5 +2539,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-03T01:15:53+08:00"
+  "updated_at": "2026-12-03T02:21:12+08:00"
 }
