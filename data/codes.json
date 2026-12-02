@@ -469,6 +469,18 @@
       "found_at": "2026-12-01T02:24:36+00:00"
     },
     {
+      "code": "YK6HDM",
+      "source": "Keenable 搜索",
+      "source_url": "https://alibagua.com/xiaodou",
+      "found_at": "2026-12-01T02:24:05+00:00"
+    },
+    {
+      "code": "INVITE",
+      "source": "Keenable 搜索",
+      "source_url": "https://alibagua.com/xiaodou",
+      "found_at": "2026-12-01T02:24:05+00:00"
+    },
+    {
       "code": "ND3UCR",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2141,13 +2153,7 @@
       "source": "good1uck（X @ai_bange)",
       "source_url": "https://x.com/ai_bange/status/2125523712892178879",
       "found_at": "2026-11-25T17:35:18+08:00"
-    },
-    {
-      "code": "BAUVAL",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T14:31:14+08:00"
+  "updated_at": "2026-12-02T15:01:17+08:00"
 }
