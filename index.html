@@ -259,7 +259,7 @@
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月5日 02:13 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：约12月5日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 13:56 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月5日 02:13</div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：约12月5日</div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 13:56</div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -404,14 +404,6 @@ function expiryText(c) {
   return '过期：约' + p.m + '月' + p.day + '日';
 }
 
-// 来源：行内一段，跟新鲜度写在同一行（卡片只有两行：码一行、信息一行）
-function sourceInline(c) {
-  const label = esc(c.source || '公开渠道');
-  const url = (c.source_url || '').trim();
-  if (/^https?:\/\//.test(url)) return '来源：<a href="' + esc(url) + '" target="_blank" rel="nofollow noopener" onclick="event.stopPropagation()">' + label + '</a>';
-  return '来源：' + label;
-}
-
 // 新鲜度：发现于多久前、几点过期（过期 = 官方接口查到的精确时间，或发现时间 + 48 小时估算）
 function freshness(c) {
   const t = new Date(c.found_at).getTime();
@@ -432,7 +424,7 @@ function cardHtml(c) {
     '<div class="fresh-line">' + esc(f.ageText) + ' · ' + esc(f.expiryText) +
     (f.isNew && !stale ? ' <span class="tag fresh-new">刚刚到</span>' : '') +
     (stale ? ' <span class="tag stale-tag">可能已过期</span>' : '') +
-    ' · ' + sourceInline(c) + '</div></div>';
+    '</div></div>';
 }
 
 function renderCodes() {
