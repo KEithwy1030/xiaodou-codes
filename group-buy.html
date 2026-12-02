@@ -51,6 +51,7 @@
   .back { display: inline-block; margin: 20px 0 0; font-size: 14px; }
   h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 6px; }
   .lead { font-size: 16px; color: var(--ink2); margin: 0 0 18px; }
+  .tg-note { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 10px 14px; font-size: 15px; margin: 0 0 18px; }
   .price { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 18px; text-align: center; margin: 18px 0; }
   .price .now { font-size: 40px; font-weight: 800; color: var(--blue); line-height: 1.1; }
   .price .now small { font-size: 16px; color: var(--ink2); font-weight: 400; }
@@ -94,10 +95,11 @@
 <div class="wrap">
   <a class="back" href="/">← 回首页领码</a>
   <h1>小豆玩家群</h1>
+  <p class="tg-note">这是 Telegram 群，进群要装 Telegram。</p>
   <p class="lead">新码一到，群里先说。群友找到的码、踩过的坑，也在群里先传。不用天天刷站等。</p>
 
   <ul class="get-list">
-    <li><b>每天新码汇总：</b>监控抓到的当日新码，管理员每天贴进群里，不用自己刷站。</li>
+    <li><b>每天新码汇总：</b>监控抓到的当日新码，管理员每天贴进群里，不用自己刷站。<span id="todayNew"></span></li>
     <li><b>群友互传：</b>群友找到的码、用法心得，在群里先传。</li>
     <li><b>新玩法先说：</b>新的 AI 玩法、新羊毛，群里先说。</li>
   </ul>
@@ -118,7 +120,7 @@
   <p style="font-size:14px;color:var(--ink2);margin:0 0 18px;">人越多越贵，早进便宜。价格按进群顺序算，满 100 人自动涨到下一档。</p>
 
   <div class="pay">
-    <a class="btn-pay" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">立即付款 ¥19.9，进群</a>
+    <a class="btn-pay" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">付 ¥19.9，进 Telegram 群</a>
     <p class="pay-note">点付款会跳到 Dodo 收银台，支持微信、支付宝，付完自动回到本站入群页。结账页默认显示美元，记得切到 CNY 按 ¥19.9 付。</p>
   </div>
 
@@ -139,6 +141,26 @@
     <a href="/privacy.html">隐私政策</a>
   </footer>
 </div>
+
+<script>
+(function () {
+  var el = document.getElementById('todayNew');
+  if (!el) return;
+  fetch('/api/codes', { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var codes = (d && d.codes) || [];
+      var today = new Date().toDateString();
+      var n = 0;
+      for (var i = 0; i < codes.length; i++) {
+        var f = codes[i] && codes[i].found_at;
+        if (f && new Date(f).toDateString() === today) n++;
+      }
+      el.textContent = '今天已新增 ' + n + ' 个新码。';
+    })
+    .catch(function () { /* 取不到就不显示数字 */ });
+})();
+</script>
 
 </body>
 </html>
