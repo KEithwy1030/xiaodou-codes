@@ -25,6 +25,12 @@
       "found_at": "2026-12-02T08:34:10+08:00"
     },
     {
+      "code": "JRBXJ1",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T05:38:34+00:00"
+    },
+    {
       "code": "8MB72L",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2125,5 +2131,5 @@
       "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T13:16:01+08:00"
+  "updated_at": "2026-12-02T13:41:31+08:00"
 }
