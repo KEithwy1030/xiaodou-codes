@@ -12,16 +12,16 @@
 更新日期：2026-12-02（北京时间）。以下 10 个码是本站码池里最新鲜的 10 个，全部在 48 小时有效期内。过期时间优先用小豆官方接口查到的精确时间（标“官方接口确认”），查不到的按本站发现时间 +48 小时估算（标“估算”，码的实际发放时间可能更早，过期只会更早不会更晚）。注意：一个码只能用一次，公开的码几分钟内就可能被领走，列表只保证码在有效期内，不保证还没被领走。先到先得，失效了等新码。
 
 <!-- LLMS-CODES-START -->
+- UJX9PN — 过期 2026-12-04 20:53（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- ISJS3A — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
+- 2PJU6F — 过期 2026-12-04 20:43（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- 8XBMYX — 过期 2026-12-04 14:26（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- ABC123 — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
+- CRWW6N — 过期 2026-12-04 18:45（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- 3BM73M — 过期 2026-12-04 18:15（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- S32XUB — 过期 2026-12-04 17:44（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- UUMB2G — 过期 2026-12-04 13:16（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 - Y7Q8J7 — 过期 2026-12-04 16:53（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- S7U5QC — 过期 2026-12-04 11:54（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- RUS4CJ — 过期 2026-12-04 11:09（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- 443EE5 — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- U5PZMV — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- L4GN3Q — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- 2Q5EME — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- KB7M2W — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- B4Z5QA — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
-- W9EMGQ — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
 <!-- LLMS-CODES-END -->
 
 ## 常见问题去哪看
