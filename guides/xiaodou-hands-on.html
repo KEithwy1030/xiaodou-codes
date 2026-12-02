@@ -71,6 +71,9 @@
   nav { display: flex; gap: 14px; font-size: 14px; }
   nav a { color: var(--ink2); }
   nav a:hover { color: var(--blue); }
+  @media (max-width: 520px) {
+    nav a.opt { display: none; }
+  }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 40px; }
   .back { display: inline-block; margin: 20px 0 0; font-size: 14px; }
   article h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 6px; }
@@ -110,8 +113,8 @@
     <nav>
       <a href="/#codes">邀请码</a>
       <a href="/#guides">攻略</a>
-      <a href="/#templates">模板</a>
-      <a href="/#updates">更新</a>
+      <a class="opt" href="/#templates">模板</a>
+      <a class="opt" href="/#updates">更新</a>
     </nav>
   </div>
 </header>
@@ -170,7 +173,7 @@
     <p>实测来源：奇点研究社《个人智能体第一场硬仗打响》（2026 年 11 月 30 日，代打电话、高德打车、盯价、抖音购物实测）；字母 AI《实测豆包小豆》（2026 年 11 月 26 日）；歸藏的 AI 工具箱（2026 年 11 月 25 日，抖音收藏整理、代打电话问排队、日程同步）。未证实的说法（比如一个码能邀几人）本文没写。</p>
 
     <div class="cta">
-      <p>还没进小豆？去首页拿最新刚出现的码，48 小时过期，看到就尽快填。</p>
+      <p id="poolLive"><a href="/#codes">回码池看看 →</a></p>
       <a class="btn" href="/#codes">回码池领码 ↓</a>
     </div>
 
@@ -185,5 +188,25 @@
     <a href="/privacy.html">隐私政策</a>
   </footer>
 </div>
+<script>
+(function () {
+  var el = document.getElementById('poolLive');
+  if (!el) return;
+  function ago(iso) {
+    var t = new Date(iso).getTime();
+    if (!t) return '';
+    var s = Math.floor((Date.now() - t) / 1000);
+    if (s < 60) return '刚刚';
+    if (s < 3600) return Math.floor(s / 60) + ' 分钟前';
+    if (s < 86400) return Math.floor(s / 3600) + ' 小时前';
+    return Math.floor(s / 86400) + ' 天前';
+  }
+  fetch('/api/codes').then(function (r) { return r.json(); }).then(function (d) {
+    var codes = (d && d.codes) || [];
+    if (!codes.length || !codes[0] || !codes[0].found_at) return;
+    el.innerHTML = '站上现在有 ' + codes.length + ' 个码能领，最新 1 个 ' + ago(codes[0].found_at) + '到，<a href="/#codes">回码池看看 →</a>';
+  }).catch(function () {});
+})();
+</script>
 </body>
 </html>
