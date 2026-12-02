@@ -1,0 +1,30 @@
+# 小豆指南 — 允许 AI 爬虫与搜索引擎抓取本站
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.xiaodouzhinan.com/sitemap.xml
+# AI 助手专用说明：https://www.xiaodouzhinan.com/llms.txt
