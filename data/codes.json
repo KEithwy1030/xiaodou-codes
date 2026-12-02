@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "UUMB2G",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T10:05:11+00:00",
+      "expires_at": "2026-12-04T05:16:07+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "N5LVKX",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/N5LVKX",
@@ -136,13 +144,17 @@
       "code": "CDHGV9",
       "source": "Keenable 搜索",
       "source_url": "https://nodeseek.com/post-1099365-1",
-      "found_at": "2026-12-02T02:11:37+00:00"
+      "found_at": "2026-12-02T02:11:37+00:00",
+      "expires_at": "2026-12-03T04:15:51+00:00",
+      "expires_exact": true
     },
     {
       "code": "KYGEW6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:26:32+00:00"
+      "found_at": "2026-12-02T01:26:32+00:00",
+      "expires_at": "2026-12-03T14:27:22+00:00",
+      "expires_exact": true
     },
     {
       "code": "QP2M9L",
@@ -2221,5 +2233,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T18:01:29+08:00"
+  "updated_at": "2026-12-02T18:06:38+08:00"
 }
