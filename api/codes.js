@@ -34,6 +34,7 @@ module.exports = async (req, res) => {
       source_url: c.source_url || null,
       found_at: c.found_at || c.created_at || null,
       expires_at: c.expires_at || null,
+      expires_exact: !!c.expires_exact,
       up: 0, down: 0,
     }));
   } catch (e) { ghError = String(e && e.message || e); }
@@ -100,7 +101,9 @@ module.exports = async (req, res) => {
     .slice(0, 100)
     .map(c => {
       const t = c.found_at ? new Date(c.found_at).getTime() : 0;
-      const likely_expired = !!t && (now - t > 48 * 3600 * 1000);
+      const expT = (c.expires_at && c.expires_exact) ? new Date(c.expires_at).getTime() : 0;
+      // 精确过期时间优先（官方接口查到的）；没有才按发现时间 +48 小时估算
+      const likely_expired = expT ? (now > expT) : (!!t && (now - t > 48 * 3600 * 1000));
       return { ...c, likely_expired };
     });
 
