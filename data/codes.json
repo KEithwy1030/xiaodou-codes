@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "EKM2C7",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T15:15:26+00:00",
+      "expires_at": "2026-12-04T05:56:34+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "UJX9PN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2491,5 +2499,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T22:26:04+08:00"
+  "updated_at": "2026-12-02T23:16:13+08:00"
 }
