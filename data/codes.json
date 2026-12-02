@@ -160,19 +160,25 @@
       "code": "QP2M9L",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:25:41+00:00"
+      "found_at": "2026-12-02T01:25:41+00:00",
+      "expires_at": "2026-12-03T12:47:37+00:00",
+      "expires_exact": true
     },
     {
       "code": "NH3CGR",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:25:09+00:00"
+      "found_at": "2026-12-02T01:25:09+00:00",
+      "expires_at": "2026-12-03T16:20:18+00:00",
+      "expires_exact": true
     },
     {
       "code": "DH8Q3Y",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:24:45+00:00"
+      "found_at": "2026-12-02T01:24:45+00:00",
+      "expires_at": "2026-12-03T19:47:33+00:00",
+      "expires_exact": true
     },
     {
       "code": "4588FC",
@@ -184,7 +190,9 @@
       "code": "RDMA7Z",
       "source": "good1uck（X @Muelsyse201)",
       "source_url": "https://x.com/Muelsyse201/status/2127777310376108203",
-      "found_at": "2026-12-01T22:50:17+08:00"
+      "found_at": "2026-12-01T22:50:17+08:00",
+      "expires_at": "2026-12-03T14:48:02+00:00",
+      "expires_exact": true
     },
     {
       "code": "PE2FMV",
@@ -2233,5 +2241,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T18:06:38+08:00"
+  "updated_at": "2026-12-02T18:11:40+08:00"
 }
