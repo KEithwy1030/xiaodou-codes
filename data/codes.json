@@ -508,31 +508,41 @@
       "code": "2EVDC3",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T09:24:28+00:00"
+      "found_at": "2026-12-01T09:24:28+00:00",
+      "expires_at": "2026-12-01T12:55:38+00:00",
+      "expires_exact": true
     },
     {
       "code": "MUXM6G",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T09:15:01+00:00"
+      "found_at": "2026-12-01T09:15:01+00:00",
+      "expires_at": "2026-12-03T08:44:31+00:00",
+      "expires_exact": true
     },
     {
       "code": "ESJX5V",
       "source": "good1uck（X @zaraxxxra)",
       "source_url": "https://x.com/zaraxxxra/status/2127564045108818423",
-      "found_at": "2026-12-01T08:42:51+08:00"
+      "found_at": "2026-12-01T08:42:51+08:00",
+      "expires_at": "2026-12-02T07:29:19+00:00",
+      "expires_exact": true
     },
     {
       "code": "KCQU6J",
       "source": "good1uck（X @shension)",
       "source_url": "https://x.com/shension/status/2127560839591063783",
-      "found_at": "2026-12-01T08:30:06+08:00"
+      "found_at": "2026-12-01T08:30:06+08:00",
+      "expires_at": "2026-12-02T10:00:45+00:00",
+      "expires_exact": true
     },
     {
       "code": "8A9GKS",
       "source": "good1uck（X @tangchen1232)",
       "source_url": "https://x.com/tangchen1232/status/2127560502280949934",
-      "found_at": "2026-12-01T08:28:46+08:00"
+      "found_at": "2026-12-01T08:28:46+08:00",
+      "expires_at": "2026-12-03T00:18:44+00:00",
+      "expires_exact": true
     },
     {
       "code": "JJH2LM",
@@ -2323,5 +2333,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T18:51:35+08:00"
+  "updated_at": "2026-12-02T18:56:23+08:00"
 }
