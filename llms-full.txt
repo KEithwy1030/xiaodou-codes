@@ -15,6 +15,8 @@
 - KJTS72 — 过期 2026-12-05 02:13（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 - TV026M — 约 2026-12-05 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
 - EKM2C7 — 过期 2026-12-04 13:56（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- UJX9PN — 过期 2026-12-04 20:53（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- ISJS3A — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
 <!-- LLMS-CODES-END -->
 
 ## 常见问题去哪看
