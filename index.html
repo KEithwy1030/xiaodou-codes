@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>小豆邀请码今日最新（12月3日更新）| 小豆指南</title>
-<meta name="description" content="小豆指南：今日新增 5 条小豆邀请码，最新 1 个 1 小时前到；点码复制，去小豆 App 里填。">
+<meta name="description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 1 小时前到；点码复制，去小豆 App 里填。">
 <link rel="icon" href="/xiaodou-mascot.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="小豆邀请码今日最新（12月3日更新）| 小豆指南">
-<meta property="og:description" content="小豆指南：今日新增 5 条小豆邀请码，最新 1 个 1 小时前到；点码复制，去小豆 App 里填。">
+<meta property="og:description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 1 小时前到；点码复制，去小豆 App 里填。">
 <meta property="og:image" content="https://www.xiaodouzhinan.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
@@ -206,6 +206,19 @@
   .group-card-lead { font-size: 15px; color: var(--ink2); margin: 0 0 10px; line-height: 1.6; }
   .group-card-btn { display: inline-block; padding: 10px 22px; border-radius: 10px; font-size: 16px; font-weight: 700; background: var(--blue); color: #fff; }
   .group-card-btn:hover { background: var(--blue-dark); }
+
+  /* ---- 网页版两栏（≥1024 宽才生效，手机不动） ---- */
+  @media (min-width: 1024px) {
+    .bar, .wrap { max-width: 1160px; }
+    .layout { display: flex; gap: 28px; align-items: flex-start; }
+    #codes { flex: 1; min-width: 0; }
+    #more { width: 360px; flex: none; position: sticky; top: 70px; }
+    /* 群那行在 360 宽里叠起来：标题一行、好处换行不截断、进群做成按钮 */
+    a.guide-row.group-row { display: block; padding: 16px; }
+    a.guide-row.group-row b { display: block; margin-bottom: 6px; }
+    a.guide-row.group-row span { display: block; white-space: normal; overflow: visible; text-overflow: clip; margin-bottom: 10px; }
+    a.guide-row.group-row i { display: inline-block; background: var(--blue); color: #fff; border-radius: 10px; padding: 9px 20px; font-size: 15px; }
+  }
 </style>
 </head>
 <body>
@@ -234,17 +247,18 @@
       <h1>最新小豆邀请码，<em>点一下就能复制。</em></h1>
     </div>
     <div class="pool-big"><span class="num" id="heroCount">100</span><span class="lbl">个邀请码在池子里<br>一个码只能用一次，48 小时过期</span></div>
-    <div class="hero-meta">池子里 <b id="freshPool">100</b> 个码 · 今天新增 <b id="freshToday">5</b> 个 · 最新 1 个 <b id="freshNewest">1 小时前</b>到</div>
+    <div class="hero-meta">池子里 <b id="freshPool">100</b> 个码 · 今天新增 <b id="freshToday">6</b> 个 · 最新 1 个 <b id="freshNewest">1 小时前</b>到</div>
   </div>
 
   <!-- 码池 -->
+  <div class="layout">
   <section id="codes">
     <h2>最新邀请码</h2>
     <div class="warn">⚠️ 先下好<a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener">小豆 App</a>再填码（安卓去应用商店搜“小豆”），豆包 App 里填不了。</div>
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月5日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：12月4日 13:56 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="UJX9PN" onclick="copyCode('UJX9PN', this)"><div class="row"><div><span class="code">UJX9PN<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('UJX9PN', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：12月4日 20:53 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="ISJS3A" onclick="copyCode('ISJS3A', this)"><div class="row"><div><span class="code">ISJS3A<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('ISJS3A', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：约12月4日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="2PJU6F" onclick="copyCode('2PJU6F', this)"><div class="row"><div><span class="code">2PJU6F<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('2PJU6F', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 20:43 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：12月5日 02:13 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：约12月5日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：12月4日 13:56 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="UJX9PN" onclick="copyCode('UJX9PN', this)"><div class="row"><div><span class="code">UJX9PN<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('UJX9PN', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：12月4日 20:53 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><div class="card" data-code="ISJS3A" onclick="copyCode('ISJS3A', this)"><div class="row"><div><span class="code">ISJS3A<small>点一下复制</small></span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('ISJS3A', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：约12月4日 · 来源：<a href="https://xiaodou.pro/" target="_blank" rel="nofollow noopener">xiaodou.pro</a></div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -266,7 +280,7 @@
           <summary class="guide-row"><b>更多问题</b><span>还有 2 条</span><i class="chev">▾</i></summary>
           <div class="faq-item">
             <div class="faq-q">小豆邀请码在哪领？</div>
-            <div class="faq-a">首页码池免费领，今天已新增 <span id="faqTodayNew">5</span> 个。</div>
+            <div class="faq-a">首页码池免费领，今天已新增 <span id="faqTodayNew">6</span> 个。</div>
           </div>
           <div class="faq-item">
             <div class="faq-q">小豆邀请码怎么用？</div>
@@ -299,6 +313,7 @@
       </details>
     </div>
   </section>
+  </div>
 
   <!-- 广告位预留 1：AdSense 上线后在此处放广告代码，现在先占位防页面跳动 -->
   <div class="ad-slot" data-ad-slot="home-after-codes"></div>
