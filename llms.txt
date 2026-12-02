@@ -18,10 +18,10 @@
 - ISJS3A — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
 - 2PJU6F — 过期 2026-12-04 20:43（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 - 8XBMYX — 过期 2026-12-04 14:26（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- ABC123 — 约 2026-12-04 过期（北京时间，估算），来源：xiaodou.pro https://xiaodou.pro/
 - CRWW6N — 过期 2026-12-04 18:45（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 - 3BM73M — 过期 2026-12-04 18:15（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 - S32XUB — 过期 2026-12-04 17:44（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- UUMB2G — 过期 2026-12-04 13:16（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
 <!-- LLMS-CODES-END -->
 
 ## 常见问题去哪看
