@@ -1,0 +1,44 @@
+# 小豆指南 — 小豆邀请码聚合站
+
+> 小豆邀请码聚合站，免费。汇总全网公开的小豆邀请码，点一下码就能复制，去小豆 App 里填。码 48 小时过期，一个码只能用一次。
+> 本站是非官方站，与小豆、豆包官方无关。
+
+## 小豆是什么
+
+小豆是豆包旗下的 AI 个人助理 App（App Store id 6815582077），2026 年 11 月 24 日开启邀请制公测。能帮你打电话订位、盯着东西降价、叫车、提醒、做每日简报。进门要邀请码：6 位字母数字，单次使用，48 小时过期。
+
+## 当前最新邀请码
+
+更新日期：2026-12-02（北京时间）。以下 10 个码是本站码池里最新鲜的 10 个，全部在 48 小时有效期内。过期时间按本站发现时间 +48 小时估算（码的实际发放时间可能更早，过期只会更早不会更晚）。注意：一个码只能用一次，公开的码几分钟内就可能被领走，列表只保证码在有效期内，不保证还没被领走。先到先得，失效了等新码。
+
+<!-- LLMS-CODES-START -->
+- 2Q5EME — 未过期，约 2026-12-04 15:18 过期（北京时间）
+- KB7M2W — 未过期，约 2026-12-04 14:28 过期（北京时间）
+- B4Z5QA — 未过期，约 2026-12-04 14:17 过期（北京时间）
+- W9EMGQ — 未过期，约 2026-12-04 14:16 过期（北京时间）
+- RHYQ29 — 未过期，约 2026-12-04 14:15 过期（北京时间）
+- JRBXJ1 — 未过期，约 2026-12-04 13:38 过期（北京时间）
+- 8MB72L — 未过期，约 2026-12-04 10:42 过期（北京时间）
+- CDHGV9 — 未过期，约 2026-12-04 10:11 过期（北京时间）
+- N5LVKX — 未过期，约 2026-12-04 09:50 过期（北京时间）
+- WALS3G — 未过期，约 2026-12-04 09:50 过期（北京时间）
+<!-- LLMS-CODES-END -->
+
+## 常见问题去哪看
+
+- 小豆邀请码在哪领？→ 首页码池：https://www.xiaodouzhinan.com/#codes
+- 小豆邀请码怎么用？→ https://www.xiaodouzhinan.com/guides/how-to-enter.html
+- 小豆邀请码失效了怎么办？→ 首页问答块：https://www.xiaodouzhinan.com/#faq
+
+## 本站页面
+
+- 首页（码池）：https://www.xiaodouzhinan.com/
+- 小豆邀请码怎么输入？登录后 5 步：https://www.xiaodouzhinan.com/guides/how-to-enter.html
+- 小豆和豆包到底差在哪？一张表说清：https://www.xiaodouzhinan.com/guides/xiaodou-vs-doubao.html
+- 小豆能帮你做的 20 件事：盯降价、代打电话、催团购券：https://www.xiaodouzhinan.com/guides/xiaodou-20-things.html
+- 小豆 500 元/月值不值？先看你是不是这 4 种人：https://www.xiaodouzhinan.com/guides/xiaodou-500-yuan.html
+- 实测小豆：订餐厅、盯降价、叫车，3 处翻车 2 处惊喜：https://www.xiaodouzhinan.com/guides/xiaodou-hands-on.html
+- 不用邀请码，也能进小豆？三条路：https://www.xiaodouzhinan.com/guides/no-code-path.html
+- 别花钱买小豆邀请码：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes.html
+- 指令模板库（24 条）：https://www.xiaodouzhinan.com/templates.html
+- 小豆玩家群（付费群购买页）：https://www.xiaodouzhinan.com/group-buy.html
