@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>小豆邀请码今日最新（12月3日更新）| 小豆指南</title>
-<meta name="description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 3 小时前到；点码复制，去小豆 App 里填。">
+<meta name="description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 4 小时前到；点码复制，去小豆 App 里填。">
 <link rel="icon" href="/xiaodou-mascot.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="小豆邀请码今日最新（12月3日更新）| 小豆指南">
-<meta property="og:description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 3 小时前到；点码复制，去小豆 App 里填。">
+<meta property="og:description" content="小豆指南：今日新增 6 条小豆邀请码，最新 1 个 4 小时前到；点码复制，去小豆 App 里填。">
 <meta property="og:image" content="https://www.xiaodouzhinan.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
@@ -95,28 +95,32 @@
     .hero-meta { margin-top: 10px; }
   }
 
-  /* ---- 试试手气（拉杆翻码：只揭示池子里已有的码，不新发码、不改成功率） ---- */
-  .luck { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin: 16px 0 4px; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); }
-  .luck-lever { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; cursor: pointer; padding: 2px 4px; }
-  .luck-lever:disabled { opacity: .55; cursor: default; }
-  .lever-track { position: relative; width: 10px; height: 52px; background: var(--line); border-radius: 5px; }
-  .lever-knob { position: absolute; left: 50%; top: 0; width: 26px; height: 26px; margin-left: -13px; border-radius: 50%; background: var(--blue); box-shadow: 0 2px 6px rgba(46,124,246,.4); animation: leverBob 2.4s ease-in-out infinite; }
-  .luck-lever.pulling .lever-knob { animation: leverPull .45s cubic-bezier(.3,1.4,.5,1); }
-  @keyframes leverBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
-  @keyframes leverPull { 0% { transform: translateY(0); } 35% { transform: translateY(26px); } 100% { transform: translateY(0); } }
-  .lever-label { font-size: 12px; color: var(--ink2); font-weight: 700; }
-  .luck-main { flex: 1; min-width: 0; }
-  .luck-display { font-size: 26px; font-weight: 800; letter-spacing: 4px; color: var(--muted); line-height: 1.2; white-space: nowrap; overflow: hidden; }
-  .luck-display.hit { color: var(--blue); }
-  .luck-display.miss { color: var(--vermillion); letter-spacing: 2px; font-size: 24px; }
-  .luck-sub { font-size: 13px; color: var(--ink2); margin-top: 2px; }
-  .luck-sub a { color: var(--blue); }
-  .luck-copy { flex: none; padding: 10px 16px; border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer; border: none; background: var(--blue); color: #fff; }
-  .luck-copy.done { background: var(--ink2); }
+  /* ---- 翻牌：点一下翻个码（只揭示池子里已有的码，不新发码、不改成功率） ---- */
+  .flip { perspective: 800px; margin: 16px 0 4px; animation: flipFloat 2.4s ease-in-out infinite; }
+  @keyframes flipFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  .flip-inner { position: relative; min-height: 124px; transform-style: preserve-3d; transition: transform .6s cubic-bezier(.3,1.2,.4,1); }
+  .flip.flipped .flip-inner { transform: rotateY(180deg); }
+  .flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: var(--radius); display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
+  .flip-front { background: var(--card); border: 1px solid var(--line); cursor: pointer; width: 100%; text-align: left; font: inherit; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); }
+  .flip-q { flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--blue-soft); color: var(--blue); font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .flip-front-text { display: flex; flex-direction: column; min-width: 0; }
+  .flip-title { font-size: 19px; font-weight: 800; color: var(--ink); }
+  .flip-hint { font-size: 13px; color: var(--ink2); margin-top: 2px; }
+  .flip-back { background: var(--blue-card); border: 1px solid var(--blue-card-line); transform: rotateY(180deg); }
+  .flip-back-main { flex: 1; min-width: 0; }
+  .flip-code { font-size: 26px; font-weight: 800; letter-spacing: 4px; color: var(--muted); line-height: 1.2; white-space: nowrap; overflow: hidden; }
+  .flip-code.hit { color: var(--blue); }
+  .flip-code.miss { color: var(--vermillion); letter-spacing: 2px; font-size: 24px; }
+  .flip-sub { font-size: 13px; color: var(--ink2); margin-top: 2px; }
+  .flip-sub a { color: var(--blue); }
+  .flip-back-btns { flex: none; display: flex; flex-direction: column; gap: 8px; }
+  .flip-copy { padding: 10px 16px; border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer; border: none; background: var(--blue); color: #fff; }
+  .flip-copy.done { background: var(--ink2); }
+  .flip-again { padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer; background: #fff; color: var(--blue); border: 1.5px solid var(--blue); }
   @media (max-width: 520px) {
-    .luck-display { font-size: 22px; letter-spacing: 3px; }
-    .luck-display.miss { font-size: 20px; }
-    .lever-track { height: 44px; }
+    .flip-code { font-size: 22px; letter-spacing: 3px; }
+    .flip-code.miss { font-size: 20px; }
+    .flip-q { width: 44px; height: 44px; font-size: 26px; }
   }
 
   /* ---- 拿码之后（首屏攻略入口） ---- */
@@ -275,17 +279,24 @@
       <h1>最新小豆邀请码，<em>点一下就能复制。</em></h1>
     </div>
     <div class="pool-big"><span class="num" id="heroCount">100</span><span class="lbl">个邀请码在池子里<br>一个码只能用一次，48 小时过期</span></div>
-    <div class="hero-meta">池子里 <b id="freshPool">100</b> 个码 · 今天新增 <b id="freshToday">6</b> 个 · 最新 1 个 <b id="freshNewest">3 小时前</b>到</div>
-    <div class="luck" id="luckBox">
-      <button class="luck-lever" id="luckLever" type="button" aria-label="拉一下，翻个码">
-        <span class="lever-track"><span class="lever-knob"></span></span>
-        <span class="lever-label">拉一下</span>
-      </button>
-      <div class="luck-main">
-        <div class="luck-display" id="luckDisplay">？？？？？？</div>
-        <div class="luck-sub" id="luckSub">拉一下，看看今天手气</div>
+    <div class="hero-meta">池子里 <b id="freshPool">100</b> 个码 · 今天新增 <b id="freshToday">6</b> 个 · 最新 1 个 <b id="freshNewest">4 小时前</b>到</div>
+    <div class="flip" id="flipBox">
+      <div class="flip-inner" id="flipInner">
+        <button class="flip-face flip-front" id="flipFront" type="button">
+          <span class="flip-q">？</span>
+          <span class="flip-front-text"><span class="flip-title">翻个码</span><span class="flip-hint">点一下，看看今天手气</span></span>
+        </button>
+        <div class="flip-face flip-back" id="flipBack">
+          <div class="flip-back-main">
+            <div class="flip-code" id="flipCode">？？？？？？</div>
+            <div class="flip-sub" id="flipSub">翻个码，看看今天手气</div>
+          </div>
+          <div class="flip-back-btns">
+            <button class="flip-copy" id="flipCopy" type="button" style="display:none">复制</button>
+            <button class="flip-again" id="flipAgain" type="button">再翻一张</button>
+          </div>
+        </div>
       </div>
-      <button class="luck-copy" id="luckCopy" type="button" style="display:none">复制</button>
     </div>
   </div>
   <section id="codes">
@@ -294,7 +305,7 @@
     <div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button><span style="margin-left:8px">每 30 秒自动刷新</span></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">3 小时前 · 过期：12月5日 02:13</div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：约12月5日</div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">6 小时前 · 过期：12月4日 13:56</div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="KJTS72" onclick="copyCode('KJTS72', this)"><div class="row"><div><span class="code">KJTS72</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('KJTS72', this.closest('.card'))">复制</button></div><div class="fresh-line">4 小时前 · 过期：12月5日 02:13</div></div><div class="card" data-code="TV026M" onclick="copyCode('TV026M', this)"><div class="row"><div><span class="code">TV026M</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('TV026M', this.closest('.card'))">复制</button></div><div class="fresh-line">5 小时前 · 过期：约12月5日</div></div><div class="card" data-code="EKM2C7" onclick="copyCode('EKM2C7', this)"><div class="row"><div><span class="code">EKM2C7</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('EKM2C7', this.closest('.card'))">复制</button></div><div class="fresh-line">7 小时前 · 过期：12月4日 13:56</div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -579,65 +590,77 @@ function copyCode(code, cardEl) {
   else { const t = document.createElement('textarea'); t.value = code; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) { fail(); } document.body.removeChild(t); }
 }
 
-/* ---- 试试手气：拉杆翻码（只揭示池子里已有的码，不新发码、不改成功率） ---- */
-let luckBusy = false;
-let luckCode = '';
-function luckFresh() {
+/* ---- 翻牌：点一下翻个码（只揭示池子里已有的码，不新发码、不改成功率） ---- */
+let flipBusy = false;
+let flipCode = '';
+function flipFresh() {
   return allCodes.filter(c => !c.likely_expired);
 }
-function luckRandomCode() {
+function flipRandomCode() {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   let s = '';
   for (let i = 0; i < 6; i++) s += chars[Math.floor(Math.random() * chars.length)];
   return s;
 }
-function luckPull() {
-  if (luckBusy) return;
-  luckBusy = true;
-  const lever = document.getElementById('luckLever');
-  const disp = document.getElementById('luckDisplay');
-  const sub = document.getElementById('luckSub');
-  const copyBtn = document.getElementById('luckCopy');
-  if (!lever || !disp || !sub || !copyBtn) { luckBusy = false; return; }
-  lever.disabled = true;
+function flipDo() {
+  if (flipBusy) return;
+  flipBusy = true;
+  const box = document.getElementById('flipBox');
+  const codeEl = document.getElementById('flipCode');
+  const subEl = document.getElementById('flipSub');
+  const copyBtn = document.getElementById('flipCopy');
+  if (!box || !codeEl || !subEl || !copyBtn) { flipBusy = false; return; }
   copyBtn.style.display = 'none';
   copyBtn.textContent = '复制';
   copyBtn.classList.remove('done');
-  disp.classList.remove('hit', 'miss');
-  sub.textContent = '正在翻…';
-  lever.classList.remove('pulling');
-  void lever.offsetWidth;
-  lever.classList.add('pulling');
-  setTimeout(() => lever.classList.remove('pulling'), 500);
-  const fresh = luckFresh();
+  codeEl.classList.remove('hit', 'miss');
+  subEl.textContent = '正在翻…';
+  const fresh = flipFresh();
   const target = fresh.length ? fresh[Math.floor(Math.random() * fresh.length)] : null;
+  box.classList.add('flipped');
   let ticks = 0;
   const iv = setInterval(() => {
     ticks++;
-    disp.textContent = luckRandomCode();
-    if (ticks >= 14) {
+    codeEl.textContent = flipRandomCode();
+    if (ticks >= 12) {
       clearInterval(iv);
       if (target) {
-        luckCode = target.code;
-        disp.textContent = target.code;
-        disp.classList.add('hit');
-        sub.textContent = '池子里最新的码，复制要快';
+        flipCode = target.code;
+        codeEl.textContent = target.code;
+        codeEl.classList.add('hit');
+        subEl.textContent = '池子里最新的码，复制要快';
         copyBtn.style.display = '';
       } else {
-        luckCode = '';
-        disp.textContent = '没抢到';
-        disp.classList.add('miss');
-        sub.innerHTML = '明天早上 9 点再来，或者<a href="#more">先看看攻略</a>';
+        flipCode = '';
+        codeEl.textContent = '没抢到';
+        codeEl.classList.add('miss');
+        subEl.innerHTML = '明天早上 9 点再来，或者<a href="#more">先看看攻略</a>';
       }
-      lever.disabled = false;
-      luckBusy = false;
+      flipBusy = false;
     }
   }, 60);
 }
-function luckCopy() {
-  if (!luckCode) return;
-  const code = luckCode;
-  const btn = document.getElementById('luckCopy');
+function flipBack() {
+  if (flipBusy) return;
+  flipBusy = true;
+  const box = document.getElementById('flipBox');
+  if (!box) { flipBusy = false; return; }
+  box.classList.remove('flipped');
+  flipCode = '';
+  setTimeout(() => {
+    const codeEl = document.getElementById('flipCode');
+    const subEl = document.getElementById('flipSub');
+    const copyBtn = document.getElementById('flipCopy');
+    if (codeEl) { codeEl.textContent = '？？？？？？'; codeEl.classList.remove('hit', 'miss'); }
+    if (subEl) subEl.textContent = '翻个码，看看今天手气';
+    if (copyBtn) { copyBtn.style.display = 'none'; copyBtn.textContent = '复制'; copyBtn.classList.remove('done'); }
+    flipBusy = false;
+  }, 650);
+}
+function flipCopy() {
+  if (!flipCode) return;
+  const code = flipCode;
+  const btn = document.getElementById('flipCopy');
   const done = () => {
     if (btn) { btn.textContent = '已复制 ✓'; btn.classList.add('done'); }
     const bar = document.getElementById('copyNextBar');
@@ -650,8 +673,9 @@ function luckCopy() {
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(code).then(done).catch(fail); }
   else { const t = document.createElement('textarea'); t.value = code; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) { fail(); } document.body.removeChild(t); }
 }
-document.getElementById('luckLever').addEventListener('click', luckPull);
-document.getElementById('luckCopy').addEventListener('click', luckCopy);
+document.getElementById('flipFront').addEventListener('click', flipDo);
+document.getElementById('flipAgain').addEventListener('click', flipBack);
+document.getElementById('flipCopy').addEventListener('click', flipCopy);
 
 function copyTpl(el) {
   const text = el.querySelector('.tpl-text').textContent.replace(/[“”]/g, '').trim();
