@@ -856,31 +856,41 @@
       "code": "EDF3LH",
       "source": "good1uck（X @ADOUBE3)",
       "source_url": "https://x.com/ADOUBE3/status/2127397783795818649",
-      "found_at": "2026-11-30T21:42:11+08:00"
+      "found_at": "2026-11-30T21:42:11+08:00",
+      "expires_at": "2026-12-01T02:52:31+00:00",
+      "expires_exact": true
     },
     {
       "code": "TYFTC8",
       "source": "good1uck（X @yanlin_du88744)",
       "source_url": "https://x.com/yanlin_du88744/status/2127396767629262855",
-      "found_at": "2026-11-30T21:38:09+08:00"
+      "found_at": "2026-11-30T21:38:09+08:00",
+      "expires_at": "2026-11-30T14:27:40+00:00",
+      "expires_exact": true
     },
     {
       "code": "HHTKDD",
       "source": "good1uck（X @yu20341365)",
       "source_url": "https://x.com/yu20341365/status/2127393161156977095",
-      "found_at": "2026-11-30T21:23:49+08:00"
+      "found_at": "2026-11-30T21:23:49+08:00",
+      "expires_at": "2026-12-02T13:21:04+00:00",
+      "expires_exact": true
     },
     {
       "code": "QT82XK",
       "source": "good1uck（X @wolaikanxia)",
       "source_url": "https://x.com/wolaikanxia/status/2127387202938339600",
-      "found_at": "2026-11-30T21:00:08+08:00"
+      "found_at": "2026-11-30T21:00:08+08:00",
+      "expires_at": "2026-12-01T00:18:43+00:00",
+      "expires_exact": true
     },
     {
       "code": "9H4DQF",
       "source": "good1uck（X @micj49872454)",
       "source_url": "https://x.com/micj49872454/status/2127384887082787141",
-      "found_at": "2026-11-30T20:50:56+08:00"
+      "found_at": "2026-11-30T20:50:56+08:00",
+      "expires_at": "2026-12-02T12:47:57+00:00",
+      "expires_exact": true
     },
     {
       "code": "GNABPT",
@@ -2437,5 +2447,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-02T19:36:15+08:00"
+  "updated_at": "2026-12-02T19:41:07+08:00"
 }
