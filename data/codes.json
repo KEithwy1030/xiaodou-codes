@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "8MB72L",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T02:42:58+00:00"
+    },
+    {
       "code": "KYGEW6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2155,17 +2161,11 @@
       "found_at": "2026-11-25T11:24:30+08:00"
     },
     {
-      "code": "7YZ0NK",
-      "source": "Threads @jitianmoyu",
-      "source_url": "https://www.threads.com/@jitianmoyu/post/DgJezSJGVFC",
-      "found_at": "2026-11-25T10:41:00+08:00"
-    },
-    {
       "code": "BAUVAL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T09:31:24+08:00"
+  "updated_at": "2026-12-02T10:45:59+08:00"
 }
