@@ -25,6 +25,12 @@
       "found_at": "2026-12-02T08:34:10+08:00"
     },
     {
+      "code": "RHYQ29",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-02T06:15:55+00:00"
+    },
+    {
       "code": "JRBXJ1",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2119,17 +2125,11 @@
       "found_at": "2026-11-25T17:35:18+08:00"
     },
     {
-      "code": "T3CODE",
-      "source": "good1uck（X @wtf_heroes)",
-      "source_url": "https://x.com/wtf_heroes/status/2125467910504398852",
-      "found_at": "2026-11-25T13:53:33+08:00"
-    },
-    {
       "code": "BAUVAL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-25T07:00:37+00:00"
     }
   ],
-  "updated_at": "2026-12-02T13:41:31+08:00"
+  "updated_at": "2026-12-02T14:16:14+08:00"
 }
