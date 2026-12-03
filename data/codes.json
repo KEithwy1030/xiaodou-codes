@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "5N9LU9",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T12:39:17+00:00",
+      "expires_at": "2026-12-03T14:39:11+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "3TXX22",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2551,17 +2559,11 @@
       "found_at": "2026-11-26T21:00:42+08:00"
     },
     {
-      "code": "DHSELK",
-      "source": "good1uck（X @apdwfi)",
-      "source_url": "https://x.com/apdwfi/status/2125916687035924548",
-      "found_at": "2026-11-26T19:36:50+08:00"
-    },
-    {
       "code": "JXUD5H",
       "source": "Grok 搜 X（@goshgosh666）",
       "source_url": "https://x.com/goshgosh666",
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-03T11:21:06+00:00"
+  "updated_at": "2026-12-03T12:41:10+00:00"
 }
