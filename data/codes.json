@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "43HVZL",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/43HVZL",
+      "found_at": "2026-12-04T07:41:50+08:00",
+      "expires_at": "2026-12-05T22:54:54+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "RVMRJP",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/RVMRJP",
@@ -2573,13 +2581,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-27T02:29:59+00:00"
-    },
-    {
-      "code": "XE67HD",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-26T23:10:21+00:00"
     }
   ],
-  "updated_at": "2026-12-04T06:51:00+08:00"
+  "updated_at": "2026-12-04T07:46:05+08:00"
 }
