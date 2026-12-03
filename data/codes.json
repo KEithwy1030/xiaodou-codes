@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "WX7GYR",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1104715-1",
+      "found_at": "2026-12-03T17:30:35+00:00",
+      "expires_at": "2026-12-05T17:28:49+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "JBK6ZN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2543,12 +2551,6 @@
       "found_at": "2026-11-27T02:29:59+00:00"
     },
     {
-      "code": "5BGSRR",
-      "source": "linux.sb（Keenable 搜索发现）",
-      "source_url": "https://linux.sb/topic/35717",
-      "found_at": "2026-11-27T01:22:38+08:00"
-    },
-    {
       "code": "XE67HD",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2567,5 +2569,5 @@
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-04T00:56:09+08:00"
+  "updated_at": "2026-12-04T01:46:19+08:00"
 }
