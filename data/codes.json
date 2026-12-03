@@ -61,6 +61,22 @@
       "expires_exact": true
     },
     {
+      "code": "HRDVCU",
+      "source": "X @Jia30094Zhang（Keenable 搜索）",
+      "source_url": "https://x.com/Jia30094Zhang/status/2128326852909617642",
+      "found_at": "2026-12-03T03:13:58+00:00",
+      "expires_at": "2026-12-05T03:10:37+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "G6HFE6",
+      "source": "X @Jia30094Zhang（Keenable 搜索）",
+      "source_url": "https://x.com/Jia30094Zhang/status/2128326852909617642",
+      "found_at": "2026-12-03T03:13:58+00:00",
+      "expires_at": "2026-12-05T04:06:47+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CM4J9D",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/CM4J9D",
@@ -2533,18 +2549,6 @@
       "found_at": "2026-11-27T01:22:38+08:00"
     },
     {
-      "code": "DUIADY",
-      "source": "good1uck（X @Mobiustuan)",
-      "source_url": "https://x.com/Mobiustuan/status/2125987562166927816",
-      "found_at": "2026-11-27T00:18:28+08:00"
-    },
-    {
-      "code": "CZ4V50",
-      "source": "good1uck（X @LEO_CHEN_X)",
-      "source_url": "https://x.com/LEO_CHEN_X/status/2125977982632186085",
-      "found_at": "2026-11-26T23:40:24+08:00"
-    },
-    {
       "code": "XE67HD",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2563,5 +2567,5 @@
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-03T23:21:08+08:00"
+  "updated_at": "2026-12-04T00:56:09+08:00"
 }
