@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "JBK6ZN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T15:17:06+00:00",
+      "expires_at": "2026-12-05T14:02:04+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CU39BX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2543,12 +2551,6 @@
       "found_at": "2026-11-26T23:10:21+00:00"
     },
     {
-      "code": "AU9YGR",
-      "source": "X @Sourcetoys（Grok 转述）",
-      "source_url": "https://x.com/Sourcetoys/status/2125968048243007607",
-      "found_at": "2026-11-26T23:00:00+08:00"
-    },
-    {
       "code": "CZ4V55",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2561,5 +2563,5 @@
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-03T22:26:24+08:00"
+  "updated_at": "2026-12-03T23:21:08+08:00"
 }
