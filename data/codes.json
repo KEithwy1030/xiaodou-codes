@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "CU39BX",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T14:22:11+00:00"
+    },
+    {
       "code": "M4FWSA",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2549,23 +2555,11 @@
       "found_at": "2026-11-26T22:44:45+00:00"
     },
     {
-      "code": "4WUP3P",
-      "source": "X @iDPaul1980（Grok 转述）",
-      "source_url": "https://x.com/iDPaul1980/status/2125943074677461495",
-      "found_at": "2026-11-26T21:21:00+08:00"
-    },
-    {
-      "code": "TT7NHY",
-      "source": "X @iDPaul1980（Grok 转述）",
-      "source_url": "https://x.com/iDPaul1980/status/2125942257358717340",
-      "found_at": "2026-11-26T21:18:00+08:00"
-    },
-    {
       "code": "JXUD5H",
       "source": "Grok 搜 X（@goshgosh666）",
       "source_url": "https://x.com/goshgosh666",
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-03T13:06:15+00:00"
+  "updated_at": "2026-12-03T22:26:24+08:00"
 }
