@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "3TXX22",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T11:16:01+00:00",
+      "expires_at": "2026-12-03T11:45:45+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "N9MK3Y",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2555,5 +2563,5 @@
       "found_at": "2026-11-26T18:35:37+00:00"
     }
   ],
-  "updated_at": "2026-12-03T11:01:08+00:00"
+  "updated_at": "2026-12-03T11:21:06+00:00"
 }
