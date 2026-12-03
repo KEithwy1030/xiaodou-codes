@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "N9MK3Y",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T10:58:58+00:00",
+      "expires_at": "2026-12-03T15:32:38+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "IO7PO6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2545,13 +2553,7 @@
       "source": "Grok 搜 X（@goshgosh666）",
       "source_url": "https://x.com/goshgosh666",
       "found_at": "2026-11-26T18:35:37+00:00"
-    },
-    {
-      "code": "KFCV50",
-      "source": "X @VC_kxs（Keenable 搜索）",
-      "source_url": "https://x.com/VC_kxs/status/2125907290784235525",
-      "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-03T10:46:11+00:00"
+  "updated_at": "2026-12-03T11:01:08+00:00"
 }
