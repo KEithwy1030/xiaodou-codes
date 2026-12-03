@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "6FTJRU",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-03T10:12:30+00:00",
+      "expires_at": "2026-12-05T09:10:46+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CM4J9D",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/CM4J9D",
@@ -2539,5 +2547,5 @@
       "found_at": "2026-11-26T10:59:30+00:00"
     }
   ],
-  "updated_at": "2026-12-03T02:21:12+08:00"
+  "updated_at": "2026-12-03T10:16:12+00:00"
 }
