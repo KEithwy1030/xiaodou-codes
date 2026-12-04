@@ -17,6 +17,14 @@
       "expires_exact": true
     },
     {
+      "code": "R93YDS",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T14:48:42+00:00",
+      "expires_at": "2026-12-06T14:48:23+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "4DERG6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2639,5 +2647,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-04T22:26:10+08:00"
+  "updated_at": "2026-12-04T22:51:07+08:00"
 }
