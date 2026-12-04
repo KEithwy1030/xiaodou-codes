@@ -17,6 +17,14 @@
       "expires_exact": true
     },
     {
+      "code": "CBMT9R",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T10:09:13+00:00",
+      "expires_at": "2026-12-06T10:08:09+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "43HVZL",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/43HVZL",
@@ -2531,18 +2539,6 @@
       "found_at": "2026-11-27T18:19:06+08:00"
     },
     {
-      "code": "KBCAUY",
-      "source": "good1uck（X @Chieh_Zh)",
-      "source_url": "https://x.com/Chieh_Zh/status/2126250728595624027",
-      "found_at": "2026-11-27T17:44:12+08:00"
-    },
-    {
-      "code": "3RGZM5",
-      "source": "good1uck（X @runyixuan)",
-      "source_url": "https://x.com/runyixuan/status/2126243841934348700",
-      "found_at": "2026-11-27T17:16:50+08:00"
-    },
-    {
       "code": "3GK27F",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2577,37 +2573,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-27T10:35:41+00:00"
-    },
-    {
-      "code": "JTD786",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-27T09:30:26+00:00"
-    },
-    {
-      "code": "MG78TK",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-27T09:30:03+00:00"
-    },
-    {
-      "code": "Z5U953",
-      "source": "Grok API（@peng_xun）",
-      "source_url": "https://x.com/peng_xun",
-      "found_at": "2026-11-27T09:10:46+00:00"
-    },
-    {
-      "code": "XNND3F",
-      "source": "Grok API（@zealken）",
-      "source_url": "https://x.com/zealken",
-      "found_at": "2026-11-27T08:57:18+00:00"
-    },
-    {
-      "code": "RGGAKW",
-      "source": "Grok API（@zealken）",
-      "source_url": "https://x.com/zealken",
-      "found_at": "2026-11-27T08:54:12+00:00"
     }
   ],
-  "updated_at": "2026-12-04T16:46:31+08:00"
+  "updated_at": "2026-12-04T18:11:04+08:00"
 }
