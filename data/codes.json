@@ -17,6 +17,14 @@
       "expires_exact": true
     },
     {
+      "code": "XB92SY",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T12:23:13+00:00",
+      "expires_at": "2026-12-06T10:06:40+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "V92PX2",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2637,5 +2645,5 @@
       "found_at": "2026-11-27T12:53:36+00:00"
     }
   ],
-  "updated_at": "2026-12-04T20:06:07+08:00"
+  "updated_at": "2026-12-04T20:26:06+08:00"
 }
