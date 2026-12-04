@@ -17,6 +17,14 @@
       "expires_exact": true
     },
     {
+      "code": "W5BY55",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T15:01:00+00:00",
+      "expires_at": "2026-12-06T15:00:16+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "R93YDS",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2647,5 +2655,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-04T22:51:07+08:00"
+  "updated_at": "2026-12-04T23:06:03+08:00"
 }
