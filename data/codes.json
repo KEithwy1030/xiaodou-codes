@@ -17,6 +17,22 @@
       "expires_exact": true
     },
     {
+      "code": "4DERG6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T14:22:16+00:00",
+      "expires_at": "2026-12-05T02:22:55+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "SR46SA",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T14:22:16+00:00",
+      "expires_at": "2026-12-06T14:02:02+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "JM2KT9",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2623,5 +2639,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-04T21:21:48+08:00"
+  "updated_at": "2026-12-04T22:26:10+08:00"
 }
