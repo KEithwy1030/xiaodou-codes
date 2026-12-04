@@ -17,6 +17,12 @@
       "expires_exact": true
     },
     {
+      "code": "TDMQZ2",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T11:21:54+00:00"
+    },
+    {
       "code": "WY7MF5",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2605,5 +2611,5 @@
       "found_at": "2026-11-27T11:29:37+00:00"
     }
   ],
-  "updated_at": "2026-12-04T18:56:04+08:00"
+  "updated_at": "2026-12-04T19:26:04+08:00"
 }
