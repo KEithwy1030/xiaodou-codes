@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "NGAFJR",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/NGAFJR",
+      "found_at": "2026-12-04T16:44:35+08:00",
+      "expires_at": "2026-12-06T08:16:13+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "XZAUA2",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/XZAUA2",
+      "found_at": "2026-12-04T16:44:35+08:00",
+      "expires_at": "2026-12-06T08:23:47+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "43HVZL",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/43HVZL",
@@ -2527,12 +2543,6 @@
       "found_at": "2026-11-27T17:16:50+08:00"
     },
     {
-      "code": "W36Z5Q",
-      "source": "good1uck（X @HzeroixSco26)",
-      "source_url": "https://x.com/HzeroixSco26/status/2126189541375840360",
-      "found_at": "2026-11-27T13:41:04+08:00"
-    },
-    {
       "code": "3GK27F",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2597,31 +2607,7 @@
       "source": "Grok API（@zealken）",
       "source_url": "https://x.com/zealken",
       "found_at": "2026-11-27T08:54:12+00:00"
-    },
-    {
-      "code": "Y8F4HG",
-      "source": "Grok 搜 X（@NkaNkOMG）",
-      "source_url": "https://x.com/NkaNkOMG",
-      "found_at": "2026-11-27T08:34:33+00:00"
-    },
-    {
-      "code": "8CNEJL",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-27T08:29:37+00:00"
-    },
-    {
-      "code": "3DCUYN",
-      "source": "Grok 搜 X（@shiyuyun123）",
-      "source_url": "https://x.com/shiyuyun123",
-      "found_at": "2026-11-27T08:19:10+00:00"
-    },
-    {
-      "code": "WPPHTF",
-      "source": "Grok 搜 X（@NkaNkOMG）",
-      "source_url": "https://x.com/NkaNkOMG",
-      "found_at": "2026-11-27T08:15:40+00:00"
     }
   ],
-  "updated_at": "2026-12-04T13:21:20+08:00"
+  "updated_at": "2026-12-04T16:46:31+08:00"
 }
