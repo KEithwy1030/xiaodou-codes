@@ -17,6 +17,38 @@
       "expires_exact": true
     },
     {
+      "code": "ND5KJ8",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T10:19:42+00:00",
+      "expires_at": "2026-12-06T10:07:04+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "32LM4D",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T10:19:42+00:00",
+      "expires_at": "2026-12-06T10:07:42+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "78HB2K",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T10:19:42+00:00",
+      "expires_at": "2026-12-06T10:07:04+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "58MQ36",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T10:19:42+00:00",
+      "expires_at": "2026-12-06T10:08:39+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CBMT9R",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2533,12 +2565,6 @@
       "found_at": "2026-11-27T18:25:02+08:00"
     },
     {
-      "code": "QNEB2R",
-      "source": "good1uck（X @SignalNewsDaily)",
-      "source_url": "https://x.com/SignalNewsDaily/status/2126259514760720787",
-      "found_at": "2026-11-27T18:19:06+08:00"
-    },
-    {
       "code": "3GK27F",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2575,5 +2601,5 @@
       "found_at": "2026-11-27T10:35:41+00:00"
     }
   ],
-  "updated_at": "2026-12-04T18:11:04+08:00"
+  "updated_at": "2026-12-04T18:21:08+08:00"
 }
