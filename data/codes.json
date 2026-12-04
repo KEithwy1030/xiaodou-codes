@@ -33,6 +33,18 @@
       "expires_exact": true
     },
     {
+      "code": "6767JB",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T16:11:14+00:00"
+    },
+    {
+      "code": "7891AW",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T16:10:56+00:00"
+    },
+    {
       "code": "AAAAA8",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2679,5 +2691,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-05T00:11:15+08:00"
+  "updated_at": "2026-12-05T00:16:04+08:00"
 }
