@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "STVN99",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/STVN99",
+      "found_at": "2026-12-05T00:05:19+08:00",
+      "expires_at": "2026-12-05T12:23:52+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "2U4R5Y",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/2U4R5Y",
+      "found_at": "2026-12-05T00:05:19+08:00",
+      "expires_at": "2026-12-06T13:00:04+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "NGAFJR",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/NGAFJR",
@@ -15,6 +31,12 @@
       "found_at": "2026-12-04T16:44:35+08:00",
       "expires_at": "2026-12-06T08:23:47+00:00",
       "expires_exact": true
+    },
+    {
+      "code": "AAAAA8",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-04T16:10:43+00:00"
     },
     {
       "code": "GBX2AV",
@@ -2645,12 +2667,6 @@
       "found_at": "2026-11-28T00:30:10+00:00"
     },
     {
-      "code": "Z7GX52",
-      "source": "good1uck（X @X_AIbuilder)",
-      "source_url": "https://x.com/X_AIbuilder/status/2126338068663894138",
-      "found_at": "2026-11-27T23:31:15+08:00"
-    },
-    {
       "code": "KSKBL0",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2663,5 +2679,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-04T23:26:02+08:00"
+  "updated_at": "2026-12-05T00:11:15+08:00"
 }
