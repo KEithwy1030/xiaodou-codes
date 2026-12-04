@@ -59,6 +59,26 @@
       "found_at": "2026-12-04T04:12:28+08:00"
     },
     {
+      "code": "XHJ010",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1105342-1",
+      "found_at": "2026-12-04T03:39:12+00:00"
+    },
+    {
+      "code": "STATIC",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1105342-1",
+      "found_at": "2026-12-04T03:39:12+00:00"
+    },
+    {
+      "code": "NATR85",
+      "source": "Keenable 搜索",
+      "source_url": "https://nodeseek.com/post-1105342-1",
+      "found_at": "2026-12-04T03:39:12+00:00",
+      "expires_at": "2026-12-06T03:41:15+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2QBH72",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2537,30 +2557,6 @@
       "found_at": "2026-11-27T12:53:36+00:00"
     },
     {
-      "code": "YE98AG",
-      "source": "X @paizong888（帖子串回复）",
-      "source_url": "https://x.com/paizong888/status/2126176798895710574",
-      "found_at": "2026-11-27T12:50:00+08:00"
-    },
-    {
-      "code": "Z32NLU",
-      "source": "X @paizong888（帖子串回复）",
-      "source_url": "https://x.com/paizong888/status/2126176961445888274",
-      "found_at": "2026-11-27T12:50:00+08:00"
-    },
-    {
-      "code": "HDM5MF",
-      "source": "X @paizong888（帖子串回复）",
-      "source_url": "https://x.com/paizong888/status/2126176731950354515",
-      "found_at": "2026-11-27T12:50:00+08:00"
-    },
-    {
-      "code": "U35AE5",
-      "source": "X @paizong888",
-      "source_url": "https://x.com/paizong888/status/2126173669324099636",
-      "found_at": "2026-11-27T12:37:59+08:00"
-    },
-    {
       "code": "SKDN23",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2627,5 +2623,5 @@
       "found_at": "2026-11-27T08:15:40+00:00"
     }
   ],
-  "updated_at": "2026-12-04T12:36:03+08:00"
+  "updated_at": "2026-12-04T13:21:20+08:00"
 }
