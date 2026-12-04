@@ -1,6 +1,20 @@
 {
   "codes": [
     {
+      "code": "JSBBDK",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/JSBBDK",
+      "found_at": "2026-12-05T00:36:25+08:00"
+    },
+    {
+      "code": "NBHF6P",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/NBHF6P",
+      "found_at": "2026-12-05T00:35:58+08:00",
+      "expires_at": "2026-12-06T12:39:24+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "STVN99",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/STVN99",
@@ -2691,5 +2705,5 @@
       "found_at": "2026-11-27T19:26:09+00:00"
     }
   ],
-  "updated_at": "2026-12-05T00:16:04+08:00"
+  "updated_at": "2026-12-05T00:41:06+08:00"
 }
