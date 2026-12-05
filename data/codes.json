@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "3MEPCL",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-05T09:32:23+00:00",
+      "expires_at": "2026-12-06T15:53:24+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "5RCTZT",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2591,12 +2599,6 @@
       "found_at": "2026-11-28T17:56:21+08:00"
     },
     {
-      "code": "X8MJ66",
-      "source": "good1uck（X @AskForMilk)",
-      "source_url": "https://x.com/AskForMilk/status/2126602617266872514",
-      "found_at": "2026-11-28T17:02:28+08:00"
-    },
-    {
       "code": "WT8PS6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2625,55 +2627,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-28T10:05:43+00:00"
-    },
-    {
-      "code": "9S1B7C",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T08:28:08+00:00"
-    },
-    {
-      "code": "N6EW4D",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T08:27:40+00:00"
-    },
-    {
-      "code": "AB1RS6",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T08:27:27+00:00"
-    },
-    {
-      "code": "D1HE56",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T08:27:12+00:00"
-    },
-    {
-      "code": "TD4KF0",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T08:26:19+00:00"
-    },
-    {
-      "code": "5AA6F2",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T07:20:45+00:00"
-    },
-    {
-      "code": "YN45D6",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T07:20:12+00:00"
-    },
-    {
-      "code": "JF2JSA",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T07:18:54+00:00"
     }
   ],
-  "updated_at": "2026-12-05T14:36:02+08:00"
+  "updated_at": "2026-12-05T09:36:04+00:00"
 }
