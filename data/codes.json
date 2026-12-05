@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "3ZAUYB",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/3ZAUYB",
+      "found_at": "2026-12-06T00:14:49+08:00",
+      "expires_at": "2026-12-06T03:52:43+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "59BUUN",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/59BUUN",
+      "found_at": "2026-12-06T00:14:49+08:00",
+      "expires_at": "2026-12-05T07:33:39+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "Z1GH12",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/Z1GH12",
@@ -2541,18 +2557,6 @@
       "found_at": "2026-11-29T00:56:32+00:00"
     },
     {
-      "code": "NHZCXS",
-      "source": "good1uck（X @Nanjing_O)",
-      "source_url": "https://x.com/Nanjing_O/status/2126711349937934825",
-      "found_at": "2026-11-29T00:14:32+08:00"
-    },
-    {
-      "code": "799CMC",
-      "source": "good1uck（X @yydsstg)",
-      "source_url": "https://x.com/yydsstg/status/2126711332246557067",
-      "found_at": "2026-11-29T00:14:28+08:00"
-    },
-    {
       "code": "MD59TG",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2571,5 +2575,5 @@
       "found_at": "2026-11-28T18:04:25+00:00"
     }
   ],
-  "updated_at": "2026-12-05T16:11:28+00:00"
+  "updated_at": "2026-12-05T16:16:06+00:00"
 }
