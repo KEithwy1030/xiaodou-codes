@@ -1,6 +1,20 @@
 {
   "codes": [
     {
+      "code": "Z1GH12",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/Z1GH12",
+      "found_at": "2026-12-06T00:06:39+08:00"
+    },
+    {
+      "code": "TXDDM6",
+      "source": "paipiange（X @社区分享)",
+      "source_url": "https://activity.doubao.com/ug/invite-share/TXDDM6",
+      "found_at": "2026-12-06T00:06:39+08:00",
+      "expires_at": "2026-12-06T10:53:05+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "XY96ZG",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2539,42 +2553,6 @@
       "found_at": "2026-11-29T00:14:28+08:00"
     },
     {
-      "code": "PTKCNP",
-      "source": "good1uck（X @wuyu970329)",
-      "source_url": "https://x.com/wuyu970329/status/2126709237896429718",
-      "found_at": "2026-11-29T00:06:09+08:00"
-    },
-    {
-      "code": "P2Q4MU",
-      "source": "good1uck（X @yu1632069353758)",
-      "source_url": "https://x.com/yu1632069353758/status/2126701302227046445",
-      "found_at": "2026-11-28T23:34:37+08:00"
-    },
-    {
-      "code": "PQAJPP",
-      "source": "good1uck（X @YJM362100)",
-      "source_url": "https://x.com/YJM362100/status/2126695997979926877",
-      "found_at": "2026-11-28T23:13:32+08:00"
-    },
-    {
-      "code": "3J4SKV",
-      "source": "good1uck（X @YJM362100)",
-      "source_url": "https://x.com/YJM362100/status/2126695997979926877",
-      "found_at": "2026-11-28T23:13:32+08:00"
-    },
-    {
-      "code": "YXK9U6",
-      "source": "good1uck（X @93769deng)",
-      "source_url": "https://x.com/93769deng/status/2126690572597658023",
-      "found_at": "2026-11-28T22:51:59+08:00"
-    },
-    {
-      "code": "AP7B4J",
-      "source": "good1uck（X @BtcMammon7777)",
-      "source_url": "https://x.com/BtcMammon7777/status/2126688109433889084",
-      "found_at": "2026-11-28T22:42:11+08:00"
-    },
-    {
       "code": "MD59TG",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2591,13 +2569,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-28T18:04:25+00:00"
-    },
-    {
-      "code": "WT8PS6",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T15:35:25+00:00"
     }
   ],
-  "updated_at": "2026-12-05T14:36:33+00:00"
+  "updated_at": "2026-12-05T16:11:28+00:00"
 }
