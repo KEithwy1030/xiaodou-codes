@@ -203,6 +203,14 @@
       "expires_exact": true
     },
     {
+      "code": "5HS66K",
+      "source": "Keenable 搜索",
+      "source_url": "https://x.com/hashtag/%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81",
+      "found_at": "2026-12-04T18:07:00+08:00",
+      "expires_at": "2026-12-06T10:07:33+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "NGAFJR",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/NGAFJR",
@@ -2569,19 +2577,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-28T20:16:37+00:00"
-    },
-    {
-      "code": "SU7YU7",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T18:07:20+00:00"
-    },
-    {
-      "code": "91SVIP",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T18:04:25+00:00"
     }
   ],
-  "updated_at": "2026-12-05T17:41:04+00:00"
+  "updated_at": "2026-12-05T18:21:08+00:00"
 }
