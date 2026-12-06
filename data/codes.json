@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "HXAN8P",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-06T05:35:23+00:00",
+      "expires_at": "2026-12-06T10:06:32+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "H43C5U",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2547,5 +2555,5 @@
       "found_at": "2026-11-29T05:58:38+00:00"
     }
   ],
-  "updated_at": "2026-12-06T05:26:15+00:00"
+  "updated_at": "2026-12-06T05:36:19+00:00"
 }
