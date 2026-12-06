@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "H43C5U",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-06T05:21:45+00:00",
+      "expires_at": "2026-12-08T02:24:29+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "Q4Z2BN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2537,19 +2545,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-29T05:58:38+00:00"
-    },
-    {
-      "code": "D9U6SU",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-29T05:11:15+00:00"
-    },
-    {
-      "code": "NNUJ5Q",
-      "source": "X @fsks55（Keenable 搜索）",
-      "source_url": "https://x.com/fsks55/status/2126897691221467310/photo/1",
-      "found_at": "2026-11-29T04:35:00+00:00"
     }
   ],
-  "updated_at": "2026-12-06T04:26:13+00:00"
+  "updated_at": "2026-12-06T05:26:15+00:00"
 }
