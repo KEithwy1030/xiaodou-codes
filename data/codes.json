@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "Q4Z2BN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-06T04:24:02+00:00",
+      "expires_at": "2026-12-08T04:23:21+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "3ZAUYB",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/3ZAUYB",
@@ -2429,12 +2437,6 @@
       "found_at": "2026-11-29T08:34:07+00:00"
     },
     {
-      "code": "KCKAT2",
-      "source": "good1uck（X @zackzhang999)",
-      "source_url": "https://x.com/zackzhang999/status/2126836549014933668",
-      "found_at": "2026-11-29T08:32:02+08:00"
-    },
-    {
       "code": "RSC9B4",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2525,12 +2527,6 @@
       "found_at": "2026-11-29T05:59:33+00:00"
     },
     {
-      "code": "X2TMUB",
-      "source": "good1uck（X @Feigong_Robot)",
-      "source_url": "https://x.com/Feigong_Robot/status/2126798162954527153",
-      "found_at": "2026-11-29T05:59:30+08:00"
-    },
-    {
       "code": "7887MJ",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2553,31 +2549,7 @@
       "source": "X @fsks55（Keenable 搜索）",
       "source_url": "https://x.com/fsks55/status/2126897691221467310/photo/1",
       "found_at": "2026-11-29T04:35:00+00:00"
-    },
-    {
-      "code": "E6DSGX",
-      "source": "good1uck（X @jlylxw)",
-      "source_url": "https://x.com/jlylxw/status/2126766277381533806",
-      "found_at": "2026-11-29T03:52:48+08:00"
-    },
-    {
-      "code": "KP5DJA",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-29T03:36:41+00:00"
-    },
-    {
-      "code": "DF46SD",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-29T00:56:32+00:00"
-    },
-    {
-      "code": "MD59TG",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-28T20:16:37+00:00"
     }
   ],
-  "updated_at": "2026-12-05T18:21:08+00:00"
+  "updated_at": "2026-12-06T04:26:13+00:00"
 }
