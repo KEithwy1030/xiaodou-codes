@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "NI2UAT",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T17:32:05+00:00"
+    },
+    {
       "code": "FUCK14",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1827,5 +1833,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-07T16:41:03+00:00"
+  "updated_at": "2026-12-07T17:36:09+00:00"
 }
