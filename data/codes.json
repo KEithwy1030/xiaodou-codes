@@ -44,7 +44,9 @@
       "code": "JHMF6T",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-07T01:48:09+00:00"
+      "found_at": "2026-12-07T01:48:09+00:00",
+      "expires_at": "2026-12-07T15:41:31+00:00",
+      "expires_exact": true
     },
     {
       "code": "HLBNE5",
@@ -90,7 +92,9 @@
       "code": "X3QMTG",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-07T01:41:06+00:00"
+      "found_at": "2026-12-07T01:41:06+00:00",
+      "expires_at": "2026-12-08T17:29:32+00:00",
+      "expires_exact": true
     },
     {
       "code": "JX28WE",
@@ -2023,12 +2027,6 @@
       "found_at": "2026-11-30T10:39:14+08:00"
     },
     {
-      "code": "IVENOV",
-      "source": "good1uck（X @BottleneckHQ)",
-      "source_url": "https://x.com/BottleneckHQ/status/2127219757120368735",
-      "found_at": "2026-11-30T09:54:46+08:00"
-    },
-    {
       "code": "5GAQNE",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -2179,5 +2177,5 @@
       "found_at": "2026-11-30T02:24:00+00:00"
     }
   ],
-  "updated_at": "2026-12-07T01:51:49+00:00"
+  "updated_at": "2026-12-07T01:56:27+00:00"
 }
