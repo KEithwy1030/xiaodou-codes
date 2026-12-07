@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "FUCK14",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T16:38:42+00:00"
+    },
+    {
       "code": "NGNC66",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1801,22 +1807,6 @@
       "expires_exact": true
     },
     {
-      "code": "58HC43",
-      "source": "good1uck（X @LuckSun09)",
-      "source_url": "https://x.com/LuckSun09/status/2127442413346267163",
-      "found_at": "2026-12-01T00:39:31+08:00",
-      "expires_at": "2026-12-02T01:28:26+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "R5WWJT",
-      "source": "good1uck（X @nowXono)",
-      "source_url": "https://x.com/nowXono/status/2127438275610869785",
-      "found_at": "2026-12-01T00:23:05+08:00",
-      "expires_at": "2026-12-02T16:21:13+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "BN12CM",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1837,5 +1827,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-07T16:06:11+00:00"
+  "updated_at": "2026-12-07T16:41:03+00:00"
 }
