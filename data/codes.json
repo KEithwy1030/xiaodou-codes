@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "76URAY",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T13:26:24+00:00",
+      "expires_at": "2026-12-02T15:59:28+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "DS8EYE",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1815,30 +1823,6 @@
       "expires_exact": true
     },
     {
-      "code": "HHTKDD",
-      "source": "good1uck（X @yu20341365)",
-      "source_url": "https://x.com/yu20341365/status/2127393161156977095",
-      "found_at": "2026-11-30T21:23:49+08:00",
-      "expires_at": "2026-12-02T13:21:04+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "QT82XK",
-      "source": "good1uck（X @wolaikanxia)",
-      "source_url": "https://x.com/wolaikanxia/status/2127387202938339600",
-      "found_at": "2026-11-30T21:00:08+08:00",
-      "expires_at": "2026-12-01T00:18:43+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "9H4DQF",
-      "source": "good1uck（X @micj49872454)",
-      "source_url": "https://x.com/micj49872454/status/2127384887082787141",
-      "found_at": "2026-11-30T20:50:56+08:00",
-      "expires_at": "2026-12-02T12:47:57+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "V96HWX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1877,5 +1861,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-07T12:36:05+00:00"
+  "updated_at": "2026-12-07T13:31:03+00:00"
 }
