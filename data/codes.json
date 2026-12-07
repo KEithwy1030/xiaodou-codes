@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "YL93MY",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/note/7716201762658913615",
+      "found_at": "2026-12-07T11:35:36+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "6HXXL2",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T11:35:16+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "EZ8C6Y",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1875,25 +1891,7 @@
       "found_at": "2026-11-30T12:32:44+00:00",
       "expires_at": "2026-11-30T15:08:57+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "7T7SPV",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T11:25:58+00:00"
-    },
-    {
-      "code": "3C9W28",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T11:20:50+00:00"
-    },
-    {
-      "code": "W6PF85",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T11:20:34+00:00"
     }
   ],
-  "updated_at": "2026-12-07T11:16:02+00:00"
+  "updated_at": "2026-12-07T11:36:06+00:00"
 }
