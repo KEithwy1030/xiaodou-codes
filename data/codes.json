@@ -1,6 +1,30 @@
 {
   "codes": [
     {
+      "code": "NGNC66",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T16:03:56+00:00"
+    },
+    {
+      "code": "NMSL67",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T16:03:43+00:00"
+    },
+    {
+      "code": "QJSG53",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T16:03:23+00:00"
+    },
+    {
+      "code": "SYNB12",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T16:02:06+00:00"
+    },
+    {
       "code": "QQ6652",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1793,14 +1817,6 @@
       "expires_exact": true
     },
     {
-      "code": "B56B5V",
-      "source": "good1uck（X @BtcWozofa)",
-      "source_url": "https://x.com/BtcWozofa/status/2127423161914511585",
-      "found_at": "2026-11-30T23:23:02+08:00",
-      "expires_at": "2026-12-02T15:20:58+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "BN12CM",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1819,29 +1835,7 @@
       "found_at": "2026-11-30T18:36:38+00:00",
       "expires_at": "2026-12-02T14:25:44+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "XETK2Y",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T16:04:39+00:00",
-      "expires_at": "2026-12-02T16:03:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "EDWEF2",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T16:02:43+00:00"
-    },
-    {
-      "code": "B47K5R",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T15:38:19+00:00",
-      "expires_at": "2026-11-30T15:39:08+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-07T14:51:05+00:00"
+  "updated_at": "2026-12-07T16:06:11+00:00"
 }
