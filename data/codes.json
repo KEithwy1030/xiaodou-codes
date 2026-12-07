@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "JX28WE",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T01:39:55+00:00",
+      "expires_at": "2026-12-08T16:27:46+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "QR66YV",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-07T01:39:01+00:00",
+      "expires_at": "2026-12-08T23:50:46+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "MXYLWY",
       "source": "paipiange（X @社区分享)",
       "source_url": "https://activity.doubao.com/ug/invite-share/MXYLWY",
@@ -1933,12 +1949,6 @@
       "found_at": "2026-11-30T09:18:59+00:00"
     },
     {
-      "code": "NTNAS4",
-      "source": "good1uck（X @apollo5777)",
-      "source_url": "https://x.com/apollo5777/status/2127209543902134768",
-      "found_at": "2026-11-30T09:14:11+08:00"
-    },
-    {
       "code": "C030AC",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1967,12 +1977,6 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-30T08:23:08+00:00"
-    },
-    {
-      "code": "VKUVQF",
-      "source": "good1uck（X @dfp9527)",
-      "source_url": "https://x.com/dfp9527/status/2127181080210141197",
-      "found_at": "2026-11-30T07:21:05+08:00"
     },
     {
       "code": "PHP465",
@@ -2081,43 +2085,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-11-30T02:24:00+00:00"
-    },
-    {
-      "code": "Q8EBJF",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:24:19+00:00"
-    },
-    {
-      "code": "K6G6AW",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:24:10+00:00"
-    },
-    {
-      "code": "9SMDWS",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:23:53+00:00"
-    },
-    {
-      "code": "YX78ZH",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:23:49+00:00"
-    },
-    {
-      "code": "ARWS84",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:23:46+00:00"
-    },
-    {
-      "code": "9X93DH",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-11-30T01:23:42+00:00"
     }
   ],
-  "updated_at": "2026-12-06T20:36:01+00:00"
+  "updated_at": "2026-12-07T01:41:08+00:00"
 }
