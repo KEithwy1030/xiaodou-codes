@@ -1,6 +1,50 @@
 {
   "codes": [
     {
+      "code": "J85UFP",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:45:40+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "HVYBD2",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:45:26+00:00",
+      "expires_at": "2026-12-02T07:21:06+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "H9QYPN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:45:07+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "GUHI2M",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:44:47+00:00"
+    },
+    {
+      "code": "GQQJZ7",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:44:41+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "GF4XQE",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T02:44:31+00:00"
+    },
+    {
       "code": "5UU949",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1745,37 +1789,7 @@
       "found_at": "2026-12-01T03:18:41+00:00",
       "expires_at": "2026-12-03T02:24:27+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "UMXUQ8",
-      "source": "Keenable 搜索",
-      "source_url": "https://nodeseek.com/post-1096262-1",
-      "found_at": "2026-12-01T02:24:36+00:00",
-      "expires_at": "2026-12-03T02:09:03+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "YK6HDM",
-      "source": "Keenable 搜索",
-      "source_url": "https://alibagua.com/xiaodou",
-      "found_at": "2026-12-01T02:24:05+00:00",
-      "expires_at": "2026-12-03T01:47:29+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "INVITE",
-      "source": "Keenable 搜索",
-      "source_url": "https://alibagua.com/xiaodou",
-      "found_at": "2026-12-01T02:24:05+00:00"
-    },
-    {
-      "code": "ND3UCR",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T02:13:15+00:00",
-      "expires_at": "2026-12-02T15:30:08+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-08T01:36:06+00:00"
+  "updated_at": "2026-12-08T02:46:16+00:00"
 }
