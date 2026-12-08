@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "ND4FPM",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-08T06:24:02+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2GQVSX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1533,14 +1541,6 @@
       "expires_exact": true
     },
     {
-      "code": "VYUW3C",
-      "source": "good1uck（X @David_Apple_)",
-      "source_url": "https://x.com/David_Apple_/status/2127649512789590173",
-      "found_at": "2026-12-01T14:22:28+08:00",
-      "expires_at": "2026-12-03T05:42:10+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "QJF864",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1701,23 +1701,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-01T06:59:43+00:00"
-    },
-    {
-      "code": "ZY5DVQ",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T06:20:11+00:00",
-      "expires_at": "2026-12-02T06:04:19+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "LG8XDE",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T06:19:16+00:00",
-      "expires_at": "2026-12-03T05:33:26+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-08T06:16:12+00:00"
+  "updated_at": "2026-12-08T06:26:07+00:00"
 }
