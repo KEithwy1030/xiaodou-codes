@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "4R58LC",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-09T09:50:01+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "GTY7QV",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1319,15 +1327,7 @@
       "found_at": "2026-12-02T10:05:11+00:00",
       "expires_at": "2026-12-04T05:16:07+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "Y7Q8J7",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T09:41:11+00:00",
-      "expires_at": "2026-12-04T08:53:28+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-09T09:41:03+00:00"
+  "updated_at": "2026-12-09T09:51:06+00:00"
 }
