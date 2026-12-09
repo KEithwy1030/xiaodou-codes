@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "EVMYW9",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-09T01:24:26+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "VDH596",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-09T01:24:26+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CJLM83",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1353,22 +1369,6 @@
       "expires_exact": true
     },
     {
-      "code": "H85X3E",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/H85X3E",
-      "found_at": "2026-12-02T08:34:10+08:00",
-      "expires_at": "2026-12-03T15:53:34+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "P2JF8Z",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/P2JF8Z",
-      "found_at": "2026-12-02T08:34:10+08:00",
-      "expires_at": "2026-12-03T15:56:00+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "ZGWFZL",
       "source": "Keenable 搜索",
       "source_url": "https://nodeseek.com/post-1100418-1",
@@ -1459,63 +1459,7 @@
       "found_at": "2026-12-02T01:26:32+00:00",
       "expires_at": "2026-12-03T14:27:22+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "QP2M9L",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:25:41+00:00",
-      "expires_at": "2026-12-03T12:47:37+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "NH3CGR",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:25:09+00:00",
-      "expires_at": "2026-12-03T16:20:18+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DH8Q3Y",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T01:24:45+00:00",
-      "expires_at": "2026-12-03T19:47:33+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "4588FC",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-02T00:53:22+00:00"
-    },
-    {
-      "code": "FGUGV1",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T16:52:18+00:00"
-    },
-    {
-      "code": "JDHDJ1",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T16:51:29+00:00"
-    },
-    {
-      "code": "11HHFH",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T16:51:05+00:00"
-    },
-    {
-      "code": "565FSV",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-01T15:36:36+00:00",
-      "expires_at": "2026-12-03T15:25:58+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-08T15:16:20+00:00"
+  "updated_at": "2026-12-09T01:26:08+00:00"
 }
