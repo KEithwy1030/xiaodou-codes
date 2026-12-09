@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "UE8GTJ",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-09T16:35:45+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "EGYL3T",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1289,5 +1297,5 @@
       "found_at": "2026-12-02T16:38:22+00:00"
     }
   ],
-  "updated_at": "2026-12-09T16:01:07+00:00"
+  "updated_at": "2026-12-09T16:36:19+00:00"
 }
