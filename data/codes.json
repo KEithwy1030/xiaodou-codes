@@ -57,6 +57,14 @@
       "expires_exact": true
     },
     {
+      "code": "Q84RWV",
+      "source": "X @yanlin_du88744（Grok 搜索）",
+      "source_url": "https://x.com/yanlin_du88744/status/2131373074801131543",
+      "found_at": "2026-12-11T12:58:34+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "8FTTEF",
       "source": "X @xnglng1429（Grok 搜索）",
       "source_url": "https://x.com/xnglng1429/status/2131357175587262955",
@@ -1359,5 +1367,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T12:28:57+00:00"
+  "updated_at": "2026-12-11T13:01:35+00:00"
 }
