@@ -26,6 +26,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-5GG8T9KELT');
+  function track(name, params){ try{ gtag('event', name, params||{}); }catch(e){} }
 </script>
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
@@ -578,13 +579,14 @@ function copyCode(code, cardEl) {
       if (pb) { pb.textContent = '复制'; pb.classList.remove('done'); }
     }
     lastCopiedCode = code;
+    track('copy_code', {source: 'card'});
     cardEl.classList.add('copied');
     if (btn) { btn.textContent = '已复制 ✓'; btn.classList.add('done'); }
     // 下一步固定在码池顶部，一直留着，直到再复制下一张
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block';
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b> → 下一步：<a href="/guides/how-to-enter.html">5 步填码</a> · <a href="/templates.html">看看小豆能帮你干什么</a>';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>，群里每天汇总、互传码。';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -606,6 +608,7 @@ function flipRandomCode() {
 }
 function flipDo() {
   if (flipBusy) return;
+  track('flip_code', {});
   flipBusy = true;
   const box = document.getElementById('flipBox');
   const codeEl = document.getElementById('flipCode');
@@ -636,7 +639,7 @@ function flipDo() {
         flipCode = '';
         codeEl.textContent = '没抢到';
         codeEl.classList.add('miss');
-        subEl.innerHTML = '明天早上 9 点再来，或者<a href="#more">先看看攻略</a>';
+        subEl.innerHTML = '明天早上 9 点再来，或者<a href="/group-buy.html">进群蹲新码</a> · <a href="#more">先看看攻略</a>';
       }
       flipBusy = false;
     }
@@ -661,6 +664,7 @@ function flipBack() {
 }
 function flipCopy() {
   if (!flipCode) return;
+  track('copy_code', {source: 'flip'});
   const code = flipCode;
   const btn = document.getElementById('flipCopy');
   const done = () => {
@@ -668,7 +672,7 @@ function flipCopy() {
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block';
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b> → 下一步：<a href="/guides/how-to-enter.html">5 步填码</a> · <a href="/templates.html">看看小豆能帮你干什么</a>';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>，群里每天汇总、互传码。';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -682,7 +686,7 @@ document.getElementById('flipCopy').addEventListener('click', flipCopy);
 function copyTpl(el) {
   const text = el.querySelector('.tpl-text').textContent.replace(/[“”]/g, '').trim();
   const hint = el.querySelector('.copy-hint');
-  const done = () => { hint.textContent = '已复制，去小豆里交代它'; setTimeout(() => { hint.textContent = '点一下复制'; }, 2000); };
+  const done = () => { track('copy_template', {}); hint.textContent = '已复制，去小豆里交代它'; setTimeout(() => { hint.textContent = '点一下复制'; }, 2000); };
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done).catch(() => {}); }
   else { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(t); }
 }
@@ -724,6 +728,16 @@ document.addEventListener('visibilitychange', () => {
 
 loadCodes(false);
 startRefresh();
+</script>
+<script>
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a') : null;
+  if (!a) return;
+  var href = a.getAttribute('href') || '';
+  if (href.indexOf('group-buy') >= 0) track('group_click', {from: location.pathname});
+  else if (href.indexOf('/guides/') >= 0) track('guide_click', {to: href});
+  else if (href.indexOf('templates') >= 0) track('templates_click', {from: location.pathname});
+});
 </script>
 </body>
 </html>

@@ -14,6 +14,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-5GG8T9KELT');
+  function track(n,pr){try{gtag('event',n,pr||{});}catch(e){}}
 </script>
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
@@ -120,7 +121,7 @@
   <p style="font-size:14px;color:var(--ink2);margin:0 0 18px;">人越多越贵，早进便宜。价格按进群顺序算，满 100 人自动涨到下一档。</p>
 
   <div class="pay">
-    <a class="btn-pay" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">付 ¥19.9，进 Telegram 群</a>
+    <a class="btn-pay" onclick="track('buy_click',{})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">付 ¥19.9，进 Telegram 群</a>
     <p class="pay-note">点付款会跳到 Dodo 收银台，支持微信、支付宝，付完自动回到本站入群页。结账页默认显示美元，记得切到 CNY 按 ¥19.9 付。</p>
   </div>
 
