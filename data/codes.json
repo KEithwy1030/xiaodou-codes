@@ -49,6 +49,14 @@
       "expires_exact": true
     },
     {
+      "code": "G77FX5",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-11T14:06:38+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "3T5DT7",
       "source": "X @Jasper88vip",
       "source_url": "https://x.com/Jasper88vip/status/2131264564964778272",
@@ -1357,15 +1365,7 @@
       "found_at": "2026-12-04T14:22:16+00:00",
       "expires_at": "2026-12-06T14:02:02+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "JM2KT9",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T13:17:25+00:00",
-      "expires_at": "2026-12-06T12:28:00+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T13:01:35+00:00"
+  "updated_at": "2026-12-11T14:08:25+00:00"
 }
