@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YCC7SG",
+      "source": "X 公开帖（超级码）",
+      "source_url": "https://x.com/hashtag/%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81",
+      "found_at": "2026-12-11T16:48:56+08:00",
+      "expires_at": "2026-12-18T15:59:40+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "BR7SKV",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1211,5 +1219,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T16:47:11+08:00"
+  "updated_at": "2026-12-11T16:48:58+08:00"
 }
