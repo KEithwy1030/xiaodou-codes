@@ -65,6 +65,14 @@
       "expires_exact": true
     },
     {
+      "code": "YS28R4",
+      "source": "X @pFrbpf（Grok 搜索）",
+      "source_url": "https://x.com/pFrbpf/status/2131328185619070992",
+      "found_at": "2026-12-11T10:00:12+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "BR7SKV",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1387,23 +1395,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-04T11:21:54+00:00"
-    },
-    {
-      "code": "WY7MF5",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:54:59+00:00",
-      "expires_at": "2026-12-06T10:24:19+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "PZQ2GF",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:52:18+00:00",
-      "expires_at": "2026-12-06T10:50:22+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T10:42:58+00:00"
+  "updated_at": "2026-12-11T10:58:16+00:00"
 }
