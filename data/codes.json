@@ -57,6 +57,14 @@
       "expires_exact": true
     },
     {
+      "code": "8FTTEF",
+      "source": "X @xnglng1429（Grok 搜索）",
+      "source_url": "https://x.com/xnglng1429/status/2131357175587262955",
+      "found_at": "2026-12-11T11:55:24+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "37HWTD",
       "source": "公共接力码池（网友分享）",
       "source_url": "https://qiangsi.github.io/xiaodou-codes/",
@@ -1349,53 +1357,7 @@
       "found_at": "2026-12-04T13:17:25+00:00",
       "expires_at": "2026-12-06T12:28:00+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "XB92SY",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T12:23:13+00:00",
-      "expires_at": "2026-12-06T10:06:40+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "V92PX2",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T12:01:19+00:00",
-      "expires_at": "2026-12-06T04:24:45+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DVL23M",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T11:47:08+00:00",
-      "expires_at": "2026-12-06T11:46:30+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "GMWX7J",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T11:35:44+00:00",
-      "expires_at": "2026-12-05T08:08:21+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "9ZW5C9",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T11:27:53+00:00",
-      "expires_at": "2026-12-06T10:55:43+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "TDMQZ2",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T11:21:54+00:00"
     }
   ],
-  "updated_at": "2026-12-11T10:58:16+00:00"
+  "updated_at": "2026-12-11T12:28:57+00:00"
 }
