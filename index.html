@@ -251,6 +251,7 @@
   }
 </style>
 <meta name="msvalidate.01" content="BA786F13CB3C53CD5FFDFFE14B6D2887" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小豆邀请码在哪领？", "acceptedAnswer": {"@type": "Answer", "text": "在小豆指南首页码池免费领，挑刚更新几分钟内的码复制，公开码被人领走很快。"}}, {"@type": "Question", "name": "小豆邀请码怎么输入？", "acceptedAnswer": {"@type": "Answer", "text": "先下载小豆 App，登录页点我有邀请码，粘贴 6 位邀请码。豆包 App 里填不了。"}}, {"@type": "Question", "name": "小豆邀请码提示无效怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "大概率已被别人先领走或过了 48 小时。回码池领刚出现的新码，一次填对，不要连试一串失效码。"}}, {"@type": "Question", "name": "小豆邀请码收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费领，不要花钱买，闲鱼上卖的码很多是假的或已被用过。"}}, {"@type": "Question", "name": "没有邀请码能进小豆吗？", "acceptedAnswer": {"@type": "Answer", "text": "目前是邀请制公测，没有码进不去，可以每天回本站看新码。"}}, {"@type": "Question", "name": "小豆和豆包有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "豆包是聊天，小豆是能替你办事的 AI 个人助理，可以订提醒、打电话、盯价格。"}}]}</script>
 </head>
 <body>
 
@@ -326,19 +327,13 @@
       <a class="guide-row" href="/guides/how-to-enter.html#invalid"><b>没抢到？</b><span>新码一直在进，明天再来</span><i>→</i></a>
       <a class="guide-row" href="https://keithwy1030.github.io/baipiao-site/" target="_blank" rel="noopener"><b>免费雷达</b><span>免费试用、额度、奖金每天上新</span><i>→</i></a>
       <div id="faq">
-        <a class="guide-row" href="/guides/xiaodou-code-invalid.html"><b>码提示无效怎么办</b><span>失效了回本站等新码</span><i>→</i></a>
-        <details class="more-details">
-          <summary class="guide-row"><b>更多问题</b><span>还有 2 条</span><i class="chev">▾</i></summary>
-          <div class="faq-item">
-            <div class="faq-q">小豆邀请码在哪领？</div>
-            <div class="faq-a">首页码池免费领，今天已新增 <span id="faqTodayNew">3</span> 个。</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">小豆邀请码怎么用？</div>
-            <div class="faq-a">复制码 → App 登录页点“我有邀请码”粘贴。</div>
-          </div>
-          <div class="faq-date">更新于 <span id="faqUpdated">2026 年 12 月 12 日</span></div>
-        </details>
+        <div class="faq-item"><div class="faq-q">小豆邀请码在哪领？</div><div class="faq-a">就在本站首页码池免费领，今天已新增 <span id="faqTodayNew">3</span> 个。挑刚更新几分钟内的复制，公开码被人领走很快。</div></div>
+        <div class="faq-item"><div class="faq-q">小豆邀请码怎么输入？</div><div class="faq-a">先下载小豆 App（安卓去应用商店搜「小豆」），登录页点「我有邀请码」，粘贴 6 位码。豆包 App 里填不了。详细 5 步看<a href="/guides/how-to-enter.html">怎么输入</a>。</div></div>
+        <div class="faq-item"><div class="faq-q">码提示无效怎么办？</div><div class="faq-a">大概率已被别人先领走，或过了 48 小时。别连试一串失效码，回码池领刚出现的新码，一次填对。看<a href="/guides/xiaodou-code-invalid.html">失效怎么办</a>。</div></div>
+        <div class="faq-item"><div class="faq-q">小豆邀请码收费吗？</div><div class="faq-a">本站免费领，不要花钱买。闲鱼上卖的码很多是假的或已被用过的。</div></div>
+        <div class="faq-item"><div class="faq-q">没有邀请码能进小豆吗？</div><div class="faq-a">目前是邀请制公测，没有码进不去。可以每天回本站看新码，或<a href="/guides/no-code-path.html">看不用码的三条路</a>。</div></div>
+        <div class="faq-item"><div class="faq-q">小豆和豆包有什么区别？</div><div class="faq-a">豆包是聊天，小豆是能替你办事的 AI 个人助理：订提醒、打电话、盯价格。看<a href="/guides/xiaodou-vs-doubao.html">一张表说清</a>。</div></div>
+        <div class="faq-date">更新于 <span id="faqUpdated">2026 年 12 月 12 日</span></div>
       </div>
       <div id="guides">
         <a class="guide-row" href="/guides/how-to-enter.html"><b>小豆邀请码怎么输入？</b><span>登录后 5 步</span><i>→</i></a>
@@ -586,7 +581,7 @@ function copyCode(code, cardEl) {
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block';
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>，群里每天汇总、互传码。';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>。领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -672,7 +667,7 @@ function flipCopy() {
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block';
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>，群里每天汇总、互传码。';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>。领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -683,6 +678,10 @@ document.getElementById('flipFront').addEventListener('click', flipDo);
 document.getElementById('flipAgain').addEventListener('click', flipBack);
 document.getElementById('flipCopy').addEventListener('click', flipCopy);
 
+function codeFeedback(code, ok, btn) {
+  track('code_feedback', {result: ok ? 'works' : 'fails'});
+  if (btn && btn.parentNode) btn.parentNode.innerHTML = ok ? '太好了，欢迎进小豆。' : '这个码已被领走了，回码池挑刚更新的再试。';
+}
 function copyTpl(el) {
   const text = el.querySelector('.tpl-text').textContent.replace(/[“”]/g, '').trim();
   const hint = el.querySelector('.copy-hint');
