@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "DM655A",
+      "source": "X @Wu_Chuxuan（Grok 搜索）",
+      "source_url": "https://x.com/Wu_Chuxuan/status/2131458187991920814",
+      "found_at": "2026-12-11T18:36:47+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "YCC7SG",
       "source": "X 公开帖（超级码）",
       "source_url": "https://x.com/hashtag/%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81",
@@ -1293,5 +1301,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T16:37:41+00:00"
+  "updated_at": "2026-12-11T19:14:59+00:00"
 }
