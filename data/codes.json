@@ -57,6 +57,14 @@
       "expires_exact": true
     },
     {
+      "code": "37HWTD",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-11T10:38:58+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "BR7SKV",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1269,14 +1277,6 @@
       "expires_exact": true
     },
     {
-      "code": "5HS66K",
-      "source": "Keenable 搜索",
-      "source_url": "https://x.com/hashtag/%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81",
-      "found_at": "2026-12-04T18:07:00+08:00",
-      "expires_at": "2026-12-06T10:07:33+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "6767JB",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1403,47 +1403,7 @@
       "found_at": "2026-12-04T10:52:18+00:00",
       "expires_at": "2026-12-06T10:50:22+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "ND5KJ8",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:19:42+00:00",
-      "expires_at": "2026-12-06T10:07:04+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "32LM4D",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:19:42+00:00",
-      "expires_at": "2026-12-06T10:07:42+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "78HB2K",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:19:42+00:00",
-      "expires_at": "2026-12-06T10:07:04+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "58MQ36",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:19:42+00:00",
-      "expires_at": "2026-12-06T10:08:39+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "CBMT9R",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-04T10:09:13+00:00",
-      "expires_at": "2026-12-06T10:08:09+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T17:11:21+08:00"
+  "updated_at": "2026-12-11T10:42:58+00:00"
 }
