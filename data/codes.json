@@ -9,6 +9,12 @@
       "expires_exact": true
     },
     {
+      "code": "DD25FR",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-11T16:36:06+00:00"
+    },
+    {
       "code": "ZCB287",
       "source": "X @MrGafish",
       "source_url": "https://x.com/MrGafish/status/2131301174037086650",
@@ -1271,20 +1277,6 @@
       "expires_exact": true
     },
     {
-      "code": "JSBBDK",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/JSBBDK",
-      "found_at": "2026-12-05T00:36:25+08:00"
-    },
-    {
-      "code": "NBHF6P",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/NBHF6P",
-      "found_at": "2026-12-05T00:35:58+08:00",
-      "expires_at": "2026-12-06T12:39:24+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "UAUFX5",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1301,5 +1293,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-11T16:33:03+00:00"
+  "updated_at": "2026-12-11T16:37:41+00:00"
 }
