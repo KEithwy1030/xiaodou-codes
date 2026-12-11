@@ -12,11 +12,11 @@
 更新日期：2026-12-11（北京时间）。以下 10 个码是本站码池里最新鲜的 10 个，全部在 48 小时有效期内。过期时间优先用小豆官方接口查到的精确时间（标“官方接口确认”），查不到的按本站发现时间 +48 小时估算（标“估算”，码的实际发放时间可能更早，过期只会更早不会更晚）。注意：一个码只能用一次，公开的码几分钟内就可能被领走，列表只保证码在有效期内，不保证还没被领走。先到先得，失效了等新码。
 
 <!-- LLMS-CODES-START -->
-- 2TUC7N — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- 89WKE8 — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
-- QS8BL5 — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：Threads @ariaaa_tt8964（公开帖） https://www.threads.com/@ariaaa_tt8964/post/DgzL-T_k_9F
-- 7DGSBE — 过期 2026-12-18 23:59（北京时间，官方接口确认），来源：nyboys（X @Quora 用户) https://yidinghuiziyou.com/alpha/2130691917759590574/
-- 2Z67NH — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- G77FX5 — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：xiaodou.pro https://xiaodou.pro/
+- Q84RWV — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：X @yanlin_du88744（Grok 搜索） https://x.com/yanlin_du88744/status/2131373074801131543
+- 8FTTEF — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：X @xnglng1429（Grok 搜索） https://x.com/xnglng1429/status/2131357175587262955
+- 37HWTD — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：公共接力码池（网友分享） https://qiangsi.github.io/xiaodou-codes/
+- YS28R4 — 过期 2027-12-30 23:59（北京时间，官方接口确认），来源：X @pFrbpf（Grok 搜索） https://x.com/pFrbpf/status/2131328185619070992
 <!-- LLMS-CODES-END -->
 
 ## 常见问题去哪看
