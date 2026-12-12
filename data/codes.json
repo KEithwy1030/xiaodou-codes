@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "A5323N",
+      "source": "X @jiangfengwhu202（Grok 搜索）",
+      "source_url": "https://x.com/jiangfengwhu202/status/2131781896820629831",
+      "found_at": "2026-12-12T16:03:05+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2N6MSL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1189,36 +1197,6 @@
       "expires_exact": true
     },
     {
-      "code": "3ZAUYB",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/3ZAUYB",
-      "found_at": "2026-12-06T00:14:49+08:00",
-      "expires_at": "2026-12-06T03:52:43+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "59BUUN",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/59BUUN",
-      "found_at": "2026-12-06T00:14:49+08:00",
-      "expires_at": "2026-12-05T07:33:39+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "Z1GH12",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/Z1GH12",
-      "found_at": "2026-12-06T00:06:39+08:00"
-    },
-    {
-      "code": "TXDDM6",
-      "source": "paipiange（X @社区分享)",
-      "source_url": "https://activity.doubao.com/ug/invite-share/TXDDM6",
-      "found_at": "2026-12-06T00:06:39+08:00",
-      "expires_at": "2026-12-06T10:53:05+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "5NBQ8E",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1227,5 +1205,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-12T16:02:52+00:00"
+  "updated_at": "2026-12-12T16:28:43+00:00"
 }
