@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "2VAM3C",
+      "source": "X @starup_ai（Grok 搜索）",
+      "source_url": "https://x.com/starup_ai/status/2131822415697285384",
+      "found_at": "2026-12-12T18:44:05+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "A5323N",
       "source": "X @jiangfengwhu202（Grok 搜索）",
       "source_url": "https://x.com/jiangfengwhu202/status/2131781896820629831",
@@ -1195,15 +1203,7 @@
       "found_at": "2026-12-06T04:24:02+00:00",
       "expires_at": "2026-12-08T04:23:21+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "5NBQ8E",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-05T17:37:22+00:00",
-      "expires_at": "2026-12-07T16:17:25+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-12T16:28:43+00:00"
+  "updated_at": "2026-12-12T20:30:14+00:00"
 }
