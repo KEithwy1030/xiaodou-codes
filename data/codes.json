@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YGH995",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-12T13:34:53+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "WNLY9E",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1209,25 +1217,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-05T14:31:32+00:00"
-    },
-    {
-      "code": "SH7H2E",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-05T13:24:00+00:00"
-    },
-    {
-      "code": "AC11YH",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-05T13:23:27+00:00"
-    },
-    {
-      "code": "JB78KB",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-05T13:03:30+00:00"
     }
   ],
-  "updated_at": "2026-12-12T12:38:08+00:00"
+  "updated_at": "2026-12-12T13:37:39+00:00"
 }
