@@ -35,7 +35,7 @@
 - 实测小豆：订餐厅、盯降价、叫车，3 处翻车 2 处惊喜：https://www.xiaodouzhinan.com/guides/xiaodou-hands-on.html
 - 不用邀请码，也能进小豆？三条路：https://www.xiaodouzhinan.com/guides/no-code-path.html
 - 别花钱买小豆邀请码：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes.html
-- 指令模板库（32 条）：https://www.xiaodouzhinan.com/templates.html
+- 指令模板库（40 条）：https://www.xiaodouzhinan.com/templates.html
 - 小豆玩家群（付费群购买页）：https://www.xiaodouzhinan.com/group-buy.html
 
 ## 攻略摘要
@@ -55,7 +55,7 @@
 - 别花钱买小豆邀请码：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes.html
   闲鱼一个码卖 80–88 元，还有先付押金、激活后交回新码才退押金的套路；公开码单次使用、48 小时过期，买来的也可能是已用过的。
 
-## 指令模板（32 条，点一下就能复制，照着说给小豆听）
+## 指令模板（40 条，点一下就能复制，照着说给小豆听）
 
 1. “每天早上 9 点，把昨天的行业动态整理成 5 条简报发我。”
 2. “盯着这款 AirPods Pro，降到 1500 以下就通知我。”
@@ -89,3 +89,11 @@
 30. “帮我查一下明天去杭州的高铁，最早一班几点出发。”
 31. “每天晚上 10 点半提醒我睡觉。”
 32. “每天早上 8 点提醒我吃药。”
+33. “帮我打电话问这家商场还有没有停车位，停一小时多少钱。”
+34. “房租到期前五天提醒我交房租。”
+35. “我爸妈生日提前三天提醒我，顺便帮我想想送什么。”
+36. “把这段会议记录整理成待办清单，谁负责、什么时候交都写清。”
+37. “盯着这件羽绒服，降到 600 以下就告诉我。”
+38. “明天去上海出差，帮我查天气，提醒我带什么衣服。”
+39. “每天提醒我喝够 8 杯水，下午 3 点还没喝够就再催一次。”
+40. “把我收藏的文章按主题整理一下，每篇用一句话说清讲了什么。”

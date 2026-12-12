@@ -35,5 +35,5 @@
 - 实测小豆：订餐厅、盯降价、叫车，3 处翻车 2 处惊喜：https://www.xiaodouzhinan.com/guides/xiaodou-hands-on.html
 - 不用邀请码，也能进小豆？三条路：https://www.xiaodouzhinan.com/guides/no-code-path.html
 - 别花钱买小豆邀请码：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes.html
-- 指令模板库（32 条）：https://www.xiaodouzhinan.com/templates.html
+- 指令模板库（40 条）：https://www.xiaodouzhinan.com/templates.html
 - 小豆玩家群（付费群购买页）：https://www.xiaodouzhinan.com/group-buy.html
