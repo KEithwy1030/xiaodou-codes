@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "WNLY9E",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-12T12:35:52+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "7ECXKU",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-12T12:35:11+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2QUAYC",
       "source": "X @Carryaid（Grok 搜索）",
       "source_url": "https://x.com/Carryaid/status/2131711258399592945",
@@ -1213,5 +1229,5 @@
       "found_at": "2026-12-05T13:03:30+00:00"
     }
   ],
-  "updated_at": "2026-12-12T11:23:13+00:00"
+  "updated_at": "2026-12-12T12:38:08+00:00"
 }
