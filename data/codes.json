@@ -55,6 +55,14 @@
       "expires_exact": true
     },
     {
+      "code": "N9G3KP",
+      "source": "NodeSeek（Keenable 搜索）",
+      "source_url": "https://nodeseek.com/post-1124744-1",
+      "found_at": "2026-12-12T11:53:00+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2QUAYC",
       "source": "X @Carryaid（Grok 搜索）",
       "source_url": "https://x.com/Carryaid/status/2131711258399592945",
@@ -1205,5 +1213,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-12T20:30:14+00:00"
+  "updated_at": "2026-12-13T01:58:22+00:00"
 }
