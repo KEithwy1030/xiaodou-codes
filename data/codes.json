@@ -29,6 +29,14 @@
       "expires_exact": true
     },
     {
+      "code": "A5323N",
+      "source": "X @jiangfengwhu202（Grok 搜索）",
+      "source_url": "https://x.com/jiangfengwhu202/status/2131781896820629831",
+      "found_at": "2026-12-12T16:03:05+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "YGH995",
       "source": "公共接力码池（网友分享）",
       "source_url": "https://qiangsi.github.io/xiaodou-codes/",
@@ -43,7 +51,21 @@
       "found_at": "2026-12-12T11:53:00+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
+    },
+    {
+      "code": "2QUAYC",
+      "source": "X @Carryaid（Grok 搜索）",
+      "source_url": "https://x.com/Carryaid/status/2131711258399592945",
+      "found_at": "2026-12-12T11:22:23+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "ZIJ9VA",
+      "source": "X @XiaoDouH（Grok 搜索）",
+      "source_url": "https://x.com/XiaoDouH/status/2131708178362667435",
+      "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-13T10:05:36+00:00"
+  "updated_at": "2026-12-13T13:10:36+00:00"
 }
