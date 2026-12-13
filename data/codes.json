@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YV5UFY",
+      "source": "X @WL263096（Grok 搜索）",
+      "source_url": "https://x.com/WL263096/status/2132240087111057825",
+      "found_at": "2026-12-13T22:23:46+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2G7XUL",
       "source": "X @Worldwide2060（Grok 搜索）",
       "source_url": "https://x.com/Worldwide2060/status/2132146124857434163",
@@ -87,5 +95,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-13T17:10:13+00:00"
+  "updated_at": "2026-12-13T23:10:07+00:00"
 }
