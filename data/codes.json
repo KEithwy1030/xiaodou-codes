@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "ATSDSD",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-13T06:55:33+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "EQL75Y",
       "source": "X @LeeWindlerkt（Grok 搜索）",
       "source_url": "https://x.com/LeeWindlerkt/status/2131984619734212685",
@@ -1197,5 +1205,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-13T06:05:24+00:00"
+  "updated_at": "2026-12-13T07:00:13+00:00"
 }
