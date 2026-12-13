@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "MZSP63",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-13T13:23:31+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "22ZTMY",
       "source": "GitHub 公开分享页",
       "source_url": "https://github.com/JianJjian/xiaodou-codes-share",
@@ -67,5 +75,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-13T13:10:36+00:00"
+  "updated_at": "2026-12-13T13:24:31+00:00"
 }
