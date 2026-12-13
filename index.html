@@ -716,12 +716,18 @@ async function submitCode() {
   } catch (e) { msg.textContent = '网络问题，没提交成功'; msg.style.color = '#C8401F'; }
 }
 
+let refreshStep = 0;
 function startRefresh() {
   if (refreshTimer) return;
-  refreshTimer = setInterval(() => loadCodes(false), 300000);
+  const delays = [30000, 30000, 30000, 30000, 60000, 60000, 120000, 300000];
+  const tick = () => {
+    loadCodes(false);
+    refreshTimer = setTimeout(tick, delays[Math.min(refreshStep++, delays.length - 1)]);
+  };
+  refreshTimer = setTimeout(tick, delays[Math.min(refreshStep++, delays.length - 1)]);
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { if (refreshTimer) { clearInterval(refreshTimer); refreshTimer = null; } }
+  if (document.hidden) { if (refreshTimer) { clearTimeout(refreshTimer); refreshTimer = null; } }
   else { startRefresh(); loadCodes(false); }
 });
 
