@@ -12,13 +12,17 @@
       "code": "22ZTMY",
       "source": "GitHub 公开分享页",
       "source_url": "https://github.com/JianJjian/xiaodou-codes-share",
-      "found_at": "2026-12-13T09:31:58+00:00"
+      "found_at": "2026-12-13T09:31:58+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
     },
     {
       "code": "6Z682A",
       "source": "GitHub 公开分享页",
       "source_url": "https://github.com/JianJjian/xiaodou-codes-share",
-      "found_at": "2026-12-13T09:31:58+00:00"
+      "found_at": "2026-12-13T09:31:58+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
     },
     {
       "code": "SN2L8H",
@@ -75,5 +79,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-13T13:24:31+00:00"
+  "updated_at": "2026-12-13T15:39:23+00:00"
 }
