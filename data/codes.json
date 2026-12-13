@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "EQL75Y",
+      "source": "X @LeeWindlerkt（Grok 搜索）",
+      "source_url": "https://x.com/LeeWindlerkt/status/2131984619734212685",
+      "found_at": "2026-12-13T05:28:38+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2VAM3C",
       "source": "X @starup_ai（Grok 搜索）",
       "source_url": "https://x.com/starup_ai/status/2131822415697285384",
@@ -1187,31 +1195,7 @@
       "found_at": "2026-12-06T08:17:21+00:00",
       "expires_at": "2026-12-08T01:22:41+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "HXAN8P",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-06T05:35:23+00:00",
-      "expires_at": "2026-12-06T10:06:32+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "H43C5U",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-06T05:21:45+00:00",
-      "expires_at": "2026-12-08T02:24:29+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "Q4Z2BN",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-06T04:24:02+00:00",
-      "expires_at": "2026-12-08T04:23:21+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-13T01:58:22+00:00"
+  "updated_at": "2026-12-13T06:05:24+00:00"
 }
