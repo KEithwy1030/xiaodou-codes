@@ -6,7 +6,6 @@
 <title>隐私政策 - 小豆指南</title>
 <meta name="description" content="小豆指南隐私政策：本站收集哪些信息、用来做什么、以及 Google Analytics 与 Google AdSense 的使用说明。">
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -14,8 +13,25 @@
   gtag('config', 'G-5GG8T9KELT');
 </script>
 <!-- Google AdSense - 小豆邀请码站 -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
-     crossorigin="anonymous"></script>
+<script>
+(function(){
+  function loadThirdPartyScripts(){
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT';
+    document.head.appendChild(ga);
+    var ads = document.createElement('script');
+    ads.async = true;
+    ads.crossOrigin = 'anonymous';
+    ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064';
+    document.head.appendChild(ads);
+  }
+  window.addEventListener('load', function(){
+    if (window.requestIdleCallback) window.requestIdleCallback(loadThirdPartyScripts, {timeout: 2500});
+    else window.setTimeout(loadThirdPartyScripts, 1200);
+  }, {once: true});
+})();
+</script>
 <style>
   :root {
     --paper: #FAF6EF;
