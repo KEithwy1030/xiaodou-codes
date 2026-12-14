@@ -7,7 +7,6 @@
 <meta name="description" content="小豆帮你做成了什么？这面墙只收真人真事：盯到一次降价、打通一通电话、赶上一次还款——只要是小豆真的帮你办成的事，都可以讲。">
 <link rel="canonical" href="https://www.xiaodouzhinan.com/stories.html">
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -15,8 +14,25 @@
   gtag('config', 'G-5GG8T9KELT');
 </script>
 <!-- Google AdSense - 小豆邀请码站 -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
-     crossorigin="anonymous"></script>
+<script>
+(function(){
+  function loadThirdPartyScripts(){
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT';
+    document.head.appendChild(ga);
+    var ads = document.createElement('script');
+    ads.async = true;
+    ads.crossOrigin = 'anonymous';
+    ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064';
+    document.head.appendChild(ads);
+  }
+  window.addEventListener('load', function(){
+    if (window.requestIdleCallback) window.requestIdleCallback(loadThirdPartyScripts, {timeout: 2500});
+    else window.setTimeout(loadThirdPartyScripts, 1200);
+  }, {once: true});
+})();
+</script>
 <style>
   :root {
     --paper: #FAF6EF;
