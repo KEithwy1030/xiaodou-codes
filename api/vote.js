@@ -20,9 +20,7 @@ module.exports = async (req, res) => {
   const vote = body.vote;
   if (!/^[A-Z0-9]{6}$/.test(code)) { res.status(400).json({ ok: false, error: '邀请码格式不对' }); return; }
   if (vote !== 'up' && vote !== 'down') { res.status(400).json({ ok: false, error: '投票值不对' }); return; }
-  // Encoding the direction in the path lets /api/codes count new votes without
-  // fetching every vote file's body. The body remains for old-reader compatibility.
-  const pathname = 'votes/' + code + '-' + vote + '-' + Date.now() + '-' + rand(6) + '.json';
+  const pathname = 'votes/' + code + '-' + Date.now() + '-' + rand(6) + '.json';
   try {
     const r = await fetch(BLOB_BASE + '/' + pathname, {
       method: 'PUT',
