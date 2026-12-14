@@ -17,6 +17,22 @@
       "expires_exact": true
     },
     {
+      "code": "VCEJJJ",
+      "source": "X @solstice0808（Grok 搜索）",
+      "source_url": "https://x.com/solstice0808/status/2132504132552741233",
+      "found_at": "2026-12-14T15:52:59+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "X2DBD6",
+      "source": "X @jawbww（Grok 搜索）",
+      "source_url": "https://x.com/jawbww/status/2132501674271158467",
+      "found_at": "2026-12-14T15:43:13+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "K9US7M",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1133,13 +1149,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-07T17:32:05+00:00"
-    },
-    {
-      "code": "FUCK14",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-07T16:38:42+00:00"
     }
   ],
-  "updated_at": "2026-12-14T16:23:04+00:00"
+  "updated_at": "2026-12-14T16:44:05+00:00"
 }
