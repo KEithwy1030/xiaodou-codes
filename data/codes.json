@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "V4BLJ5",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-14T02:34:03+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "XL4Z64",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1129,5 +1137,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-14T01:54:27+00:00"
+  "updated_at": "2026-12-14T02:34:32+00:00"
 }
