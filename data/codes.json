@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "2ALNXQ",
+      "source": "LINUX DO（Keenable 搜索）",
+      "source_url": "https://linux.do/t/topic/3362380/1",
+      "found_at": "2026-12-14T17:45:14+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "DY3EFB",
       "source": "公共接力码池（网友分享）",
       "source_url": "https://qiangsi.github.io/xiaodou-codes/",
@@ -1143,13 +1151,7 @@
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-07T18:12:07+00:00"
-    },
-    {
-      "code": "NI2UAT",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-07T17:32:05+00:00"
     }
   ],
-  "updated_at": "2026-12-14T16:44:05+00:00"
+  "updated_at": "2026-12-14T17:57:55+00:00"
 }
