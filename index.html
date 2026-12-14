@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="/data/codes.json" as="fetch" crossorigin="anonymous" fetchpriority="high">
+<link rel="preload" href="/xiaodou-mascot.jpg" as="image" fetchpriority="high">
 <title>小豆邀请码今日最新（12月14日更新）| 小豆指南</title>
 <meta name="description" content="小豆指南：今日新增 1 条小豆邀请码，最新 1 个 4 小时前到；点码复制，去小豆 App 里填。">
 <link rel="icon" href="/xiaodou-mascot.jpg">
@@ -20,17 +22,32 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"小豆指南","url":"https://www.xiaodouzhinan.com/","description":"小豆（豆包旗下 AI 个人助理）邀请码聚合，实时更新的公开邀请码；还有用法攻略和指令模板。","inLanguage":"zh-CN"}
 </script>
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-5GG8T9KELT');
   function track(name, params){ try{ gtag('event', name, params||{}); }catch(e){} }
+  // Load third-party measurement and auto ads after the first paint so they
+  // cannot compete with the code snapshot and the page's first interaction.
+  function loadThirdPartyScripts(){
+    if (window.__xdThirdPartyLoaded) return;
+    window.__xdThirdPartyLoaded = true;
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT';
+    document.head.appendChild(ga);
+    var ads = document.createElement('script');
+    ads.async = true;
+    ads.crossOrigin = 'anonymous';
+    ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064';
+    document.head.appendChild(ads);
+  }
+  window.addEventListener('load', function(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadThirdPartyScripts, {timeout: 2500});
+    else setTimeout(loadThirdPartyScripts, 1200);
+  }, {once:true});
 </script>
-<!-- Google AdSense - 小豆邀请码站 -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
-     crossorigin="anonymous"></script>
 <style>
   :root {
     --paper: #FAF6EF;
@@ -390,7 +407,15 @@
 
 <script>
 const voted = JSON.parse(localStorage.getItem('xd_voted') || '{}');
-let allCodes = [];
+// Keep the server-rendered codes immediately interactive while the fresh
+// same-origin snapshot and live API request load in parallel.
+let allCodes = Array.from(document.querySelectorAll('#list .card[data-code]')).map(card => ({
+  code: card.getAttribute('data-code'),
+  found_at: null,
+  likely_expired: card.classList.contains('stale'),
+  up: 0,
+  down: 0,
+}));
 let visibleCount = 3;
 let staleOpen = false;
 let lastSig = '';
@@ -398,6 +423,7 @@ let firstLoadDone = false;
 let lastCopiedCode = null;
 let freshOnlyMode = false;
 let refreshTimer = null;
+let apiLoaded = false;
 
 // 占位假码（比如从聚合站抓回来的示例码）不进池子、不计数
 const PLACEHOLDER_CODES = new Set(['ABC123', '123456', 'ABCDEF', 'FEDCBA', 'XXXXXX']);
@@ -507,6 +533,58 @@ function renderCodes() {
   }
 }
 
+function signatureFor(codes) {
+  return codes.map(c => c.code + ':' + (c.up || 0) + ':' + (c.down || 0) + ':' + !!c.likely_expired).join('|');
+}
+
+function updateCodeSummary(codes, updatedAt) {
+  document.getElementById('stat').textContent = updatedAt
+    ? '码池 ' + codes.length + ' 个 · 更新于 ' + new Date(updatedAt).toLocaleString('zh-CN', {hour12: false})
+    : '本地快照 ' + codes.length + ' 个 · 正在获取最新数据';
+  document.getElementById('heroCount').textContent = codes.length;
+  const todayStr = new Date().toDateString();
+  const nToday = codes.filter(c => c.found_at && new Date(c.found_at).toDateString() === todayStr).length;
+  const newest = codes[0];
+  const setText = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+  setText('freshPool', codes.length);
+  setText('freshToday', nToday);
+  if (newest && newest.found_at) setText('freshNewest', timeAgo(newest.found_at));
+  setText('faqTodayNew', nToday);
+}
+
+function finishFirstRender() {
+  if (firstLoadDone) return;
+  firstLoadDone = true;
+  if (location.hash) {
+    const target = document.querySelector(location.hash);
+    if (target) target.scrollIntoView();
+  }
+}
+
+async function loadLocalSnapshot() {
+  try {
+    const r = await fetch('/data/codes.json');
+    if (!r.ok) return;
+    const d = await r.json();
+    if (apiLoaded) return;
+    const now = Date.now();
+    const codes = (d.codes || []).filter(c => !isPlaceholder(String(c.code || '').toUpperCase())).map(c => {
+      const code = String(c.code || '').toUpperCase();
+      const found = c.found_at || c.created_at || null;
+      const t = found ? new Date(found).getTime() : 0;
+      const exp = c.expires_at && c.expires_exact ? new Date(c.expires_at).getTime() : 0;
+      return { ...c, code, found_at: found, up: 0, down: 0, likely_expired: exp ? now > exp : (!!t && now - t > 48 * 3600 * 1000) };
+    });
+    allCodes = codes;
+    lastSig = signatureFor(codes);
+    updateCodeSummary(codes, d.updated_at);
+    renderCodes();
+    finishFirstRender();
+  } catch (e) {
+    // The codes already present in HTML remain available if the snapshot fails.
+  }
+}
+
 function showMore() {
   visibleCount += 20;
   renderCodes();
@@ -518,23 +596,14 @@ function toggleStale() {
 }
 
 async function loadCodes(force) {
-  const list = document.getElementById('list');
   try {
     const r = await fetch('/api/codes');
+    if (!r.ok) throw new Error('codes request failed: ' + r.status);
     const d = await r.json();
     const codes = (d.codes || []).filter(c => !isPlaceholder(c.code));
-    const sig = codes.map(c => c.code + ':' + (c.up || 0) + ':' + (c.down || 0) + ':' + !!c.likely_expired).join('|');
-    document.getElementById('stat').textContent =
-      '码池 ' + codes.length + ' 个 · 更新于 ' + (d.updated_at ? new Date(d.updated_at).toLocaleString('zh-CN', {hour12: false}) : '—');
-    document.getElementById('heroCount').textContent = codes.length;
-    // 新鲜度那句：池子数 · 今日新增 · 最新 1 个多久前到（静态快照写的是同一组数，JS 加载后换成实时数）
-    const todayStr = new Date().toDateString();
-    const nToday = codes.filter(c => c.found_at && new Date(c.found_at).toDateString() === todayStr).length;
-    const newest = codes[0];
-    const setText = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
-    setText('freshPool', codes.length);
-    setText('freshToday', nToday);
-    if (newest && newest.found_at) setText('freshNewest', timeAgo(newest.found_at));
+    apiLoaded = true;
+    updateCodeSummary(codes, d.updated_at);
+    const sig = signatureFor(codes);
     if (!force && sig === lastSig) return; // 没变化就不碰页面，防抖动
     // 记下当前屏幕顶上那张卡，画完还原滚动位置
     let anchorCode = null, anchorTop = 0;
@@ -550,32 +619,30 @@ async function loadCodes(force) {
       const el = document.querySelector('#list .card[data-code="' + anchorCode + '"]');
       if (el) window.scrollBy(0, el.getBoundingClientRect().top - anchorTop);
     }
-    if (!firstLoadDone) {
-      firstLoadDone = true;
-      if (location.hash) { // 首次加载画完后重定位一次，修 /#guides 落错位置
-        const target = document.querySelector(location.hash);
-        if (target) target.scrollIntoView();
-      }
-    }
+    finishFirstRender();
   } catch (e) {
-    list.innerHTML = '<div class="empty">拉取失败，点刷新再试一次。</div>';
+    // Keep the HTML/local snapshot usable while the live API is unavailable.
+    if (allCodes.length) document.getElementById('stat').textContent = '显示本地码池 · 点刷新重试';
+    else document.getElementById('stat').textContent = '拉取失败，点刷新再试一次';
   }
 }
 
 function copyCode(code, cardEl) {
   if (!cardEl || !cardEl.querySelector) return;
-  const btn = cardEl.querySelector('.copy-btn');
   const done = () => {
+    // Snapshot/API rendering may replace the card while the clipboard promise resolves.
+    const activeCard = document.querySelector('#list .card[data-code="' + code + '"]') || cardEl;
+    const btn = activeCard.querySelector('.copy-btn');
     // 清掉上一张卡的已复制状态（新复制一张，旧的就恢复）
     const prev = document.querySelector('.card.copied');
-    if (prev && prev !== cardEl) {
+    if (prev && prev !== activeCard) {
       prev.classList.remove('copied');
       const pb = prev.querySelector('.copy-btn');
       if (pb) { pb.textContent = '复制'; pb.classList.remove('done'); }
     }
     lastCopiedCode = code;
     track('copy_code', {source: 'card'});
-    cardEl.classList.add('copied');
+    activeCard.classList.add('copied');
     if (btn) { btn.textContent = '已复制 ✓'; btn.classList.add('done'); }
     // 下一步固定在码池顶部，一直留着，直到再复制下一张
     const bar = document.getElementById('copyNextBar');
@@ -584,7 +651,11 @@ function copyCode(code, cardEl) {
       bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上，<a href="/group-buy.html">进群蹲下一批新码</a>。领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
     }
   };
-  const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
+  const fail = () => {
+    const activeCard = document.querySelector('#list .card[data-code="' + code + '"]') || cardEl;
+    const btn = activeCard.querySelector('.copy-btn');
+    if (btn) btn.textContent = '长按码手动复制';
+  };
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(code).then(done).catch(fail); }
   else { const t = document.createElement('textarea'); t.value = code; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (e) { fail(); } document.body.removeChild(t); }
 }
@@ -731,7 +802,7 @@ document.addEventListener('visibilitychange', () => {
   else { startRefresh(); loadCodes(false); }
 });
 
-loadCodes(false);
+loadLocalSnapshot().then(function(){ return loadCodes(false); });
 startRefresh();
 </script>
 <script>
