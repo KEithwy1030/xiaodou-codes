@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "4HTXNY",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-15T04:57:55.045148+00:00"
+    },
+    {
       "code": "D2NJOP",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1029,5 +1035,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-15T04:57:53+00:00"
+  "updated_at": "2026-12-15T05:02:37+00:00"
 }
