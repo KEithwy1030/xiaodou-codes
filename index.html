@@ -199,6 +199,14 @@
   .popup-card p{font-size:14.5px;color:var(--ink2);margin:0 0 16px;line-height:1.65}
   .popup-card .popup-btn{display:block;background:var(--blue);color:#fff;font-weight:800;font-size:17px;padding:14px;border-radius:12px;box-shadow:0 10px 22px -8px rgba(46,124,246,.6)}
   .popup-card .popup-sub{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+  
+  .home-sticky{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:55;background:var(--surface,#fff);border:1.5px solid var(--blue);border-radius:14px;padding:10px 12px;display:none;align-items:center;gap:10px;box-shadow:0 14px 34px -12px rgba(34,29,21,.4)}
+  .home-sticky.show{display:flex}
+  .home-sticky .hs-text{flex:1;font-size:13.5px;line-height:1.4}
+  .home-sticky .hs-text b{color:var(--blue-dark)}
+  .home-sticky a{background:var(--blue);color:#fff;font-weight:800;font-size:15px;padding:11px 16px;border-radius:10px;white-space:nowrap}
+  .home-sticky button{border:none;background:transparent;color:var(--muted);font-size:18px;padding:4px;cursor:pointer}
+  @media(min-width:721px){.home-sticky{display:none!important}}
   .popup-close{position:absolute;top:8px;right:10px;border:none;background:transparent;font-size:22px;color:var(--muted);cursor:pointer;padding:6px 10px;line-height:1}
 </style>
 <meta name="msvalidate.01" content="BA786F13CB3C53CD5FFDFFE14B6D2887" />
@@ -265,7 +273,7 @@
     <div class="group-banner" data-impression="notify_line"><div class="gb-text"><b>没抢到？<em>新码一到，群里先说</em></b><span>不用天天刷站蹲，群友还会互传码 · ¥19.9 一次买断</span></div><a class="gb-btn" href="/group-buy.html" data-track="notify_click">进群蹲码</a></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="5D4JKW" onclick="copyCode('5D4JKW', this)"><div class="row"><div><span class="code">5D4JKW</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('5D4JKW', this.closest('.card'))">复制</button></div><div class="fresh-line">23 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="LMSGS8" onclick="copyCode('LMSGS8', this)"><div class="row"><div><span class="code">LMSGS8</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('LMSGS8', this.closest('.card'))">复制</button></div><div class="fresh-line">29 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="4HTXNY" onclick="copyCode('4HTXNY', this)"><div class="row"><div><span class="code">4HTXNY</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('4HTXNY', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月17日</div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="5D4JKW" onclick="copyCode('5D4JKW', this)"><div class="row"><div><span class="code">5D4JKW</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('5D4JKW', this.closest('.card'))">复制</button></div><div class="fresh-line">34 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="LMSGS8" onclick="copyCode('LMSGS8', this)"><div class="row"><div><span class="code">LMSGS8</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('LMSGS8', this.closest('.card'))">复制</button></div><div class="fresh-line">40 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="4HTXNY" onclick="copyCode('4HTXNY', this)"><div class="row"><div><span class="code">4HTXNY</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('4HTXNY', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月17日</div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -756,27 +764,38 @@ document.addEventListener('click', function(e){
 <div class="popup-mask" id="groupPopup" role="dialog" aria-modal="true" aria-label="进群引导">
   <div class="popup-card">
     <button class="popup-close" id="popupClose" type="button" aria-label="关闭">×</button>
-    <h3>新码一到，<em>群里先说</em></h3>
-    <p>公开码几分钟就被领走，刷站经常慢一步。进小豆玩家群，新码一进池就通知你，群友还会互传码。¥19.9 一次买断，不订阅。</p>
-    <a class="popup-btn" id="popupBtn" href="/group-buy.html">进群蹲新码</a>
+    <h3>蹲了几天，<em>还没领到？</em></h3>
+    <p>公开码几分钟就被领走，刷站经常慢一步。进小豆玩家群，新码一进池就通知你，群友还会互传码。¥19.9 一次买断，不订阅；不保证抢到，保证第一时间知道。</p>
+    <a class="popup-btn" id="popupBtn" href="/group-buy.html">¥19.9 进群蹲新码</a>
     <a class="popup-sub" href="https://t.me/xiaodouzhinan" target="_blank" rel="noopener" id="popupFree">先免费进群看看 →</a>
   </div>
 </div>
 <script>
 (function(){
-  var shown=false, copied=false;
-  try{ if(sessionStorage.getItem('groupPopupDone')) return; }catch(e){}
-  function done(){ try{sessionStorage.setItem('groupPopupDone','1');}catch(e){} }
+  // 触发按研究改：滚动40%+停留15秒，或第二次复制后，或桌面退出意图；3天限频一次
+  try{ var last=+localStorage.getItem('groupPopupAt')||0; if(Date.now()-last<3*24*3600*1000) return; }catch(e){}
+  var shown=false, copies=0, t0=Date.now(), scrolled=false;
   function show(trigger){
-    if(shown) return; shown=true; done();
+    if(shown) return; shown=true;
+    try{localStorage.setItem('groupPopupAt',String(Date.now()));}catch(e){}
     var m=document.getElementById('groupPopup'); if(!m) return;
     m.classList.add('show'); track('popup_impression',{trigger:trigger});
   }
   function hide(){ var m=document.getElementById('groupPopup'); if(m) m.classList.remove('show'); }
-  setTimeout(function(){ show('dwell45'); }, 45000);
+  function maybeScroll(){
+    var h=document.documentElement;
+    var pct=(window.scrollY+window.innerHeight)/Math.max(h.scrollHeight,1);
+    if(pct>=0.4) scrolled=true;
+    if(scrolled && Date.now()-t0>=15000) show('scroll_dwell');
+  }
+  window.addEventListener('scroll',maybeScroll,{passive:true});
+  setTimeout(maybeScroll,16000);
   document.addEventListener('click',function(e){
     var t=e.target.closest?e.target.closest('.copy-btn,.card,#flipCopy'):null;
-    if(t && !copied){ copied=true; setTimeout(function(){ show('after_copy'); }, 6000); }
+    if(t){ copies++; if(copies>=2) setTimeout(function(){ show('second_copy'); },8000); }
+  });
+  document.addEventListener('mouseout',function(e){
+    if(!e.relatedTarget && e.clientY<8 && Date.now()-t0>=20000) show('exit_intent');
   });
   var c=document.getElementById('popupClose');
   if(c) c.addEventListener('click',function(){ track('popup_close',{}); hide(); });
@@ -786,6 +805,26 @@ document.addEventListener('click', function(e){
   if(b) b.addEventListener('click',function(){ track('popup_click',{target:'buy'}); track('group_click',{from:location.pathname,position:'popup'}); });
   var f=document.getElementById('popupFree');
   if(f) f.addEventListener('click',function(){ track('popup_click',{target:'free'}); });
+})();
+</script>
+
+<div class="home-sticky" id="homeSticky">
+  <div class="hs-text"><b>没抢到？</b>新码一到群里先说<br>¥19.9 一次买断</div>
+  <a href="/group-buy.html" id="hsBtn">进群蹲码</a>
+  <button id="hsClose" type="button" aria-label="关闭">×</button>
+</div>
+<script>
+(function(){
+  try{ if(sessionStorage.getItem('homeStickyDone')) return; }catch(e){}
+  var bar=document.getElementById('homeSticky'); if(!bar||window.innerWidth>720) return;
+  var shown=false;
+  function chk(){
+    if(shown||window.scrollY<700) return; shown=true;
+    bar.classList.add('show'); track('sticky_impression',{page:'home'});
+  }
+  window.addEventListener('scroll',chk,{passive:true});
+  document.getElementById('hsBtn').addEventListener('click',function(){ track('sticky_click',{page:'home'}); track('group_click',{from:location.pathname,position:'sticky'}); });
+  document.getElementById('hsClose').addEventListener('click',function(){ bar.classList.remove('show'); track('sticky_close',{page:'home'}); try{sessionStorage.setItem('homeStickyDone','1');}catch(e){} });
 })();
 </script>
 </body>
