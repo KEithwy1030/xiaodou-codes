@@ -97,7 +97,6 @@
   .who-for{text-align:center;font-size:13.5px;color:var(--ink2);margin:0 0 12px}
   .who-for b{color:var(--blue-dark)}
   .anchor{text-decoration:line-through;color:var(--muted);font-size:16px;font-weight:400}
-  .limit-line{text-align:center;font-size:13px;color:var(--ink2);background:#fff;border:1px dashed var(--blue-card-line);border-radius:10px;padding:8px 10px;margin:0 0 12px;line-height:1.55}
   .proof{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:12px 0 0}
   .proof b{color:var(--blue-dark);font-size:15px}
   .sample{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:14px 0}
@@ -111,6 +110,24 @@
   .sticky-bar .sp b{color:var(--blue);font-size:19px}
   .sticky-bar .sp span{display:block;font-size:11.5px;color:var(--muted)}
   .sticky-bar a{flex:1;background:var(--blue);color:#fff;font-weight:800;font-size:16px;text-align:center;padding:13px;border-radius:12px}
+
+  /* 对齐专项：hero 全居中轴，间距 12/14 成体系 */
+  .hero-hook{text-align:center;padding:20px 18px}
+  .br-m{display:none}
+  .hero-hook h1{text-align:center;text-wrap:balance;margin:0 0 8px}
+  .who-for{margin:0 0 14px}
+  .benefits{align-items:stretch;margin:0 0 16px}
+  .benefit{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px 6px}
+  .price-line{flex-wrap:nowrap;margin:0 0 14px}
+  .anchor{font-size:14px;white-space:nowrap}
+  .price-line .per{white-space:nowrap}
+  .pay-note{margin:10px 0 0}
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0;text-align:center}
+  .proof span{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:nowrap;white-space:nowrap}
+  details.tiers-fold,.sample,.faq details{padding:14px 16px;margin:14px 0}
+  .faq h2{margin:22px 0 4px}
+  .sample .msg{margin:8px 0 0}
+  @media(max-width:520px){.hero-hook{padding:18px 14px}.hero-hook h1{font-size:22px}.br-m{display:block}.anchor{font-size:12.5px}.price-line{gap:8px}.price-line .per{font-size:12.5px}.proof{font-size:12px;gap:4px}.proof b{font-size:13.5px}}
   @media(max-width:720px){.sticky-bar{display:flex}body{padding-bottom:76px}}
   @media(max-width:520px){.hero-hook{padding:15px 14px}.hero-hook h1{font-size:23px}.benefit b{font-size:13.5px}.benefit span{font-size:11.5px}.price-line .now{font-size:34px}}
 </style>
@@ -135,7 +152,7 @@
 <div class="wrap">
   <a class="back" href="/">← 回首页领码</a>
   <div class="hero-hook">
-    <h1>新码一到，<em>群里先说</em>，不用天天刷站</h1>
+    <h1>新码一到，<em>群里先说</em><span class="br-m"></span>不用天天刷站</h1>
     <p class="who-for">适合<b>蹲了几天还没领到码</b>的人</p>
     <div class="benefits">
       <div class="benefit"><b>每天新码汇总</b><span>当日新码贴进群<span id="todayNew"></span></span></div>
@@ -143,10 +160,9 @@
       <div class="benefit"><b>新玩法先说</b><span>AI 玩法先知道</span></div>
     </div>
     <div class="price-line"><span class="anchor">以后最高 ¥69.9</span><span class="now">¥19.9</span><span class="per">一次买断 · 前 100 人</span></div>
-    <p class="limit-line">买的是<b>新码提醒</b>，不是码，不保证抢到。</p>
     <a class="btn-pay" onclick="track('buy_click',{position:'hero'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">¥19.9 进群蹲新码</a>
-    <p class="pay-note">微信 / 支付宝 · 不自动续费 · 付完回入群页<br>Telegram 群，需装 Telegram；结账切 CNY。</p>
-    <div class="proof"><span><b id="proofToday">今日有新码</b></span><span>每天约 <b>500 人</b>领码</span><span>已有人付费进群</span></div>
+    <p class="pay-note">微信 / 支付宝 · 不自动续费<br>需装 Telegram · 结账切 CNY</p>
+    <div class="proof"><span><b id="proofToday">今日有新码</b></span><span>每天约 <b>500 人</b></span><span>已有人付费进群</span></div>
   </div>
 
   <details class="tiers-fold">
@@ -168,15 +184,11 @@
 
   <div class="faq">
     <h2>常见问题</h2>
-    <details><summary>付了钱就一定能拿到码吗？</summary><p>不能。只保证第一时间通知，抢到看手速。</p></details>
     <details><summary>付完怎么进群？</summary><p>付完自动回入群页，点链接进群。</p></details>
     <details><summary>会不会自动续费？</summary><p>不会，一次买断。</p></details>
     <details><summary>没装 Telegram 能进吗？</summary><p>要先装 Telegram，装不了先别付。</p></details>
     <details><summary>为什么以后会涨价？</summary><p>阶梯价：¥19.9 起，最高 ¥69.9 封顶。</p></details>
   </div>
-
-  <p class="pay-note">群里不卖码、不发假码。</p>
-
 
   <div class="hero-hook" style="text-align:center">
     <h1 style="font-size:22px">不想再蹲了？</h1>
@@ -185,7 +197,7 @@
   </div>
 
   <footer>
-    独立社区项目，与字节跳动、豆包无隶属。码来自公开渠道，不保证可用。<br>
+    独立社区项目，与字节跳动、豆包无隶属。<br>
     <a href="/privacy.html">隐私政策</a>
   </footer>
 </div>
