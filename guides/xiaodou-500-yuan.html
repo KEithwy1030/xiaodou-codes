@@ -44,99 +44,44 @@
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
      crossorigin="anonymous"></script>
-<style>
-  :root {
-    --paper: #FAF6EF;
-    --card: #FFFFFF;
-    --ink: #221D15;
-    --ink2: #5D5647;
-    --muted: #9C937E;
-    --line: #E8DFCB;
-    --blue: #2E7CF6;
-    --blue-dark: #1F66D1;
-    --blue-soft: #E3EDFD;
-    --vermillion: #C8401F;
-    --warn-bg: #FDF6EC;
-    --warn-line: #F0D9C8;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; }
-  a { color: var(--blue); text-decoration: none; }
-  h1, h2 { font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
-  header { position: sticky; top: 0; z-index: 10; background: rgba(250, 246, 239, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-  .bar { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .brand { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
-  .brand-icon { width: 34px; height: 34px; border-radius: 9px; display: block; box-shadow: 0 1px 3px rgba(34, 29, 21, .18); }
-  nav { display: flex; gap: 14px; font-size: 14px; }
-  nav a { color: var(--ink2); }
-  nav a:hover { color: var(--blue); }
-  @media (max-width: 520px) {
-    nav a.opt { display: none; }
-  }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 40px; }
-  .back { display: inline-block; margin: 20px 0 0; font-size: 14px; }
-  article h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 6px; }
-  .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
-  article p { font-size: 16px; margin: 0 0 14px; color: var(--ink); }
-  article p.lead { color: var(--ink2); }
-  .note { background: var(--warn-bg); border: 1px solid var(--warn-line); border-left: 4px solid var(--vermillion); color: #7A4A21; border-radius: var(--radius); padding: 14px 16px; font-size: 15px; line-height: 1.7; margin: 18px 0; }
-  .note b { color: var(--vermillion); }
-  article h2 { font-size: 21px; margin: 28px 0 8px; border-top: 1px solid var(--line); padding-top: 20px; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0 18px; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { background: var(--blue-soft); color: var(--ink); font-size: 14px; }
-  td b { color: var(--ink); }
-  .item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); }
-  .item h3 { font-size: 17px; margin: 0 0 4px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
-  .item h3 .n { color: var(--blue-dark); margin-right: 6px; }
-  .item p { font-size: 15px; color: var(--ink2); margin: 0; }
-  .item p b { color: var(--ink); }
-  .item .verdict { display: block; margin-top: 8px; padding: 10px 12px; background: var(--blue-soft); border-radius: 10px; font-size: 15px; color: var(--ink); }
-  .cta { background: var(--blue-soft); border: 1px solid #C9DCF8; border-radius: var(--radius); padding: 18px; margin: 24px 0; text-align: center; }
-  .cta p { margin: 0 0 12px; font-size: 15px; color: var(--ink2); }
-  .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; font-size: 16px; font-weight: 700; background: var(--blue); color: #fff; }
-  .btn:hover { background: var(--blue-dark); }
-  .top-cta { text-align: center; margin: 4px 0 18px; }
-  .next { font-size: 14px; color: var(--ink2); margin-top: 8px; }
-  footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
-</style>
+<link rel="icon" href="../xiaodou-mascot.jpg">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="bar">
     <a class="brand" href="/">
-      <img class="brand-icon" src="/xiaodou-mascot.jpg" alt="小豆">
+      <img class="brand-icon" src="../xiaodou-mascot.jpg" alt="小豆">
       小豆指南
     </a>
-    <nav>
-      <a href="/#codes">邀请码</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#codes">码池</a>
       <a href="/#guides">攻略</a>
-      <a class="opt" href="/#templates">模板</a>
-      <a class="opt" href="/#updates">更新</a>
+      <a href="/templates.html">模板</a>
+      <a class="nav-pill" href="/group-buy.html">小豆玩家群</a>
     </nav>
   </div>
 </header>
 
 <div class="wrap">
-  <a class="back" href="/">← 回小豆指南首页</a>
+  <a class="back-link" href="/">← 返回首页码池</a>
   <article>
     <h1>小豆 500 元/月值不值？先看你是不是这 4 种人</h1>
     <div class="meta">2026 年 12 月 1 日 · 攻略 · 小豆指南</div>
-    <div class="top-cta"><a class="btn" href="/#codes">回码池领码 ↓</a></div>
+    <div class="top-cta"><a class="btn btn-primary" href="/#codes">去首页码池领码 →</a></div>
     <p class="lead">先给结论：价格是真的，App Store 的订阅页上写得明明白白；但完整权益官方还没公布，只亮了价格、没亮每档具体多什么。现在就掏 500 元，等于先付钱、后看权益。所以别先问“500 元贵不贵”，先问“你是哪种人”。</p>
 
     <div class="note">⚠️ <b>先说一句重要的：</b>官方回应过，目前还在测试阶段，正式上线另行公告，免费版不会消失。也就是说，今天这个价目表是公测期的测试价，权益和价格都可能变。下面所有数字以 App 内实际显示为准，公测期随时可能调整。</div>
 
     <h2>四档定价，先看表</h2>
-    <table>
+    <div class="table-wrap"><table>
       <tr><th>档位</th><th>包月</th><th>包年</th><th>大概给什么</th></tr>
       <tr><td><b>免费</b></td><td>0 元</td><td>—</td><td>基础对话和联网搜索不限次数；新号入场有一定免费额度，一个月到期</td></tr>
       <tr><td><b>标准</b></td><td>68 元</td><td>688 元</td><td>付费三档里最低的一档，日常代办够用</td></tr>
       <tr><td><b>加强</b></td><td>200 元</td><td>2048 元</td><td>额度更多、定时任务更多，适合重度用</td></tr>
       <tr><td><b>高级</b></td><td>500 元</td><td>5088 元</td><td>最高档，额度最多，面向把小豆当生产力的人</td></tr>
-    </table>
+    </table></div>
     <p>据实测博主在 App 内看到的：三档付费对应的额度分别是 9000、24000、60000，多出来的是更强的模型、更多定时任务和视频生成能力。新号免费额度是 7200 加赠送 2400，一共 9600，一个月到期；邀请好友成功，双方各得 2400 额度。这些数字来自实测记录，不是官方公告，付费前请以你手机 App 内显示的为准。</p>
 
     <h2>4 种人，对号入座</h2>
@@ -172,19 +117,23 @@
     <p>普通人 68 元档到顶，500 元档只留给靠它省时间赚钱的人，而且最好等官方把完整权益亮出来再买。今天最划算的动作不是掏钱，是先用免费额度把小豆真正用起来——用满两周，你自然知道自己是哪种人。</p>
 
     <div class="cta">
-      <p id="poolLive"><a href="/#codes">回码池看看 →</a></p>
-      <a class="btn" href="/#codes">回码池领码 ↓</a>
+      <p id="poolLive">最新公开码持续更新中</p>
+      <a class="btn btn-primary" href="/#codes">去首页码池领码 →</a>
     </div>
 
-    <p class="next">想第一时间知道新码？<a href="/group-buy.html">进小豆玩家群，新码一到群里先说 →</a></p>
-    <p class="next">下一篇：<a href="/guides/xiaodou-hands-on.html">实测小豆：订餐厅、盯降价、叫车</a>（12 月 2 日更新）</p>
+    <p class="next">不想反复刷站？<a href="/group-buy.html">加入小豆玩家群，新码一到群里先通知 →</a></p>
+    <p class="next">下一篇：<a href="/guides/xiaodou-hands-on.html">实测小豆：订餐厅、盯降价、叫车</a></p>
   </article>
 
-  <footer>
-    小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系。<br>
-    码全部来自公开渠道（论坛、社交平台、聚合站），本站无法保证每个码都可用——能用就尽快填，失效了请点“失效”帮后面的人排雷。<br>
-    邀请码买卖与本站无关，买码请三思。<br>
-    <a href="/privacy.html">隐私政策</a>
+  <footer class="site-footer">
+    <div>小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系；码来自公开渠道与网友自发回传，请勿买卖邀请码。</div>
+    <div class="footer-links">
+      <a href="/">首页码池</a>
+      <a href="/templates.html">40 条指令模板</a>
+      <a href="/stories.html">真实用法投稿</a>
+      <a href="/group-buy.html">小豆玩家群</a>
+      <a href="/privacy.html">隐私政策</a>
+    </div>
   </footer>
 </div>
 <script>

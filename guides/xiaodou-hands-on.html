@@ -44,87 +44,32 @@
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
      crossorigin="anonymous"></script>
-<style>
-  :root {
-    --paper: #FAF6EF;
-    --card: #FFFFFF;
-    --ink: #221D15;
-    --ink2: #5D5647;
-    --muted: #9C937E;
-    --line: #E8DFCB;
-    --blue: #2E7CF6;
-    --blue-dark: #1F66D1;
-    --blue-soft: #E3EDFD;
-    --vermillion: #C8401F;
-    --warn-bg: #FDF6EC;
-    --warn-line: #F0D9C8;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; }
-  a { color: var(--blue); text-decoration: none; }
-  h1, h2 { font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
-  header { position: sticky; top: 0; z-index: 10; background: rgba(250, 246, 239, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-  .bar { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .brand { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
-  .brand-icon { width: 34px; height: 34px; border-radius: 9px; display: block; box-shadow: 0 1px 3px rgba(34, 29, 21, .18); }
-  nav { display: flex; gap: 14px; font-size: 14px; }
-  nav a { color: var(--ink2); }
-  nav a:hover { color: var(--blue); }
-  @media (max-width: 520px) {
-    nav a.opt { display: none; }
-  }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 40px; }
-  .back { display: inline-block; margin: 20px 0 0; font-size: 14px; }
-  article h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 6px; }
-  .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
-  article p { font-size: 16px; margin: 0 0 14px; color: var(--ink); }
-  article p.lead { color: var(--ink2); }
-  .note { background: var(--warn-bg); border: 1px solid var(--warn-line); border-left: 4px solid var(--vermillion); color: #7A4A21; border-radius: var(--radius); padding: 14px 16px; font-size: 15px; line-height: 1.7; margin: 18px 0; }
-  .note b { color: var(--vermillion); }
-  article h2 { font-size: 21px; margin: 28px 0 8px; border-top: 1px solid var(--line); padding-top: 20px; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0 18px; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { background: var(--blue-soft); color: var(--ink); font-size: 14px; }
-  td b { color: var(--ink); }
-  .item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(34, 29, 21, .05); }
-  .item h3 { font-size: 17px; margin: 0 0 4px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
-  .item h3 .n { color: var(--blue-dark); margin-right: 6px; }
-  .item p { font-size: 15px; color: var(--ink2); margin: 0; }
-  .item p b { color: var(--ink); }
-  .item .verdict { display: block; margin-top: 8px; padding: 10px 12px; background: var(--blue-soft); border-radius: 10px; font-size: 15px; color: var(--ink); }
-  .cta { background: var(--blue-soft); border: 1px solid #C9DCF8; border-radius: var(--radius); padding: 18px; margin: 24px 0; text-align: center; }
-  .cta p { margin: 0 0 12px; font-size: 15px; color: var(--ink2); }
-  .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; font-size: 16px; font-weight: 700; background: var(--blue); color: #fff; }
-  .btn:hover { background: var(--blue-dark); }
-  .top-cta { text-align: center; margin: 4px 0 18px; }
-  .next { font-size: 14px; color: var(--ink2); margin-top: 8px; }
-  footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
-</style>
+<link rel="icon" href="../xiaodou-mascot.jpg">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="bar">
     <a class="brand" href="/">
-      <img class="brand-icon" src="/xiaodou-mascot.jpg" alt="小豆">
+      <img class="brand-icon" src="../xiaodou-mascot.jpg" alt="小豆">
       小豆指南
     </a>
-    <nav>
-      <a href="/#codes">邀请码</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#codes">码池</a>
       <a href="/#guides">攻略</a>
-      <a class="opt" href="/#templates">模板</a>
-      <a class="opt" href="/#updates">更新</a>
+      <a href="/templates.html">模板</a>
+      <a class="nav-pill" href="/group-buy.html">小豆玩家群</a>
     </nav>
   </div>
 </header>
 
 <div class="wrap">
-  <a class="back" href="/">← 回小豆指南首页</a>
+  <a class="back-link" href="/">← 返回首页码池</a>
   <article>
     <h1>实测小豆：订餐厅、盯降价、叫车，3 处翻车 2 处惊喜</h1>
     <div class="meta">2026 年 12 月 2 日 · 攻略 · 小豆指南</div>
-    <div class="top-cta"><a class="btn" href="/#codes">回码池领码 ↓</a></div>
+    <div class="top-cta"><a class="btn btn-primary" href="/#codes">去首页码池领码 →</a></div>
     <p class="lead">先说清楚：这篇不是本站自己在手机上点的——我们没有多余的内测名额拿来做全套实测。下面三件事，拼的是已经拿到码的几家媒体在 11 月 25 日到 30 日之间公开发出来的实测记录，每件都标了出处，翻车照实写，亮点也不藏。先给结论：代打电话是真的能打，但它只负责问、不负责订；盯降价是真的在盯，但拿不到商品链接；叫车能叫，但短途反复确认三次，急着出门别用它。</p>
 
     <div class="note">⚠️ <b>一句话先打底：</b>小豆现在是邀请制公测，官方说过还在测试阶段、正式上线另行公告。下面的表现都是公测期的样子，随时可能变。付钱的动作永远要你自己点——这是官方划的安全线，不是它笨。</div>
@@ -173,19 +118,23 @@
     <p>实测来源：奇点研究社《个人智能体第一场硬仗打响》（2026 年 11 月 30 日，代打电话、高德打车、盯价、抖音购物实测）；字母 AI《实测豆包小豆》（2026 年 11 月 26 日）；歸藏的 AI 工具箱（2026 年 11 月 25 日，抖音收藏整理、代打电话问排队、日程同步）。未证实的说法（比如一个码能邀几人）本文没写。</p>
 
     <div class="cta">
-      <p id="poolLive"><a href="/#codes">回码池看看 →</a></p>
-      <a class="btn" href="/#codes">回码池领码 ↓</a>
+      <p id="poolLive">最新公开码持续更新中</p>
+      <a class="btn btn-primary" href="/#codes">去首页码池领码 →</a>
     </div>
 
-    <p class="next">想第一时间知道新码？<a href="/group-buy.html">进小豆玩家群，新码一到群里先说 →</a></p>
-    <p class="next">下一篇：<a href="/#guides">小豆比你还了解你：它从豆包记忆里看到了什么</a>（12 月 3 日更新）</p>
+    <p class="next">不想反复刷站？<a href="/group-buy.html">加入小豆玩家群，新码一到群里先通知 →</a></p>
+    <p class="next">下一篇：<a href="/templates.html">交代小豆的 40 件事：复制就能用的指令模板</a></p>
   </article>
 
-  <footer>
-    小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系。<br>
-    码全部来自公开渠道（论坛、社交平台、聚合站），本站无法保证每个码都可用——能用就尽快填，失效了请点“失效”帮后面的人排雷。<br>
-    邀请码买卖与本站无关，买码请三思。<br>
-    <a href="/privacy.html">隐私政策</a>
+  <footer class="site-footer">
+    <div>小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系；码来自公开渠道与网友自发回传，请勿买卖邀请码。</div>
+    <div class="footer-links">
+      <a href="/">首页码池</a>
+      <a href="/templates.html">40 条指令模板</a>
+      <a href="/stories.html">真实用法投稿</a>
+      <a href="/group-buy.html">小豆玩家群</a>
+      <a href="/privacy.html">隐私政策</a>
+    </div>
   </footer>
 </div>
 <script>

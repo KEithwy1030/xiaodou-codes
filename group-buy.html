@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<!-- 付款走 Dodo（已建好商品，链接已填）。上线前还差一处：group-joined.html 里的 Telegram 邀请链接。 -->
+<!-- 付款走 Dodo（已建好商品，链接已填）。 -->
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>进群：小豆玩家群 ¥19.9（前 100 人） - 小豆指南</title>
-<meta name="description" content="小豆玩家群：新码一到群里先说。¥19.9 一次买断，前 100 人。">
+<title>小豆玩家群 ¥19.9（早鸟前 100 人）- 小豆指南</title>
+<meta name="description" content="小豆玩家群：免费码池持续更新，入群后新码入池立即发 Telegram 推送，群友也会在群内互传一手码。早鸟 ¥19.9，不自动续费。">
+<link rel="icon" href="xiaodou-mascot.jpg">
 <link rel="canonical" href="https://www.xiaodouzhinan.com/group-buy.html">
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
@@ -20,217 +21,427 @@
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
      crossorigin="anonymous"></script>
-<style>
-  :root {
-    --paper: #FAF6EF;
-    --card: #FFFFFF;
-    --ink: #221D15;
-    --ink2: #5D5647;
-    --muted: #9C937E;
-    --line: #E8DFCB;
-    --blue: #2E7CF6;
-    --blue-dark: #1F66D1;
-    --blue-soft: #E3EDFD;
-    --blue-card: #F0F6FE;
-    --blue-card-line: #D8E5F9;
-    --vermillion: #C8401F;
-    --warn-bg: #FDF6EC;
-    --warn-line: #F0D9C8;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; }
-  a { color: var(--blue); text-decoration: none; }
-  h1, h2 { font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
-  header { position: sticky; top: 0; z-index: 10; background: rgba(250, 246, 239, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-  .bar { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .brand { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
-  .brand-icon { width: 34px; height: 34px; border-radius: 9px; display: block; box-shadow: 0 1px 3px rgba(34, 29, 21, .18); }
-  nav { display: flex; gap: 14px; font-size: 14px; }
-  nav a { color: var(--ink2); }
-  nav a:hover { color: var(--blue); }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 40px; }
-  .back { display: inline-block; margin: 20px 0 0; font-size: 14px; }
-  h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 6px; }
-  .lead { font-size: 16px; color: var(--ink2); margin: 0 0 18px; }
-  .tg-note { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 10px 14px; font-size: 15px; margin: 0 0 18px; }
-  .price { background: var(--blue-card); border: 1px solid var(--blue-card-line); border-radius: var(--radius); padding: 18px; text-align: center; margin: 18px 0; }
-  .price .now { font-size: 40px; font-weight: 800; color: var(--blue); line-height: 1.1; }
-  .price .now small { font-size: 16px; color: var(--ink2); font-weight: 400; }
-  .price .tier-note { font-size: 14px; color: var(--ink2); margin-top: 6px; }
-  .get-list { margin: 0 0 18px; padding-left: 20px; }
-  .get-list li { margin-bottom: 8px; font-size: 15px; }
-  .get-list b { color: var(--ink); }
-  table.tiers { width: 100%; border-collapse: collapse; font-size: 15px; margin: 10px 0 18px; background: var(--card); border-radius: var(--radius); overflow: hidden; }
-  table.tiers th, table.tiers td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; }
-  table.tiers th { background: var(--blue-card); color: var(--blue-dark); font-size: 14px; }
-  table.tiers tr.current td { font-weight: 700; color: var(--blue-dark); }
-  .pay { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-align: center; margin: 18px 0; }
-  .pay .btn-pay { display: inline-block; width: 100%; max-width: 340px; padding: 14px 22px; border-radius: 12px; font-size: 17px; font-weight: 700; cursor: pointer; border: none; background: var(--blue); color: #fff; text-decoration: none; text-align: center; }
-  .pay .btn-pay:hover { background: var(--blue-dark); }
-  .pay .pay-note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
-  .warn { background: var(--warn-bg); border: 1px solid var(--warn-line); border-left: 4px solid var(--vermillion); color: #7A4A21; border-radius: var(--radius); padding: 14px 16px; font-size: 15px; line-height: 1.7; margin: 18px 0; }
-  .warn b { color: var(--vermillion); }
-  .warn ul { margin: 8px 0 0; padding-left: 20px; }
-  .warn li { margin-bottom: 6px; }
-  h2 { font-size: 20px; margin: 28px 0 6px; }
-  footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
-
-  .hero-hook{background:var(--blue-card);border:1.5px solid var(--blue);border-radius:18px;padding:18px;margin:14px 0 14px;box-shadow:0 10px 28px -14px rgba(46,124,246,.45)}
-  .hero-hook h1{font-size:27px;margin:0 0 6px;line-height:1.35}
-  .hero-hook h1 em{font-style:normal;color:var(--blue)}
-  .hero-hook .lead{margin:0 0 14px;font-size:15.5px}
-  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
-  .benefit{background:#fff;border:1px solid var(--blue-card-line);border-radius:12px;padding:10px 8px;text-align:center}
-  .benefit b{display:block;font-size:15px;color:var(--blue-dark);line-height:1.35}
-  .benefit span{display:block;font-size:12px;color:var(--ink2);margin-top:3px;line-height:1.45}
-  .price-line{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin:2px 0 10px}
-  .price-line .now{font-size:38px;font-weight:800;color:var(--blue);line-height:1}
-  .price-line .per{font-size:14px;color:var(--ink2)}
-  .urgency{text-align:center;font-size:13.5px;color:var(--vermillion);font-weight:700;margin:0 0 12px}
-  .btn-pay{display:block;width:100%;padding:16px 22px;border-radius:12px;font-size:18px;font-weight:800;background:var(--blue);color:#fff;text-align:center;box-shadow:0 10px 22px -8px rgba(46,124,246,.6)}
-  .btn-pay:hover{background:var(--blue-dark)}
-  .pay-note{font-size:12.5px;color:var(--muted);text-align:center;margin:9px 0 0;line-height:1.6}
-  details.tiers-fold{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:14px 0}
-  details.tiers-fold summary{cursor:pointer;font-weight:700;font-size:15px}
-  
-  .who-for{text-align:center;font-size:13.5px;color:var(--ink2);margin:0 0 12px}
-  .who-for b{color:var(--blue-dark)}
-  .anchor{text-decoration:line-through;color:var(--muted);font-size:16px;font-weight:400}
-  .proof{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:12px 0 0}
-  .proof b{color:var(--blue-dark);font-size:15px}
-  .sample{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:14px 0}
-  .sample .tag{font-size:11.5px;color:var(--muted);letter-spacing:1px}
-  .sample .msg{background:var(--blue-card);border-radius:12px 12px 12px 4px;padding:10px 13px;font-size:14.5px;margin:8px 0 4px;line-height:1.6}
-  .faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:10px 0}
-  .faq summary{cursor:pointer;font-weight:700;font-size:15px}
-  .faq p{font-size:14.5px;color:var(--ink2);margin:8px 0 2px}
-  .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;box-shadow:0 -8px 24px -12px rgba(34,29,21,.25)}
-  .sticky-bar .sp{font-size:15px;line-height:1.3}
-  .sticky-bar .sp b{color:var(--blue);font-size:19px}
-  .sticky-bar .sp span{display:block;font-size:11.5px;color:var(--muted)}
-  .sticky-bar a{flex:1;background:var(--blue);color:#fff;font-weight:800;font-size:16px;text-align:center;padding:13px;border-radius:12px}
-
-  /* 对齐专项：hero 全居中轴，间距 12/14 成体系 */
-  .hero-hook{text-align:center;padding:20px 18px}
-  .br-m{display:none}
-  .hero-hook h1{text-align:center;text-wrap:balance;margin:0 0 8px}
-  .who-for{margin:0 0 14px}
-  .benefits{align-items:stretch;margin:0 0 16px}
-  .benefit{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px 6px}
-  .price-line{flex-wrap:nowrap;margin:0 0 14px}
-  .anchor{font-size:14px;white-space:nowrap}
-  .price-line .per{white-space:nowrap}
-  .pay-note{margin:10px 0 0}
-  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0;text-align:center}
-  .proof span{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:nowrap;white-space:nowrap}
-  details.tiers-fold,.sample,.faq details{padding:14px 16px;margin:14px 0}
-  .faq h2{margin:22px 0 4px}
-  .sample .msg{margin:8px 0 0}
-  @media(max-width:520px){.hero-hook{padding:18px 14px}.hero-hook h1{font-size:22px}.br-m{display:block}.anchor{font-size:12.5px}.price-line{gap:8px}.price-line .per{font-size:12.5px}.proof{font-size:12px;gap:4px}.proof b{font-size:13.5px}}
-  @media(max-width:720px){.sticky-bar{display:flex}body{padding-bottom:76px}}
-  @media(max-width:520px){.hero-hook{padding:15px 14px}.hero-hook h1{font-size:23px}.benefit b{font-size:13.5px}.benefit span{font-size:11.5px}.price-line .now{font-size:34px}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="has-sticky-buy">
 
-<header>
-  <div class="bar">
+<header class="site-header">
+  <div class="bar bar-stage">
     <a class="brand" href="/">
-      <img class="brand-icon" src="/xiaodou-mascot.jpg" alt="小豆">
+      <img class="brand-icon" src="xiaodou-mascot.jpg" alt="小豆">
       小豆指南
     </a>
-    <nav>
-      <a href="/#codes">邀请码</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#codes">码池</a>
       <a href="/#guides">攻略</a>
-      <a href="/#templates">模板</a>
-      <a href="/#updates">更新</a>
+      <a href="/templates.html">模板</a>
+      <a class="nav-pill is-active" href="/group-buy.html">小豆玩家群</a>
     </nav>
   </div>
 </header>
 
-<div class="wrap">
-  <a class="back" href="/">← 回首页领码</a>
-  <div class="hero-hook">
-    <h1>新码一到，<em>群里先说</em><span class="br-m"></span>不用天天刷站</h1>
-    <p class="who-for">适合<b>蹲了几天还没领到码</b>的人</p>
-    <div class="benefits">
-      <div class="benefit"><b>每天新码汇总</b><span>当日新码贴进群<span id="todayNew"></span></span></div>
-      <div class="benefit"><b>付费给码</b><span>私聊机器人核对领取码，给你可激活的邀请码</span></div>
-      <div class="benefit"><b>新玩法先说</b><span>AI 玩法先知道</span></div>
+<div class="wrap wrap-stage">
+  <a class="back-link" href="/">← 返回首页码池</a>
+
+  <section class="gb-stage">
+    <div class="gb-decision">
+      <span class="gb-eyebrow"><span class="live-dot" aria-hidden="true"></span>小豆玩家群 · Telegram</span>
+      <h1>新码入池时通知你</h1>
+      <p class="gb-lead">免费码池持续更新，但公开码通常几分钟内被领完。入群后，新码入池立即发 Telegram 推送，群友也会在群内互传一手码。</p>
+
+      <div class="gb-benefits-list" aria-label="群内权益">
+        <div class="gb-b-row">
+          <span class="gb-b-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </span>
+          <div class="gb-b-copy"><b>入池推送</b><span>每日早报与新码到达提醒，附码池直达链接</span></div>
+        </div>
+        <div class="gb-b-row">
+          <span class="gb-b-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <div class="gb-b-copy"><b>入群首码</b><span>付款后凭专属凭证联系入群助手，核验领取可用邀请码</span></div>
+        </div>
+        <div class="gb-b-row">
+          <span class="gb-b-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </span>
+          <div class="gb-b-copy"><b>玩法同步</b><span>实测避坑与新增指令模板同步发群</span></div>
+        </div>
+      </div>
+
+      <div class="gb-checkout-card">
+        <div class="gb-card-top">
+          <span class="tier-badge">早鸟第 1 档 · 前 100 人</span>
+          <span class="gb-pool-stat">今日新入池 <b id="proofToday">更新中</b></span>
+        </div>
+        <div class="price-hero">
+          <strong class="price-now">¥19.9</strong>
+          <span class="price-per">永久有效，不自动续费</span>
+        </div>
+        <div class="gb-cta-row">
+          <a class="gb-btn-free" href="/">继续用免费码池</a>
+          <a class="btn-pay" onclick="track('buy_click',{position:'hero'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">¥19.9 立即加入</a>
+        </div>
+        <p class="gb-pay-notes">结账页右上角切 <b>CNY</b> 支持微信 / 支付宝 · 需使用 Telegram</p>
+      </div>
     </div>
-    <div class="price-line"><span class="anchor">以后最高 ¥69.9</span><span class="now">¥19.9</span><span class="per">一次买断 · 前 100 人</span></div>
-    <a class="btn-pay" onclick="track('buy_click',{position:'hero'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">¥19.9 进群蹲新码</a>
-    <p class="pay-note">微信 / 支付宝 · 不自动续费<br>需装 Telegram · 结账切 CNY</p>
-    <div class="proof"><span><b id="proofToday">今日有新码</b></span><span>每天约 <b>500 人</b></span><span>已有人付费进群</span></div>
-  </div>
 
-  <details class="tiers-fold">
-    <summary>阶梯价：最高 ¥69.9</summary>
-    <table class="tiers">
-      <tr><th>人数</th><th>价格</th></tr>
-      <tr class="current"><td>前 100 人</td><td>¥19.9（当前档）</td></tr>
-      <tr><td>101–300 人</td><td>¥29.9</td></tr>
-      <tr><td>301–600 人</td><td>¥49.9</td></tr>
-      <tr><td>601 人起</td><td>¥69.9（封顶）</td></tr>
-    </table>
-  </details>
+    <div class="tg-window" id="tgWindow" aria-label="公开码池动态与群友互动播报">
+      <div class="tg-win-bar">
+        <div class="tg-win-peer">
+          <img class="tg-win-avatar" src="xiaodou-mascot.jpg" alt="小豆玩家群">
+          <div>
+            <span class="tg-win-title">小豆玩家群</span>
+            <span class="tg-win-status">公开池动态播报</span>
+          </div>
+        </div>
+        <span class="tg-win-dots" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+        </span>
+      </div>
 
+      <div class="tg-stream" id="tgStream">
+        <div class="tg-row">
+          <span class="tg-mini-av tg-av-bot" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M18 11.5a4 4 0 0 0-8 0c0 4-1.8 5.2-1.8 5.2h11.6s-1.8-1.2-1.8-5.2Z" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 19.2a1.7 1.7 0 0 0 2.8 0" stroke="#10B981" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <div class="tg-msg">
+            <div class="tg-msg-head">
+              <span class="tg-sender">小豆监控助手</span>
+              <span class="tg-time">09:00</span>
+            </div>
+            <div class="tg-bubble">早报：公开码池有效码 <span id="tgPoolCount">100</span> 个，今日新增 <span id="tgTodayCount">3</span> 条。<a class="tg-link" href="/#codes">→ 去首页码池</a></div>
+          </div>
+        </div>
 
-  <div class="sample">
-    <span class="tag">群通知示例</span>
-    <div class="msg">新码到了，去站上挑最新一条复制。</div>
-  </div>
+        <div class="tg-row">
+          <span class="tg-mini-av tg-av-bot" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M18 11.5a4 4 0 0 0-8 0c0 4-1.8 5.2-1.8 5.2h11.6s-1.8-1.2-1.8-5.2Z" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 19.2a1.7 1.7 0 0 0 2.8 0" stroke="#10B981" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <div class="tg-msg">
+            <div class="tg-msg-head">
+              <span class="tg-sender">小豆监控助手</span>
+              <span class="tg-time">刚刚</span>
+            </div>
+            <div class="tg-bubble">公开池新入池：<span class="tg-code-pill" id="tgLeadCode">8KK6RV</span>，挑顶部最新一条复制。<a class="tg-link" href="/#codes">→ 直达码池</a></div>
+          </div>
+        </div>
 
-  <div class="faq">
-    <h2>常见问题</h2>
-    <details><summary>付完怎么进群？</summary><p>付完自动回入群页，点链接进群。</p></details>
-    <details><summary>会不会自动续费？</summary><p>不会，一次买断。</p></details>
-    <details><summary>没装 Telegram 能进吗？</summary><p>要先装 Telegram，装不了先别付。</p></details>
-    <details><summary>为什么以后会涨价？</summary><p>阶梯价：¥19.9 起，最高 ¥69.9 封顶。</p></details>
-  </div>
+        <div class="tg-row">
+          <span class="tg-mini-av tg-av-1" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="11" r="4.2" fill="#FFFDF9"/><path d="M7.2 24.5c0-3.6 3-6.2 6.8-6.2s6.8 2.6 6.8 6.2" fill="#FFFDF9" opacity=".92"/><path d="M9.7 10.6c.4-2.5 2.2-3.9 4.5-3.9 2.2 0 4 1.4 4.3 3.8-.9-.6-2-.9-4.3-.9-2.2 0-3.5.4-4.5 1Z" fill="#2A2420"/></svg></span>
+          <div class="tg-msg is-peer">
+            <div class="tg-msg-head">
+              <span class="tg-sender tg-s-1">林屿</span>
+              <span class="tg-time">3 分钟前</span>
+            </div>
+            <div class="tg-bubble">刚用池里的新码激活成功，顺手把余码回传进首页了。</div>
+          </div>
+        </div>
+      </div>
 
-  <div class="hero-hook" style="text-align:center">
-    <h1 style="font-size:22px">不想再蹲了？</h1>
-    <a class="btn-pay" onclick="track('buy_click',{position:'final'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">¥19.9 进群蹲新码</a>
-    <p class="pay-note">微信 / 支付宝 · 不自动续费</p>
-  </div>
+      <div class="tg-win-footer">
+        <span class="tg-fake-input" id="tgFooterHint">基于公开码池动态播报 · 群内含更多互传</span>
+        <span class="tg-send-dot" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </span>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    独立社区项目，与字节跳动、豆包无隶属。<br>
-    <a href="/privacy.html">隐私政策</a>
+  <section class="gb-lower">
+    <div class="gb-tiers-card">
+      <div class="gb-tiers-head">
+        <h2>阶梯价格</h2>
+        <span>老成员永久有效</span>
+      </div>
+      <div class="tier-list">
+        <div class="tier-row is-current">
+          <div><span class="t-who">前 100 人</span><span class="t-tag">当前早鸟档</span></div>
+          <span class="t-price">¥19.9</span>
+        </div>
+        <div class="tier-row">
+          <div><span class="t-who">101–300 人</span></div>
+          <span class="t-price">¥29.9</span>
+        </div>
+        <div class="tier-row">
+          <div><span class="t-who">301–600 人</span></div>
+          <span class="t-price">¥49.9</span>
+        </div>
+        <div class="tier-row">
+          <div><span class="t-who">601 人起</span></div>
+          <span class="t-price">¥69.9 封顶</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gb-faq-open">
+      <h2>常见问题</h2>
+      <details>
+        <summary>付完怎么进群？</summary>
+        <p>付完自动跳入群页，手机点按钮直接拉起 Telegram，电脑扫码即可。</p>
+      </details>
+      <details>
+        <summary>结账页默认显示美元怎么办？</summary>
+        <p>点右上角把币种切为 <b>CNY（人民币）</b>，就会弹出微信支付和支付宝。</p>
+      </details>
+      <details>
+        <summary>没装 Telegram 怎么办？</summary>
+        <p>打不开先别付，免费用首页码池就好。</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div>小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系；码来自公开渠道与网友自发回传，请勿买卖邀请码。</div>
+    <div class="footer-links">
+      <a href="/">首页码池</a>
+      <a href="/templates.html">40 条指令模板</a>
+      <a href="/stories.html">真实用法投稿</a>
+      <a href="/privacy.html">隐私政策</a>
+    </div>
   </footer>
+</div>
+
+<div class="sticky-bar" id="stickyBar">
+  <div class="sp"><b>¥19.9</b><span>前 100 人 · 永久有效</span></div>
+  <a onclick="track('buy_click',{position:'sticky'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">立即加入</a>
 </div>
 
 <script>
 (function () {
-  var el = document.getElementById('todayNew');
-  if (!el) return;
+  var FALLBACK_CODES = ['8KK6RV', '5D4JKW', 'LMSGS8', '4HTXNY'];
+  var publicCodes = FALLBACK_CODES.slice();
+  var pr = document.getElementById('proofToday');
+  var pc = document.getElementById('tgPoolCount');
+  var tc = document.getElementById('tgTodayCount');
+  var leadCodeEl = document.getElementById('tgLeadCode');
+  var PLACEHOLDER = { ABC123: 1, '123456': 1, ABCDEF: 1, FEDCBA: 1, XXXXXX: 1 };
+
+  function isRealPublicCode(code) {
+    return /^[A-Z0-9]{6}$/.test(code) && !PLACEHOLDER[code] && !/^(.)\1{5}$/.test(code);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function nowHM() {
+    var d = new Date();
+    return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  }
+
   fetch('/api/codes', { cache: 'no-store' })
-    .then(function (r) { return r.json(); })
+    .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
-      var codes = (d && d.codes) || [];
+      var raw = (d && d.codes) || [];
+      var fresh = [];
       var today = new Date().toDateString();
-      var n = 0;
-      for (var i = 0; i < codes.length; i++) {
-        var f = codes[i] && codes[i].found_at;
-        if (f && new Date(f).toDateString() === today) n++;
+      var nToday = 0;
+      var validPool = 0;
+      for (var i = 0; i < raw.length; i++) {
+        var c = raw[i];
+        var code = String((c && c.code) || '').toUpperCase();
+        if (!isRealPublicCode(code)) continue;
+        if (!c.likely_expired) {
+          validPool++;
+          if (fresh.length < 6) fresh.push(code);
+        }
+        var f = c.found_at;
+        if (f && new Date(f).toDateString() === today) nToday++;
       }
-      el.textContent = '今日新增 ' + n + ' 个'; var pr=document.getElementById('proofToday'); if(pr&&n>0) pr.textContent='今日新增 '+n+' 个';
+      if (pr && nToday > 0) pr.textContent = nToday + ' 个';
+      if (pc && validPool > 0) pc.textContent = String(validPool);
+      if (tc && nToday > 0) tc.textContent = String(nToday);
+      if (fresh.length > 0) {
+        publicCodes = fresh;
+        while (publicCodes.length < 4) {
+          publicCodes.push(FALLBACK_CODES[publicCodes.length % FALLBACK_CODES.length]);
+        }
+        if (leadCodeEl) leadCodeEl.textContent = publicCodes[0];
+      }
     })
-    .catch(function () { /* 取不到就不显示数字 */ });
+    .catch(function () {});
+
+  var win = document.getElementById('tgWindow');
+  var stream = document.getElementById('tgStream');
+  var hint = document.getElementById('tgFooterHint');
+  var DEFAULT_HINT = '基于公开码池动态播报 · 群内含更多互传';
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!win || !stream || reduceMotion) return;
+
+  var AVATARS = {
+    bot: '<svg viewBox="0 0 28 28" fill="none"><path d="M18 11.5a4 4 0 0 0-8 0c0 4-1.8 5.2-1.8 5.2h11.6s-1.8-1.2-1.8-5.2Z" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.6 19.2a1.7 1.7 0 0 0 2.8 0" stroke="#10B981" stroke-width="1.7" stroke-linecap="round"/></svg>',
+    p1: '<svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="11" r="4.2" fill="#FFFDF9"/><path d="M7.2 24.5c0-3.6 3-6.2 6.8-6.2s6.8 2.6 6.8 6.2" fill="#FFFDF9" opacity=".92"/><path d="M9.7 10.6c.4-2.5 2.2-3.9 4.5-3.9 2.2 0 4 1.4 4.3 3.8-.9-.6-2-.9-4.3-.9-2.2 0-3.5.4-4.5 1Z" fill="#2A2420"/></svg>',
+    p2: '<svg viewBox="0 0 28 28" fill="none"><path d="M7.2 24.5c0-3.5 3-6 6.8-6s6.8 2.5 6.8 6" fill="#F8FAFC" opacity=".92"/><circle cx="14" cy="11.2" r="4.2" fill="#F8FAFC"/><rect x="10.2" y="10" width="3.1" height="2.2" rx=".9" stroke="#191816" stroke-width="1.1"/><rect x="14.7" y="10" width="3.1" height="2.2" rx=".9" stroke="#191816" stroke-width="1.1"/><path d="M13.3 11h1.4" stroke="#191816" stroke-width="1.1"/></svg>',
+    p3: '<svg viewBox="0 0 28 28" fill="none"><path d="M7.2 24.5c0-3.5 3-6 6.8-6s6.8 2.5 6.8 6" fill="#FFFBF2" opacity=".92"/><circle cx="14" cy="11.6" r="4" fill="#FFFBF2"/><path d="M9.6 10.2c.4-2.6 2.1-4 4.4-4s4 1.4 4.4 4H9.6Z" fill="#191816" opacity=".88"/><circle cx="14" cy="6" r="1.2" fill="#FFFBF2"/></svg>',
+    p4: '<svg viewBox="0 0 28 28" fill="none"><path d="M7.2 24.5c0-3.5 3-6 6.8-6s6.8 2.5 6.8 6" fill="#F5FBF8" opacity=".92"/><circle cx="14" cy="11.5" r="3.9" fill="#F5FBF8"/><path d="M8.8 12v-1a5.2 5.2 0 0 1 10.4 0v1" stroke="#191816" stroke-width="1.5" stroke-linecap="round"/><rect x="7.8" y="10.6" width="2" height="3.6" rx="1" fill="#191816"/><rect x="18.2" y="10.6" width="2" height="3.6" rx="1" fill="#191816"/></svg>',
+    p5: '<svg viewBox="0 0 28 28" fill="none"><path d="M7.2 24.5c0-3.5 3-6 6.8-6s6.8 2.5 6.8 6" fill="#FDF9F5" opacity=".92"/><path d="M9.2 14.5v-3.3a4.8 4.8 0 0 1 9.6 0v3.3c0 .6-.5 1.1-1.1 1.1h-7.4c-.6 0-1.1-.5-1.1-1.1Z" fill="#231D19"/><circle cx="14" cy="11.8" r="3.6" fill="#FDF9F5"/><path d="M10.4 10.4c1.2-.2 2.4-.9 3.2-1.8.8.9 2.1 1.6 3.9 1.8-.3-1.7-1.7-2.8-3.6-2.8-1.9 0-3.2 1.1-3.5 2.8Z" fill="#231D19"/></svg>'
+  };
+
+  var templates = [
+    function () {
+      var code = esc(publicCodes[1] || publicCodes[0]);
+      return {
+        peer: false,
+        sender: '小豆监控助手',
+        avClass: 'tg-av-bot',
+        avSvg: AVATARS.bot,
+        senderClass: '',
+        html: '公开池新入池：<span class="tg-code-pill">' + code + '</span>，单次有效先到先得。<a class="tg-link" href="/#codes">→ 直达码池</a>'
+      };
+    },
+    function () {
+      return {
+        peer: true,
+        sender: '阿哲 · K',
+        avClass: 'tg-av-2',
+        avSvg: AVATARS.p2,
+        senderClass: 'tg-s-2',
+        html: '刚进小豆设了机票降价提醒，比自己每天翻省心不少。'
+      };
+    },
+    function () {
+      var code = esc(publicCodes[2] || publicCodes[0]);
+      return {
+        peer: false,
+        sender: '小豆监控助手',
+        avClass: 'tg-av-bot',
+        avSvg: AVATARS.bot,
+        senderClass: '',
+        html: '公开池同步更新：<span class="tg-code-pill">' + code + '</span>，回首页点一下直接复制。<a class="tg-link" href="/#codes">→ 去首页码池</a>'
+      };
+    },
+    function () {
+      return {
+        peer: true,
+        sender: '周周不熬夜',
+        avClass: 'tg-av-3',
+        avSvg: AVATARS.p3,
+        senderClass: 'tg-s-3',
+        html: '提醒下刚领到码的朋友：别在豆包里填，要下单独的「小豆」App。'
+      };
+    },
+    function () {
+      var code = esc(publicCodes[3] || publicCodes[0]);
+      return {
+        peer: true,
+        sender: 'Momo_chen',
+        avClass: 'tg-av-4',
+        avSvg: AVATARS.p4,
+        senderClass: 'tg-s-4',
+        html: '刚激活拿到新码，已同步到首页公开池：<span class="tg-code-pill">' + code + '</span>（领走说一声）'
+      };
+    },
+    function () {
+      return {
+        peer: true,
+        sender: '北窗听雨',
+        avClass: 'tg-av-5',
+        avSvg: AVATARS.p5,
+        senderClass: 'tg-s-5',
+        html: '群内有新码立刻响通知，比自己反复刷新网页顺手很多。'
+      };
+    }
+  ];
+
+  var delays = [6500, 11000, 13000, 12000, 14000];
+  var msgIdx = 0;
+  var delayIdx = 0;
+  var paused = false;
+  var nextTimer = null;
+  var typingTimer = null;
+
+  function appendMessage(item) {
+    var rows = stream.querySelectorAll('.tg-row:not(.is-leaving)');
+    if (rows.length >= 3) {
+      var oldest = rows[0];
+      oldest.classList.add('is-leaving');
+      setTimeout(function () {
+        if (oldest.parentNode) oldest.parentNode.removeChild(oldest);
+      }, 380);
+    }
+    var row = document.createElement('div');
+    row.className = 'tg-row is-entering';
+    row.innerHTML =
+      '<span class="tg-mini-av ' + item.avClass + '" aria-hidden="true">' + item.avSvg + '</span>' +
+      '<div class="tg-msg' + (item.peer ? ' is-peer' : '') + '">' +
+      '<div class="tg-msg-head">' +
+      '<span class="tg-sender' + (item.senderClass ? ' ' + item.senderClass : '') + '">' + esc(item.sender) + '</span>' +
+      '<span class="tg-time">' + nowHM() + '</span>' +
+      '</div>' +
+      '<div class="tg-bubble">' + item.html + '</div>' +
+      '</div>';
+    stream.appendChild(row);
+    if (hint) {
+      hint.textContent = DEFAULT_HINT;
+      hint.classList.remove('is-typing');
+    }
+  }
+
+  function clearTimers() {
+    if (nextTimer) { clearTimeout(nextTimer); nextTimer = null; }
+    if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+    if (hint) {
+      hint.textContent = DEFAULT_HINT;
+      hint.classList.remove('is-typing');
+    }
+  }
+
+  function scheduleNext() {
+    clearTimers();
+    if (paused || document.hidden) return;
+    var wait = delays[delayIdx % delays.length];
+    delayIdx++;
+    var leadTime = Math.max(0, wait - 1400);
+    var nextItemFn = templates[msgIdx % templates.length];
+
+    typingTimer = setTimeout(function () {
+      if (paused || document.hidden) return;
+      var preview = nextItemFn();
+      if (hint) {
+        hint.textContent = preview.peer ? (preview.sender + ' 正在输入…') : '小豆监控助手 正在同步公开池…';
+        hint.classList.add('is-typing');
+      }
+    }, leadTime);
+
+    nextTimer = setTimeout(function () {
+      if (paused || document.hidden) return;
+      var item = templates[msgIdx % templates.length]();
+      msgIdx++;
+      appendMessage(item);
+      scheduleNext();
+    }, wait);
+  }
+
+  win.addEventListener('mouseenter', function () {
+    paused = true;
+    clearTimers();
+  });
+  win.addEventListener('mouseleave', function () {
+    paused = false;
+    scheduleNext();
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) clearTimers();
+    else if (!paused) scheduleNext();
+  });
+
+  scheduleNext();
 })();
-</script>
-
-
-<div class="sticky-bar" id="stickyBar">
-  <div class="sp"><b>¥19.9</b><span>一次买断 · 前100人</span></div>
-  <a onclick="track('buy_click',{position:'sticky'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">进群蹲新码</a>
-</div>
-<script>
-(function(){var b=document.getElementById('stickyBar');if(!b||window.innerWidth>720)return;var sent=false;
-function chk(){if(!sent&&window.scrollY>320){sent=true;track('sticky_impression',{page:'buy'});}}
-window.addEventListener('scroll',chk,{passive:true});chk();})();
+(function () {
+  var b = document.getElementById('stickyBar');
+  if (!b || window.innerWidth > 720) return;
+  var sent = false;
+  function chk() {
+    var show = window.scrollY > 300;
+    b.classList.toggle('show', show);
+    if (!sent && window.scrollY > 320) {
+      sent = true;
+      track('sticky_impression', {page: 'buy'});
+    }
+  }
+  window.addEventListener('scroll', chk, {passive: true});
+  chk();
+})();
 </script>
 </body>
 </html>

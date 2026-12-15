@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<!-- 上线前必改（仅一处）：把下面 GROUP_INVITE_URL 的 __TELEGRAM_INVITE_URL__ 换成 Telegram 群邀请链接。按钮、二维码、文字链接都从这一个地方取，换完再推，换之前不要推。 -->
+<!-- 上线前配置（仅两处）：GROUP_INVITE_URL 为 Telegram 群邀请链接，CLAIM_BOT_URL 为入群助手链接；文案不写死任何 bot 用户名。 -->
 <!-- 本页不公开：不进 sitemap、不站内链接、不收录（noindex）。只有付完款跳回来的人能看到。 -->
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>付款成功，进群吧 - 小豆指南</title>
-<meta name="description" content="付款成功，点下面进小豆玩家群。手机点按钮直接进，电脑扫码进。">
+<title>付款成功，欢迎进群 - 小豆指南</title>
+<meta name="description" content="付款成功，领取出行可用邀请码与进入小豆玩家群。">
+<link rel="icon" href="xiaodou-mascot.jpg">
 <link rel="canonical" href="https://www.xiaodouzhinan.com/group-joined.html">
 <!-- Google tag (gtag.js) - GA4 小豆邀请码站 G-5GG8T9KELT -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5GG8T9KELT"></script>
@@ -16,142 +17,238 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-5GG8T9KELT');
+  function track(n, p){ try{ gtag('event', n, p || {}); }catch(e){} }
 </script>
 <!-- Google AdSense - 小豆邀请码站 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7291589484432064"
      crossorigin="anonymous"></script>
-<style>
-  :root {
-    --paper: #FAF6EF;
-    --card: #FFFFFF;
-    --ink: #221D15;
-    --ink2: #5D5647;
-    --muted: #9C937E;
-    --line: #E8DFCB;
-    --blue: #2E7CF6;
-    --blue-dark: #1F66D1;
-    --blue-card: #F0F6FE;
-    --blue-card-line: #D8E5F9;
-    --vermillion: #C8401F;
-    --warn-bg: #FDF6EC;
-    --warn-line: #F0D9C8;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; }
-  a { color: var(--blue); text-decoration: none; }
-  h1, h2 { font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
-  header { position: sticky; top: 0; z-index: 10; background: rgba(250, 246, 239, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-  .bar { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .brand { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
-  .brand-icon { width: 34px; height: 34px; border-radius: 9px; display: block; box-shadow: 0 1px 3px rgba(34, 29, 21, .18); }
-  nav { display: flex; gap: 14px; font-size: 14px; }
-  nav a { color: var(--ink2); }
-  nav a:hover { color: var(--blue); }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 40px; }
-  h1 { font-size: 26px; line-height: 1.4; margin: 24px 0 6px; }
-  .lead { font-size: 16px; color: var(--ink2); margin: 0 0 18px; }
-  .join { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 18px; text-align: center; margin: 18px 0; }
-  .join .btn-join { display: inline-block; width: 100%; max-width: 340px; padding: 15px 22px; border-radius: 12px; font-size: 18px; font-weight: 700; background: var(--blue); color: #fff; }
-  .join .btn-join:hover { background: var(--blue-dark); }
-  .join .qr { margin: 20px auto 8px; }
-  .join .qr img { width: 240px; height: 240px; display: block; margin: 0 auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 8px; }
-  .join .qr-note { font-size: 14px; color: var(--ink2); margin: 8px 0 0; }
-  .join .plain-link { font-size: 13px; color: var(--muted); margin: 14px 0 0; word-break: break-all; }
-  .warn { background: var(--warn-bg); border: 1px solid var(--warn-line); border-left: 4px solid var(--vermillion); color: #7A4A21; border-radius: var(--radius); padding: 14px 16px; font-size: 15px; line-height: 1.7; margin: 18px 0; }
-  .warn b { color: var(--vermillion); }
-  footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="bar">
     <a class="brand" href="/">
-      <img class="brand-icon" src="/xiaodou-mascot.jpg" alt="小豆">
+      <img class="brand-icon" src="xiaodou-mascot.jpg" alt="小豆">
       小豆指南
     </a>
-    <nav>
-      <a href="/#codes">邀请码</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#codes">码池</a>
       <a href="/#guides">攻略</a>
-      <a href="/#templates">模板</a>
-      <a href="/#updates">更新</a>
+      <a href="/templates.html">模板</a>
+      <a class="nav-pill" href="/group-buy.html">小豆玩家群</a>
     </nav>
   </div>
 </header>
 
 <div class="wrap">
-  <h1>付款成功，进群吧</h1>
-  <p class="lead">下面就是群入口。手机点大按钮直接进，电脑扫码进。</p>
+  <div class="join-card">
+    <div class="join-badge is-locked" id="joinBadge">需要付款凭据</div>
+    <h1 id="joinTitle">付款完成后自动解锁</h1>
 
-  <div class="join" id="claimCard">
-    <p style="margin:0 0 8px;font-size:16px;">你的领取码</p>
-    <p id="claimCode" style="margin:0;font-size:40px;font-weight:800;letter-spacing:3px;color:var(--blue);">生成中…</p>
-    <p style="margin:10px 0 16px;font-size:15px;color:var(--ink2);">把这串码发给机器人 <b>@MusexiaoMO_bot</b> 核对，核对无误给你可激活的邀请码。</p>
-    <button id="copyClaim" type="button" style="padding:12px 22px;border:0;border-radius:12px;font-size:16px;font-weight:700;background:var(--blue);color:#fff;cursor:pointer;">复制领取码</button>
-    <a href="https://t.me/MusexiaoMO_bot" target="_blank" rel="noopener" style="display:inline-block;margin-left:10px;padding:12px 22px;border-radius:12px;font-size:16px;font-weight:700;background:var(--blue-card);color:var(--blue);">打开机器人</a>
-  </div>
-
-  <div class="join">
-    <a class="btn-join" id="joinBtn" href="#" target="_blank" rel="noopener">点这里进群</a>
-    <div class="qr">
-      <img id="joinQr" src="" alt="扫码进群">
-      <p class="qr-note">电脑上用手机扫这个码进群。二维码和上面按钮是同一个链接，换了个样子，不防转发。</p>
+    <div id="joinGate">
+      <p class="join-lead">请通过购买页完成付款，付款后将自动跳回本页生成专属凭证码与进群入口。</p>
+      <div class="join-gate-actions">
+        <a class="btn-join" href="/group-buy.html">前往小豆玩家群 →</a>
+        <a class="cnb-alt-link" href="/">返回首页免费码池</a>
+      </div>
     </div>
-    <p class="plain-link">链接打不开？直接复制：<span id="joinLinkText"></span></p>
+
+    <div id="joinUnlocked" hidden>
+      <p class="join-lead">按下面两步完成入群并领取你的可用小豆邀请码。</p>
+
+      <div class="claim-box">
+        <span class="join-step-tag">第 1 步 · 领有效邀请码</span>
+        <div class="claim-code" id="claimCode">核验中…</div>
+        <p class="claim-desc">复制凭证码，打开入群助手发送即可核验领取可用邀请码。</p>
+        <div class="claim-actions">
+          <button class="btn-claim-copy" id="copyClaimBtn" type="button" disabled>复制凭证码</button>
+          <a class="btn-claim-bot is-disabled" id="openBotBtn" href="#" target="_blank" rel="noopener">打开入群助手 →</a>
+        </div>
+        <div class="claim-status" id="claimStatus">正在生成专属核验凭证…</div>
+      </div>
+
+      <hr class="join-divider">
+
+      <span class="join-step-tag">第 2 步 · 进入玩家群</span>
+      <p class="join-step-lead">手机直接点按钮拉起 Telegram，电脑用手机扫码入群。</p>
+      <a class="btn-join" id="joinBtn" href="#" target="_blank" rel="noopener">打开 Telegram 进群</a>
+
+      <div class="join-qr">
+        <img id="joinQr" src="" alt="扫码进群">
+        <p class="qr-note">使用手机相机或 Telegram 扫码即可直达入群页面。</p>
+      </div>
+
+      <div class="join-copy-row">
+        <span class="join-link-text" id="joinLinkText"></span>
+        <button class="btn-copy-link" id="copyJoinBtn" type="button">复制群链接</button>
+      </div>
+    </div>
   </div>
 
-  <div class="warn"><b>进群后先看群公告。</b></div>
+  <div class="note">
+    <b>进群后先看置顶公告。</b>请勿外传群链接或专属凭证码，共同维护群内体验。
+  </div>
 
-  <footer>
-    小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系。<br>
-    码全部来自公开渠道（论坛、社交平台、聚合站），本站无法保证每个码都可用——能用就尽快填，失效了请点“失效”帮后面的人排雷。<br>
-    邀请码买卖与本站无关，买码请三思。<br>
-    <a href="/privacy.html">隐私政策</a>
+  <footer class="site-footer">
+    <div>小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系；码来自公开渠道与网友自发回传，请勿买卖邀请码。</div>
+    <div class="footer-links">
+      <a href="/">首页码池</a>
+      <a href="/templates.html">40 条指令模板</a>
+      <a href="/privacy.html">隐私政策</a>
+    </div>
   </footer>
 </div>
 
 <script>
-  // 邀请链接只改这一处：按钮、二维码、文字链接都从这里取。
-  const GROUP_INVITE_URL = "https://t.me/+7RuuRPUM14QxZGM1";
+(function () {
+  // 入口配置只改这里两行（更换群或切换入群助手无需改任何文案）：
+  var GROUP_INVITE_URL = "https://t.me/+7RuuRPUM14QxZGM1";
+  var CLAIM_BOT_URL = "https://t.me/MusexiaoMO_bot";
+
+  var qs = new URLSearchParams(location.search);
+  var paymentId = (qs.get('payment_id') || '').trim();
+  var status = (qs.get('status') || '').trim().toLowerCase();
+  var isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  var isDemo = isLocal && qs.get('demo') === '1';
+  var validId = /^[A-Za-z0-9_-]{6,80}$/.test(paymentId);
+  var notFailed = status !== 'failed' && status !== 'cancelled' && status !== 'canceled';
+
+  if (!isDemo && (!validId || !notFailed)) return;
+
+  var badgeEl = document.getElementById('joinBadge');
+  var titleEl = document.getElementById('joinTitle');
+  var gateEl = document.getElementById('joinGate');
+  var unlockedEl = document.getElementById('joinUnlocked');
+  badgeEl.textContent = '✓ 付款成功';
+  badgeEl.classList.remove('is-locked');
+  titleEl.textContent = '欢迎加入小豆玩家群';
+  gateEl.hidden = true;
+  unlockedEl.hidden = false;
+
   document.getElementById('joinBtn').href = GROUP_INVITE_URL;
   document.getElementById('joinLinkText').textContent = GROUP_INVITE_URL;
-  document.getElementById('joinQr').src = "https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=" + encodeURIComponent(GROUP_INVITE_URL);
+  document.getElementById('joinQr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(GROUP_INVITE_URL);
 
-  // 领取码：付款成功页生成，私聊机器人核对后给可激活邀请码；白嫖进群者没有此码。
-  (function(){
-    var KEY='xiaodou_claim_code';
-    var qs=new URLSearchParams(location.search);
-    var payId=qs.get('payment_id'), payStatus=qs.get('status');
-    if(!payId || payStatus!=='succeeded'){
-      document.getElementById('claimCode').textContent='付款后生成';
-      document.getElementById('copyClaim').style.display='none';
-      return;
+  var codeEl = document.getElementById('claimCode');
+  var copyClaimBtn = document.getElementById('copyClaimBtn');
+  var openBotBtn = document.getElementById('openBotBtn');
+  var statusEl = document.getElementById('claimStatus');
+  var activeCode = '';
+
+  function writeClipboard(text, onOk, onFail) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(onOk).catch(function () {
+        fallbackCopy(text, onOk, onFail);
+      });
+    } else {
+      fallbackCopy(text, onOk, onFail);
     }
-    var code=null;
-    try{ code=localStorage.getItem(KEY); }catch(e){}
-    if(!code || !/^XD-[A-Z0-9]{6}$/.test(code)){
-      var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r='';
-      var buf=new Uint32Array(6); (window.crypto||{}).getRandomValues ? crypto.getRandomValues(buf) : buf.forEach(function(_,i){buf[i]=Math.floor(Math.random()*1e9)});
-      for(var i=0;i<6;i++) r+=chars[buf[i]%chars.length];
-      code='XD-'+r;
-      try{ localStorage.setItem(KEY,code); }catch(e){}
-      fetch('https://hrqlyfsvhjvggnwksbbs.supabase.co/rest/v1/site_requests',{
-        method:'POST',
-        headers:{'apikey':'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Authorization':'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Content-Type':'application/json','Prefer':'return=minimal'},
-        body:JSON.stringify({site:'xiaodou-claim',path:'/claim/'+code+'/'+payId,user_agent:navigator.userAgent})
-      }).catch(function(){});
-      if(window.gtag) gtag('event','claim_code_generated');
+  }
+
+  function fallbackCopy(text, onOk, onFail) {
+    var t = document.createElement('textarea');
+    t.value = text;
+    t.setAttribute('readonly', '');
+    t.style.position = 'fixed';
+    t.style.opacity = '0';
+    document.body.appendChild(t);
+    t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t);
+    if (ok) onOk();
+    else onFail();
+  }
+
+  function bindCopy(btn, getText, defaultLabel, failLabel, eventName) {
+    btn.addEventListener('click', function () {
+      var val = getText();
+      if (!val) return;
+      writeClipboard(val, function () {
+        btn.textContent = '已复制 ✓';
+        btn.classList.add('done');
+        if (eventName) track(eventName);
+        setTimeout(function () {
+          btn.textContent = defaultLabel;
+          btn.classList.remove('done');
+        }, 2500);
+      }, function () {
+        btn.textContent = failLabel;
+        setTimeout(function () { btn.textContent = defaultLabel; }, 2500);
+      });
+    });
+  }
+
+  bindCopy(document.getElementById('copyJoinBtn'), function () { return GROUP_INVITE_URL; }, '复制群链接', '长按链接复制', 'join_link_copy');
+  bindCopy(copyClaimBtn, function () { return activeCode; }, '复制凭证码', '长按上方码复制', 'claim_code_copy');
+
+  openBotBtn.addEventListener('click', function () {
+    track('claim_bot_click');
+  });
+
+  function setReady(code, noteText) {
+    activeCode = code;
+    codeEl.textContent = code;
+    copyClaimBtn.disabled = false;
+    openBotBtn.classList.remove('is-disabled');
+    openBotBtn.href = CLAIM_BOT_URL + '?start=' + encodeURIComponent(code);
+    statusEl.classList.remove('is-err');
+    statusEl.textContent = noteText || '一单一码，打开入群助手发送即可领码。';
+    track('claim_code_ready');
+  }
+
+  function setError(msg, allowRetry) {
+    codeEl.textContent = '暂未取到';
+    copyClaimBtn.disabled = true;
+    openBotBtn.classList.add('is-disabled');
+    statusEl.classList.add('is-err');
+    statusEl.textContent = msg + ' ';
+    if (allowRetry) {
+      var retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'claim-retry';
+      retry.textContent = '点击重试';
+      retry.onclick = function () { fetchClaim(0); };
+      statusEl.appendChild(retry);
     }
-    document.getElementById('claimCode').textContent=code;
-    document.getElementById('copyClaim').onclick=function(){
-      var b=this;
-      function done(){ b.textContent='已复制'; setTimeout(function(){b.textContent='复制领取码'},2000); }
-      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(done).catch(done); }
-      else { var t=document.createElement('textarea'); t.value=code; document.body.appendChild(t); t.select(); try{document.execCommand('copy')}catch(e){} t.remove(); done(); }
-      if(window.gtag) gtag('event','claim_code_copy');
-    };
-  })();
+  }
+
+  if (isDemo) {
+    setReady('XD-8K4M2P', '本地预览示例 · 线上将按付款订单自动核验生成。');
+    return;
+  }
+
+  var MAX_RETRIES = 5;
+  function fetchClaim(attempt) {
+    statusEl.classList.remove('is-err');
+    statusEl.textContent = attempt > 0 ? '正在同步付款确认，请稍候…' : '正在核验订单并生成专属凭证…';
+    fetch('/api/claim?payment_id=' + encodeURIComponent(paymentId) + '&status=' + encodeURIComponent(status), { cache: 'no-store' })
+      .then(function (r) {
+        return r.json().then(function (d) { return { status: r.status, body: d }; });
+      })
+      .then(function (res) {
+        if (res.status === 200 && res.body && res.body.ok && res.body.code) {
+          setReady(res.body.code);
+          return;
+        }
+        if (res.status === 202 && attempt < MAX_RETRIES) {
+          setTimeout(function () { fetchClaim(attempt + 1); }, 1500);
+          return;
+        }
+        setError((res.body && res.body.error) || '订单确认中，请稍后重试', res.status !== 403);
+      })
+      .catch(function () {
+        if (attempt < 2) {
+          setTimeout(function () { fetchClaim(attempt + 1); }, 1500);
+        } else {
+          setError('网络波动，凭证暂未取回', true);
+        }
+      });
+  }
+
+  fetchClaim(0);
+})();
 </script>
 
 </body>
