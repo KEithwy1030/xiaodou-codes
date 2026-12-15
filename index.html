@@ -270,10 +270,10 @@
   <section id="codes">
     <div class="sec-head"><h2>最新邀请码</h2><div class="meta"><span id="stat">加载中…</span><button id="refreshBtn" onclick="loadCodes(true)">刷新</button></div></div>
     <div class="warn">⚠️ 先下好<a href="https://apps.apple.com/cn/app/id6815582077" target="_blank" rel="noopener">小豆 App</a>再填码（安卓去应用商店搜“小豆”），豆包 App 里填不了。持续抓取中，挑刚更新的填。</div>
-    <div class="group-banner" data-impression="notify_line"><div class="gb-text"><b>没抢到？<em>新码一到，群里先说</em></b><span>不用天天刷站蹲，群友还会互传码 · ¥19.9 一次买断</span></div><a class="gb-btn" href="/group-buy.html" data-track="notify_click">进群蹲码</a></div>
+    <div class="group-banner" data-impression="notify_line"><div class="gb-text"><b>没抢到？<em>新码群里先说</em></b><span>¥19.9 一次买断</span></div><a class="gb-btn" href="/group-buy.html" data-track="notify_click">进群蹲码</a></div>
     <div class="filter-btns"><button type="button" class="filter-btn active" id="filterAll" onclick="setFreshFilter(false)">全部码</button><button type="button" class="filter-btn" id="filterFresh" onclick="setFreshFilter(true)">只看 1 小时内新码</button></div>
     <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
-    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="5D4JKW" onclick="copyCode('5D4JKW', this)"><div class="row"><div><span class="code">5D4JKW</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('5D4JKW', this.closest('.card'))">复制</button></div><div class="fresh-line">34 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="LMSGS8" onclick="copyCode('LMSGS8', this)"><div class="row"><div><span class="code">LMSGS8</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('LMSGS8', this.closest('.card'))">复制</button></div><div class="fresh-line">40 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="4HTXNY" onclick="copyCode('4HTXNY', this)"><div class="row"><div><span class="code">4HTXNY</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('4HTXNY', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月17日</div></div><!-- CODES-SNAPSHOT-END --></div>
+    <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="5D4JKW" onclick="copyCode('5D4JKW', this)"><div class="row"><div><span class="code">5D4JKW</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('5D4JKW', this.closest('.card'))">复制</button></div><div class="fresh-line">39 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="LMSGS8" onclick="copyCode('LMSGS8', this)"><div class="row"><div><span class="code">LMSGS8</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('LMSGS8', this.closest('.card'))">复制</button></div><div class="fresh-line">45 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="4HTXNY" onclick="copyCode('4HTXNY', this)"><div class="row"><div><span class="code">4HTXNY</span></div><button class="copy-btn" onclick="event.stopPropagation(); copyCode('4HTXNY', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：约12月17日</div></div><!-- CODES-SNAPSHOT-END --></div>
     <button class="more-btn" id="moreBtn" style="display:none" onclick="showMore()">显示更多码</button>
     <button class="stale-btn" id="staleBtn" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
     <div id="staleList" style="display:none"></div>
@@ -286,7 +286,7 @@
     <div class="panel">
     <h2>除了码，还有这些</h2>
     <div class="guide-list">
-      <a class="guide-row group-row" href="/group-buy.html" data-impression="side_card"><b>小豆玩家群 ¥19.9 一次买断</b><span>每天新码汇总、群友互传码</span><i>进群 →</i></a>
+      <a class="guide-row group-row" href="/group-buy.html" data-impression="side_card"><b>小豆玩家群 ¥19.9</b><span>新码先通知</span><i>进群 →</i></a>
       <a class="guide-row" href="/templates.html"><b>打电话订位</b><span>问餐厅今晚 7 点有没有位</span><i>→</i></a>
       <a class="guide-row" href="/templates.html"><b>盯着降价</b><span>耳机降到 1500 以下通知我</span><i>→</i></a>
       <a class="guide-row" href="/guides/how-to-enter.html#invalid"><b>没抢到？</b><span>新码一直在进，明天再来</span><i>→</i></a>
@@ -551,7 +551,7 @@ function copyCode(code, cardEl) {
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block'; if (!window.__giCopyBar) { window.__giCopyBar = 1; track('group_impression', {position: 'copy_bar'}); }
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上？<a class="bar-group-btn" href="/group-buy.html">进群蹲下一批新码 →</a> 新码一到群里先说，不用刷站。填上了？你会拿到自己的码，贴回来帮下一个人：<input id="returnInput" maxlength="6" placeholder="6 位码" style="width:80px;text-transform:uppercase"> <button type="button" onclick="submitReturn(this)">回传</button> <span id="returnMsg"></span><br>领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上？<a class="bar-group-btn" href="/group-buy.html">进群蹲下一批新码 →</a>填上了？你会拿到自己的码，贴回来帮下一个人：<input id="returnInput" maxlength="6" placeholder="6 位码" style="width:80px;text-transform:uppercase"> <button type="button" onclick="submitReturn(this)">回传</button> <span id="returnMsg"></span><br>领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -653,7 +653,7 @@ function flipCopy() {
     const bar = document.getElementById('copyNextBar');
     if (bar) {
       bar.style.display = 'block'; if (!window.__giCopyBar) { window.__giCopyBar = 1; track('group_impression', {position: 'copy_bar'}); }
-      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上？<a class="bar-group-btn" href="/group-buy.html">进群蹲下一批新码 →</a> 新码一到群里先说，不用刷站。填上了？你会拿到自己的码，贴回来帮下一个人：<input id="returnInput" maxlength="6" placeholder="6 位码" style="width:80px;text-transform:uppercase"> <button type="button" onclick="submitReturn(this)">回传</button> <span id="returnMsg"></span><br>领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
+      bar.innerHTML = '已复制 <b>' + esc(code) + '</b>，快去填，公开码几分钟就被领走。填完告诉我们：<button type="button" onclick="codeFeedback(\'' + esc(code) + '\',1,this)">能用 ✓</button> <button type="button" onclick="codeFeedback(\'' + esc(code) + '\',0,this)">不能用</button><br>填上了看<a href="/templates.html">小豆能帮你干什么</a>；没填上？<a class="bar-group-btn" href="/group-buy.html">进群蹲下一批新码 →</a>填上了？你会拿到自己的码，贴回来帮下一个人：<input id="returnInput" maxlength="6" placeholder="6 位码" style="width:80px;text-transform:uppercase"> <button type="button" onclick="submitReturn(this)">回传</button> <span id="returnMsg"></span><br>领到了也帮下一个人：<a target="_blank" rel="noopener" href="https://www.threads.net/intent/post?text=' + encodeURIComponent('蹲了几天小豆邀请码，刚在小豆指南免费领到了，码池实时更新，挑最新的复制就行 https://www.xiaodouzhinan.com/') + '">分享到 Threads</a>';
     }
   };
   const fail = () => { if (btn) btn.textContent = '长按码手动复制'; };
@@ -765,7 +765,7 @@ document.addEventListener('click', function(e){
   <div class="popup-card">
     <button class="popup-close" id="popupClose" type="button" aria-label="关闭">×</button>
     <h3>蹲了几天，<em>还没领到？</em></h3>
-    <p>公开码几分钟就被领走，刷站经常慢一步。进小豆玩家群，新码一进池就通知你，群友还会互传码。¥19.9 一次买断，不订阅；不保证抢到，保证第一时间知道。</p>
+    <p>新码一进池就通知你。¥19.9 一次买断，不保证抢到。</p>
     <a class="popup-btn" id="popupBtn" href="/group-buy.html">¥19.9 进群蹲新码</a>
     <a class="popup-sub" href="https://t.me/xiaodouzhinan" target="_blank" rel="noopener" id="popupFree">先免费进群看看 →</a>
   </div>
@@ -809,7 +809,7 @@ document.addEventListener('click', function(e){
 </script>
 
 <div class="home-sticky" id="homeSticky">
-  <div class="hs-text"><b>没抢到？</b>新码一到群里先说<br>¥19.9 一次买断</div>
+  <div class="hs-text"><b>没抢到？</b>新码群里先说 · ¥19.9</div>
   <a href="/group-buy.html" id="hsBtn">进群蹲码</a>
   <button id="hsClose" type="button" aria-label="关闭">×</button>
 </div>
