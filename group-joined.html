@@ -121,6 +121,13 @@
   // 领取码：付款成功页生成，私聊机器人核对后给可激活邀请码；白嫖进群者没有此码。
   (function(){
     var KEY='xiaodou_claim_code';
+    var qs=new URLSearchParams(location.search);
+    var payId=qs.get('payment_id'), payStatus=qs.get('status');
+    if(!payId || payStatus!=='succeeded'){
+      document.getElementById('claimCode').textContent='付款后生成';
+      document.getElementById('copyClaim').style.display='none';
+      return;
+    }
     var code=null;
     try{ code=localStorage.getItem(KEY); }catch(e){}
     if(!code || !/^XD-[A-Z0-9]{6}$/.test(code)){
@@ -132,7 +139,7 @@
       fetch('https://hrqlyfsvhjvggnwksbbs.supabase.co/rest/v1/site_requests',{
         method:'POST',
         headers:{'apikey':'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Authorization':'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Content-Type':'application/json','Prefer':'return=minimal'},
-        body:JSON.stringify({site:'xiaodou-claim',path:'/claim/'+code,user_agent:navigator.userAgent})
+        body:JSON.stringify({site:'xiaodou-claim',path:'/claim/'+code+'/'+payId,user_agent:navigator.userAgent})
       }).catch(function(){});
       if(window.gtag) gtag('event','claim_code_generated');
     }
