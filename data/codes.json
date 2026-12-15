@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "LMSGS8",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-15T06:10:04+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "4HTXNY",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1035,5 +1043,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-15T05:02:37+00:00"
+  "updated_at": "2026-12-15T06:13:35+00:00"
 }
