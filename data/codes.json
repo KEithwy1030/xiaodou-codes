@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "EBKHP3",
+      "source": "NodeSeek（Keenable 搜索）",
+      "source_url": "https://nodeseek.com/post-1132872-1",
+      "found_at": "2026-12-15T21:29:34+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "XRMV22",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1011,5 +1019,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-15T17:52:35+00:00"
+  "updated_at": "2026-12-15T21:44:06+00:00"
 }
