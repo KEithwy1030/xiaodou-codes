@@ -84,6 +84,14 @@
   <h1>付款成功，进群吧</h1>
   <p class="lead">下面就是群入口。手机点大按钮直接进，电脑扫码进。</p>
 
+  <div class="join" id="claimCard">
+    <p style="margin:0 0 8px;font-size:16px;">你的领取码</p>
+    <p id="claimCode" style="margin:0;font-size:40px;font-weight:800;letter-spacing:3px;color:var(--blue);">生成中…</p>
+    <p style="margin:10px 0 16px;font-size:15px;color:var(--ink2);">把这串码发给机器人 <b>@MusexiaoMO_bot</b> 核对，核对无误给你可激活的邀请码。</p>
+    <button id="copyClaim" type="button" style="padding:12px 22px;border:0;border-radius:12px;font-size:16px;font-weight:700;background:var(--blue);color:#fff;cursor:pointer;">复制领取码</button>
+    <a href="https://t.me/MusexiaoMO_bot" target="_blank" rel="noopener" style="display:inline-block;margin-left:10px;padding:12px 22px;border-radius:12px;font-size:16px;font-weight:700;background:var(--blue-card);color:var(--blue);">打开机器人</a>
+  </div>
+
   <div class="join">
     <a class="btn-join" id="joinBtn" href="#" target="_blank" rel="noopener">点这里进群</a>
     <div class="qr">
@@ -93,9 +101,7 @@
     <p class="plain-link">链接打不开？直接复制：<span id="joinLinkText"></span></p>
   </div>
 
-  <div class="warn">
-    <b>进群后先看群公告。</b>群里只保证第一时间告诉你新码到了，不保证抢到；群里不卖码、不发假码。
-  </div>
+  <div class="warn"><b>进群后先看群公告。</b></div>
 
   <footer>
     小豆指南 — 独立社区项目，与字节跳动、豆包无隶属关系。<br>
@@ -111,6 +117,34 @@
   document.getElementById('joinBtn').href = GROUP_INVITE_URL;
   document.getElementById('joinLinkText').textContent = GROUP_INVITE_URL;
   document.getElementById('joinQr').src = "https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=" + encodeURIComponent(GROUP_INVITE_URL);
+
+  // 领取码：付款成功页生成，私聊机器人核对后给可激活邀请码；白嫖进群者没有此码。
+  (function(){
+    var KEY='xiaodou_claim_code';
+    var code=null;
+    try{ code=localStorage.getItem(KEY); }catch(e){}
+    if(!code || !/^XD-[A-Z0-9]{6}$/.test(code)){
+      var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r='';
+      var buf=new Uint32Array(6); (window.crypto||{}).getRandomValues ? crypto.getRandomValues(buf) : buf.forEach(function(_,i){buf[i]=Math.floor(Math.random()*1e9)});
+      for(var i=0;i<6;i++) r+=chars[buf[i]%chars.length];
+      code='XD-'+r;
+      try{ localStorage.setItem(KEY,code); }catch(e){}
+      fetch('https://hrqlyfsvhjvggnwksbbs.supabase.co/rest/v1/site_requests',{
+        method:'POST',
+        headers:{'apikey':'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Authorization':'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhycWx5ZnN2aGp2Z2dud2tzYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MjAxMTUsImV4cCI6MjExMjQ5NjExNX0.AEoTOytPuABEEOxeNewt5uNFExSm9HxKrExr49FlKE4','Content-Type':'application/json','Prefer':'return=minimal'},
+        body:JSON.stringify({site:'xiaodou-claim',path:'/claim/'+code,user_agent:navigator.userAgent})
+      }).catch(function(){});
+      if(window.gtag) gtag('event','claim_code_generated');
+    }
+    document.getElementById('claimCode').textContent=code;
+    document.getElementById('copyClaim').onclick=function(){
+      var b=this;
+      function done(){ b.textContent='已复制'; setTimeout(function(){b.textContent='复制领取码'},2000); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(done).catch(done); }
+      else { var t=document.createElement('textarea'); t.value=code; document.body.appendChild(t); t.select(); try{document.execCommand('copy')}catch(e){} t.remove(); done(); }
+      if(window.gtag) gtag('event','claim_code_copy');
+    };
+  })();
 </script>
 
 </body>
