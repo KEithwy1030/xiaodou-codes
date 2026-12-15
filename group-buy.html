@@ -75,6 +75,25 @@
   .warn li { margin-bottom: 6px; }
   h2 { font-size: 20px; margin: 28px 0 6px; }
   footer { font-size: 12px; color: var(--muted); text-align: center; padding: 24px 0 30px; line-height: 1.9; border-top: 1px solid var(--line); margin-top: 20px; }
+
+  .hero-hook{background:var(--blue-card);border:1.5px solid var(--blue);border-radius:18px;padding:18px;margin:14px 0 14px;box-shadow:0 10px 28px -14px rgba(46,124,246,.45)}
+  .hero-hook h1{font-size:27px;margin:0 0 6px;line-height:1.35}
+  .hero-hook h1 em{font-style:normal;color:var(--blue)}
+  .hero-hook .lead{margin:0 0 14px;font-size:15.5px}
+  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+  .benefit{background:#fff;border:1px solid var(--blue-card-line);border-radius:12px;padding:10px 8px;text-align:center}
+  .benefit b{display:block;font-size:15px;color:var(--blue-dark);line-height:1.35}
+  .benefit span{display:block;font-size:12px;color:var(--ink2);margin-top:3px;line-height:1.45}
+  .price-line{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin:2px 0 10px}
+  .price-line .now{font-size:38px;font-weight:800;color:var(--blue);line-height:1}
+  .price-line .per{font-size:14px;color:var(--ink2)}
+  .urgency{text-align:center;font-size:13.5px;color:var(--vermillion);font-weight:700;margin:0 0 12px}
+  .btn-pay{display:block;width:100%;padding:16px 22px;border-radius:12px;font-size:18px;font-weight:800;background:var(--blue);color:#fff;text-align:center;box-shadow:0 10px 22px -8px rgba(46,124,246,.6)}
+  .btn-pay:hover{background:var(--blue-dark)}
+  .pay-note{font-size:12.5px;color:var(--muted);text-align:center;margin:9px 0 0;line-height:1.6}
+  details.tiers-fold{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:14px 0}
+  details.tiers-fold summary{cursor:pointer;font-weight:700;font-size:15px}
+  @media(max-width:520px){.hero-hook{padding:15px 14px}.hero-hook h1{font-size:23px}.benefit b{font-size:13.5px}.benefit span{font-size:11.5px}.price-line .now{font-size:34px}}
 </style>
 </head>
 <body>
@@ -96,35 +115,31 @@
 
 <div class="wrap">
   <a class="back" href="/">← 回首页领码</a>
-  <h1>小豆玩家群</h1>
-  <p class="tg-note">这是 Telegram 群，进群要装 Telegram。</p>
-  <p class="lead">新码一到，群里先说。群友找到的码、踩过的坑，也在群里先传。不用天天刷站等。</p>
-
-  <ul class="get-list">
-    <li><b>每天新码汇总：</b>监控抓到的当日新码，管理员每天贴进群里，不用自己刷站。<span id="todayNew"></span></li>
-    <li><b>群友互传：</b>群友找到的码、用法心得，在群里先传。</li>
-    <li><b>新玩法先说：</b>新的 AI 玩法、新羊毛，群里先说。</li>
-  </ul>
-
-  <div class="price">
-    <div class="now">¥19.9 <small>一次买断，不订阅</small></div>
-    <div class="tier-note">现在是第一档，前 100 人。满 100 人后，下一位就是 ¥29.9。</div>
+  <div class="hero-hook">
+    <h1>新码一到，<em>群里先说</em>，不用天天刷站</h1>
+    <p class="lead">公开码几分钟就被领走。进群后新码一进池就通知你，抢在刷站的人前面。</p>
+    <div class="benefits">
+      <div class="benefit"><b>每天新码汇总</b><span>当日新码贴进群<span id="todayNew"></span></span></div>
+      <div class="benefit"><b>群友互传码</b><span>找到的码和心得先传</span></div>
+      <div class="benefit"><b>新玩法先说</b><span>AI 玩法、新羊毛先知道</span></div>
+    </div>
+    <div class="price-line"><span class="now">¥19.9</span><span class="per">一次买断，不订阅 · 前 100 人第一档</span></div>
+    <p class="urgency">满 100 人涨到 ¥29.9，早进便宜</p>
+    <a class="btn-pay" onclick="track('buy_click',{position:'hero'})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">付 ¥19.9，马上进群</a>
+    <p class="pay-note">这是 Telegram 群，进群要装 Telegram。点付款跳 Dodo 收银台，支持微信、支付宝，付完自动回到入群页；结账页默认美元，记得切 CNY 按 ¥19.9 付。</p>
   </div>
 
-  <h2>阶梯价，写死在这里</h2>
-  <table class="tiers">
-    <tr><th>人数</th><th>价格</th></tr>
-    <tr class="current"><td>前 100 人</td><td>¥19.9（现在就是这一档）</td></tr>
-    <tr><td>101–300 人</td><td>¥29.9</td></tr>
-    <tr><td>301–600 人</td><td>¥49.9</td></tr>
-    <tr><td>601 人起</td><td>¥69.9（封顶，不再涨）</td></tr>
-  </table>
-  <p style="font-size:14px;color:var(--ink2);margin:0 0 18px;">人越多越贵，早进便宜。价格按进群顺序算，满 100 人自动涨到下一档。</p>
-
-  <div class="pay">
-    <a class="btn-pay" onclick="track('buy_click',{})" href="https://checkout.dodopayments.com/buy/pdt_0Nt8wsN1765yPbCbkFiTS?quantity=1&amp;redirect_url=https://www.xiaodouzhinan.com%2Fgroup-joined.html">付 ¥19.9，进 Telegram 群</a>
-    <p class="pay-note">点付款会跳到 Dodo 收银台，支持微信、支付宝，付完自动回到本站入群页。结账页默认显示美元，记得切到 CNY 按 ¥19.9 付。</p>
-  </div>
+  <details class="tiers-fold">
+    <summary>阶梯价：人越多越贵，最高 ¥69.9 封顶</summary>
+    <table class="tiers">
+      <tr><th>人数</th><th>价格</th></tr>
+      <tr class="current"><td>前 100 人</td><td>¥19.9（现在就是这一档）</td></tr>
+      <tr><td>101–300 人</td><td>¥29.9</td></tr>
+      <tr><td>301–600 人</td><td>¥49.9</td></tr>
+      <tr><td>601 人起</td><td>¥69.9（封顶，不再涨）</td></tr>
+    </table>
+    <p style="font-size:14px;color:var(--ink2);margin:0;">价格按进群顺序算，满 100 人自动涨到下一档。</p>
+  </details>
 
   <div class="warn">
     <b>先说清楚，买之前看完：</b>
