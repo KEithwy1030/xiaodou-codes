@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "G3H6VS",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-16T05:36:19+00:00",
+      "expires_at": "2027-01-14T08:39:05+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "W2JJKP",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1023,55 +1031,7 @@
       "found_at": "2026-12-09T05:57:07+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "RAVQMF",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1eE1jzPEPX/?replyId=322573410161",
-      "found_at": "2026-12-09T05:37:40+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "E2MGFR",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV18JC3z3EBP/?replyId=322556998673",
-      "found_at": "2026-12-09T05:37:39+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "P49S2D",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV18JC3z3EBP/?replyId=322578530033",
-      "found_at": "2026-12-09T05:37:39+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "XT6XY9",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1B2k8zrECU/?replyId=326117212352",
-      "found_at": "2026-12-09T05:37:39+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "GZ6NZR",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1rgkiz8Eo4/?replyId=326397840176",
-      "found_at": "2026-12-09T05:37:39+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8FLXXM",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T05:24:18+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T05:07:55+00:00"
+  "updated_at": "2026-12-16T05:37:50+00:00"
 }
