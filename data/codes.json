@@ -17,6 +17,12 @@
       "expires_exact": true
     },
     {
+      "code": "BFMH0Q",
+      "source": "X @Minibean1121（Grok 搜索）",
+      "source_url": "https://x.com/Minibean1121/status/2133222592282861814",
+      "found_at": "2026-12-16T15:27:54+00:00"
+    },
+    {
       "code": "HRNPXV",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1015,15 +1021,7 @@
       "found_at": "2026-12-09T16:35:45+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "EGYL3T",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T15:59:42+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T15:53:40+00:00"
+  "updated_at": "2026-12-16T16:04:16+00:00"
 }
