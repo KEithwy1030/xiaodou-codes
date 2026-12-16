@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "2M2RPE",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-16T14:24:30+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "YXST6L",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -967,14 +975,6 @@
       "expires_exact": true
     },
     {
-      "code": "6XFP69",
-      "source": "Threads @lovetearsneverstop（公开帖）",
-      "source_url": "https://www.threads.com/@lovetearsneverstop/post/DgufJYZIDB1",
-      "found_at": "2026-12-09T19:36:00+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "R82JYT",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -997,45 +997,7 @@
       "found_at": "2026-12-09T15:59:42+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "34N5KX",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T13:39:13+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "UWQQUS",
-      "source": "X @ai_muzi（Keenable 搜索）",
-      "source_url": "https://x.com/ai_muzi/status/2130657977510355176",
-      "found_at": "2026-12-09T13:37:02+00:00",
-      "expires_at": "2026-12-18T15:59:40+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "3AYLJ8",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T12:35:41+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "AQHB4B",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T12:19:30+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "AQH44B",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T12:14:17+00:00"
     }
   ],
-  "updated_at": "2026-12-16T10:42:35+00:00"
+  "updated_at": "2026-12-16T14:29:26+00:00"
 }
