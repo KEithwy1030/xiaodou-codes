@@ -88,7 +88,7 @@
           <span class="lt-lbl">今日新增</span>
         </div>
         <div class="live-cell">
-          <span class="lt-val" id="freshNewest">36 分钟前</span>
+          <span class="lt-val" id="freshNewest">39 分钟前</span>
           <span class="lt-lbl">最新到达</span>
         </div>
       </div>
@@ -119,7 +119,7 @@
 
         <div class="copy-next-bar" id="copyNextBar" style="display:none"></div>
 
-        <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="3BEXRL" onclick="copyCode('3BEXRL', this)"><div class="row"><div><span class="code">3BEXRL</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('3BEXRL', this.closest('.card'))">复制</button></div><div class="fresh-line">36 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="3BERXL" onclick="copyCode('3BERXL', this)"><div class="row"><div><span class="code">3BERXL</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('3BERXL', this.closest('.card'))">复制</button></div><div class="fresh-line">37 分钟前 · 过期：约12月18日 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="G3H6VS" onclick="copyCode('G3H6VS', this)"><div class="row"><div><span class="code">G3H6VS</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('G3H6VS', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：1月14日 16:39</div></div><div class="card" data-code="W2JJKP" onclick="copyCode('W2JJKP', this)"><div class="row"><div><span class="code">W2JJKP</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('W2JJKP', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：12月30日 23:59</div></div><div class="card" data-code="PGXZKT" onclick="copyCode('PGXZKT', this)"><div class="row"><div><span class="code">PGXZKT</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('PGXZKT', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：约12月18日</div></div><div class="card" data-code="GM5TMF" onclick="copyCode('GM5TMF', this)"><div class="row"><div><span class="code">GM5TMF</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('GM5TMF', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月30日 23:59</div></div><!-- CODES-SNAPSHOT-END --></div>
+        <div id="list"><!-- CODES-SNAPSHOT-START --><div class="card" data-code="3BEXRL" onclick="copyCode('3BEXRL', this)"><div class="row"><div><span class="code">3BEXRL</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('3BEXRL', this.closest('.card'))">复制</button></div><div class="fresh-line">39 分钟前 · 过期：12月30日 23:59 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="3BERXL" onclick="copyCode('3BERXL', this)"><div class="row"><div><span class="code">3BERXL</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('3BERXL', this.closest('.card'))">复制</button></div><div class="fresh-line">39 分钟前 · 过期：约12月18日 <span class="tag fresh-new">刚刚到</span></div></div><div class="card" data-code="G3H6VS" onclick="copyCode('G3H6VS', this)"><div class="row"><div><span class="code">G3H6VS</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('G3H6VS', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：1月14日 16:39</div></div><div class="card" data-code="W2JJKP" onclick="copyCode('W2JJKP', this)"><div class="row"><div><span class="code">W2JJKP</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('W2JJKP', this.closest('.card'))">复制</button></div><div class="fresh-line">1 小时前 · 过期：12月30日 23:59</div></div><div class="card" data-code="PGXZKT" onclick="copyCode('PGXZKT', this)"><div class="row"><div><span class="code">PGXZKT</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('PGXZKT', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：约12月18日</div></div><div class="card" data-code="GM5TMF" onclick="copyCode('GM5TMF', this)"><div class="row"><div><span class="code">GM5TMF</span></div><button class="copy-btn" type="button" onclick="event.stopPropagation(); copyCode('GM5TMF', this.closest('.card'))">复制</button></div><div class="fresh-line">2 小时前 · 过期：12月30日 23:59</div></div><!-- CODES-SNAPSHOT-END --></div>
 
         <button class="more-btn" id="moreBtn" type="button" style="display:none" onclick="showMore()">显示更多码</button>
         <button class="stale-btn" id="staleBtn" type="button" style="display:none" onclick="toggleStale()">已过期 / 可能失效</button>
@@ -446,6 +446,7 @@ function copyCode(code, cardEl) {
     copiedSet.add(code);
     const tryCount = copiedSet.size;
     track('copy_code', {source: 'card'});
+    try { window.dispatchEvent(new CustomEvent('xd:copy', {detail: {tryCount: tryCount}})); } catch (e) {}
     cardEl.classList.add('copied');
     if (btn) { btn.textContent = '已复制 ✓'; btn.classList.add('done'); }
     const bar = document.getElementById('copyNextBar');
@@ -573,8 +574,8 @@ document.addEventListener('click', function(e){
       <span class="popup-eyebrow"><span class="live-dot" aria-hidden="true"></span>小豆玩家群 · Telegram</span>
       <button class="popup-close" id="popupClose" type="button" aria-label="关闭">×</button>
     </div>
-    <h3 class="popup-title" id="popupTitle">新码到了第一时间通知你</h3>
-    <p class="popup-body">公开码通常几分钟就被领走。入群即收新码推送，还有群友互传一手闲置码。</p>
+    <h3 class="popup-title" id="popupTitle">付费给你可激活的码</h3>
+    <p class="popup-body">进群蹲新码，私聊机器人核对领取码。</p>
     <div class="popup-tier-strip">
       <span>早鸟档 <strong>¥19.9</strong>（前 100 人）</span>
       <span class="popup-tier-note">满额调至 ¥29.9</span>
@@ -674,22 +675,14 @@ document.addEventListener('click', function(e){
   if (forcePreview) {
     show('preview');
   } else {
-    function checkScroll() {
-      var h = document.documentElement;
-      var pct = (window.scrollY + window.innerHeight) / Math.max(h.scrollHeight, 1);
-      if (pct >= 0.25) scrolled = true;
-      if (scrolled && activeSec >= 12) show('scroll_dwell');
-    }
-    window.addEventListener('scroll', checkScroll, { passive: true });
-    var timer = setInterval(function() {
-      if (shown || dismissed || window.__xdWorksClaimed) { clearInterval(timer); return; }
-      if (document.hidden) return;
-      activeSec++;
-      if (scrolled && activeSec >= 12) show('scroll_dwell');
-      else if (activeSec >= 18) show('dwell_18s');
-    }, 1000);
-    document.addEventListener('mouseout', function(e) {
-      if (!e.relatedTarget && e.clientY < 8 && activeSec >= 12) show('exit_intent');
+    var copyTimer = null;
+    window.addEventListener('xd:copy', function(e) {
+      var n = (e.detail && e.detail.tryCount) || 0;
+      if (n < 2 || shown || dismissed || copyTimer) return;
+      copyTimer = setTimeout(function() {
+        copyTimer = null;
+        if (!window.__xdWorksClaimed) show('second_copy');
+      }, 8000);
     });
   }
 
