@@ -1,6 +1,20 @@
 {
   "codes": [
     {
+      "code": "3BEXRL",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-16T06:11:03.267025+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "3BERXL",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-16T06:10:20.127974+00:00"
+    },
+    {
       "code": "G3H6VS",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -975,63 +989,7 @@
       "found_at": "2026-12-09T06:25:42+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "CJKWLY",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1ba1XzcEvw/?replyId=326021011760",
-      "found_at": "2026-12-09T06:00:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "9HJDRS",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1ba1XzcEvw/?replyId=326018855104",
-      "found_at": "2026-12-09T06:00:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "PD5H3H",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1ba1XzcEvw/?replyId=326174703216",
-      "found_at": "2026-12-09T06:00:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "ABDKER",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1ba1XzcEvw/?replyId=326015907936",
-      "found_at": "2026-12-09T06:00:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "MCAAW6",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1ba1XzcEvw/?replyId=322498964737",
-      "found_at": "2026-12-09T06:00:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "PZGLE8",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1i21czfEwA/?replyId=322142471041",
-      "found_at": "2026-12-09T05:57:07+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "Z4JAAE",
-      "source": "B站评论（公开采集）",
-      "source_url": "https://www.bilibili.com/video/BV1Z3yyzUE6i/?replyId=322041018225",
-      "found_at": "2026-12-09T05:57:07+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T05:37:50+00:00"
+  "updated_at": "2026-12-16T06:12:58+00:00"
 }
