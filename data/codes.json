@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "89KEXY",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://activity.doubao.com/ug/invite-share/M-89KEXY",
+      "found_at": "2026-12-16T10:23:25+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "C2D234",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://activity.doubao.com/ug/invite-share/M-C2D234",
+      "found_at": "2026-12-16T10:23:25+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "TST999",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1013,5 +1029,5 @@
       "found_at": "2026-12-09T12:14:17+00:00"
     }
   ],
-  "updated_at": "2026-12-16T10:03:10+00:00"
+  "updated_at": "2026-12-16T10:27:48+00:00"
 }
