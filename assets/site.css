@@ -2406,3 +2406,10 @@ td b { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* home sticky group CTA: mobile first-screen */
+.home-sticky-close{background:none;border:none;font-size:20px;line-height:1;color:var(--muted);padding:6px 2px;cursor:pointer}
+@media (max-width:720px){
+  .sticky-bar.home-sticky{display:flex}
+  body.has-home-sticky{padding-bottom:74px}
+}
