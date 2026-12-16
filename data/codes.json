@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YGLFW2",
+      "source": "X @hxsj64（Grok 搜索）",
+      "source_url": "https://x.com/hxsj64/status/2133122488234283298",
+      "found_at": "2026-12-16T08:50:07+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "M9M4T8",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -999,5 +1007,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T08:27:53+00:00"
+  "updated_at": "2026-12-16T08:58:16+00:00"
 }
