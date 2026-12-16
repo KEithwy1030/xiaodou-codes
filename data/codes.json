@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "NDUR9F",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-16T17:08:02+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "NU7YH2",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/video/7719849840598977846",
@@ -1013,15 +1021,7 @@
       "found_at": "2026-12-09T18:11:58+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "UE8GTJ",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T16:35:45+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T16:04:16+00:00"
+  "updated_at": "2026-12-16T17:08:30+00:00"
 }
