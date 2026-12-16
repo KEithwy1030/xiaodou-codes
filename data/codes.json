@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "NU7YH2",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7719849840598977846",
+      "found_at": "2026-12-16T15:52:21+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "9H86RF",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1017,5 +1025,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T15:49:39+00:00"
+  "updated_at": "2026-12-16T15:53:40+00:00"
 }
