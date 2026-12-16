@@ -65,18 +65,20 @@
           <button class="btn-claim-copy" id="copyClaimBtn" type="button" disabled>复制凭证码</button>
           <a class="btn-claim-bot is-disabled" id="openBotBtn" href="#" target="_blank" rel="noopener">打开入群助手 →</a>
         </div>
+        <p style="margin:8px 0 0;font-size:13px"><a id="openBotAppBtn" href="#">打不开？用 Telegram App 打开入群助手 →</a></p>
         <div class="claim-status" id="claimStatus">正在生成专属核验凭证…</div>
       </div>
 
       <hr class="join-divider">
 
       <span class="join-step-tag">第 2 步 · 进入玩家群</span>
-      <p class="join-step-lead">手机直接点按钮拉起 Telegram，电脑用手机扫码入群。</p>
+      <p class="join-step-lead">手机直接点按钮拉起 Telegram，电脑用手机扫码入群。点开没反应，多半是没装 Telegram 或当前网络打不开 t.me，改用下面两种进法。</p>
       <a class="btn-join" id="joinBtn" href="#" target="_blank" rel="noopener">打开 Telegram 进群</a>
+      <p style="margin:10px 0 0;font-size:13px"><a id="joinAppBtn" href="#">用 Telegram App 打开进群 →</a></p>
 
       <div class="join-qr">
         <img id="joinQr" src="" alt="扫码进群">
-        <p class="qr-note">使用手机相机或 Telegram 扫码即可直达入群页面。</p>
+        <p class="qr-note">请用 Telegram 里面的扫码功能扫。手机相机扫开的还是 t.me 网页，网络打不开 t.me 时一样进不去，那种情况请复制下方链接粘到 Telegram 里打开。</p>
       </div>
 
       <div class="join-copy-row">
@@ -127,6 +129,10 @@
   unlockedEl.hidden = false;
 
   document.getElementById('joinBtn').href = GROUP_INVITE_URL;
+  // tg:// 深链不经 t.me 网页：已装 App 时直接拉起，网络打不开 t.me 也能进。
+  document.getElementById('joinAppBtn').href = GROUP_INVITE_URL.replace('https://t.me/+', 'tg://join?invite=');
+  document.getElementById('joinAppBtn').addEventListener('click', function () { track('join_app_click'); });
+  document.getElementById('joinBtn').addEventListener('click', function () { track('join_click'); });
   document.getElementById('joinLinkText').textContent = GROUP_INVITE_URL;
   document.getElementById('joinQr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(GROUP_INVITE_URL);
 
@@ -187,12 +193,19 @@
     track('claim_bot_click');
   });
 
+  var openBotAppBtn = document.getElementById('openBotAppBtn');
+  openBotAppBtn.addEventListener('click', function (e) {
+    if (!activeCode) { e.preventDefault(); return; }
+    track('claim_bot_app_click');
+  });
+
   function setReady(code, noteText) {
     activeCode = code;
     codeEl.textContent = code;
     copyClaimBtn.disabled = false;
     openBotBtn.classList.remove('is-disabled');
     openBotBtn.href = CLAIM_BOT_URL + '?start=' + encodeURIComponent(code);
+    openBotAppBtn.href = 'tg://resolve?domain=' + CLAIM_BOT_URL.replace('https://t.me/', '') + '&start=' + encodeURIComponent(code);
     statusEl.classList.remove('is-err');
     statusEl.textContent = noteText || '一单一码，打开入群助手发送即可领码。';
     track('claim_code_ready');
