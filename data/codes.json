@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "8VNCYW",
+      "source": "X @weiyuxin107（Grok 搜索）",
+      "source_url": "https://x.com/weiyuxin107/status/2133106123301634476",
+      "found_at": "2026-12-16T07:45:05+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CK3HNG",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -975,5 +983,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T07:22:56+00:00"
+  "updated_at": "2026-12-16T07:58:23+00:00"
 }
