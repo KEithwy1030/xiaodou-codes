@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "W2JJKP",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-16T05:04:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "PGXZKT",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1065,5 +1073,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T04:48:41+00:00"
+  "updated_at": "2026-12-16T05:07:55+00:00"
 }
