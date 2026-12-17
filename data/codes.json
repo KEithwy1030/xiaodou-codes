@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "HT3P5H",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-17T14:15:12+00:00"
+    },
+    {
       "code": "PGLHY2",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -899,5 +905,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-17T14:13:17+00:00"
+  "updated_at": "2026-12-17T14:18:20+00:00"
 }
