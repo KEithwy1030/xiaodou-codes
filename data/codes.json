@@ -1,6 +1,20 @@
 {
   "codes": [
     {
+      "code": "ZKQ6CV",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-17T01:30:21+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "81RAP0",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2026-12-17T01:28:08+00:00"
+    },
+    {
       "code": "NDUR9F",
       "source": "公共接力码池（网友分享）",
       "source_url": "https://qiangsi.github.io/xiaodou-codes/",
@@ -911,46 +925,6 @@
       "expires_exact": true
     },
     {
-      "code": "T7QFFA",
-      "source": "nyboys（X @LIdayi1519)",
-      "source_url": "https://x.com/LIdayi1519/status/2130836646237192429",
-      "found_at": "2026-12-10T09:27:00+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "SGVY3U",
-      "source": "nyboys（X @eastgod)",
-      "source_url": "https://x.com/eastgod/status/2130835043631407444",
-      "found_at": "2026-12-10T09:20:38+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "YEY2MA",
-      "source": "nyboys（X @hncn64840812)",
-      "source_url": "https://x.com/hncn64840812/status/2130834340414439500",
-      "found_at": "2026-12-10T09:17:50+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "K6HFBT",
-      "source": "NodeSeek 公开帖",
-      "source_url": "https://nodeseek.com/post-1118613-1",
-      "found_at": "2026-12-10T09:01:00+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "W625JG",
-      "source": "nyboys（X @vk2048)",
-      "source_url": "https://x.com/vk2048/status/2130826641941438937",
-      "found_at": "2026-12-10T08:47:14+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "WEV9FR",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -965,63 +939,7 @@
       "found_at": "2026-12-10T06:31:13+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "KXWMPU",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-10T03:13:50+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8R6LFC",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-10T00:40:57+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "C8B5NR",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T19:46:08+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "CM7JSK",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T19:46:08+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "Q23EAV",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T19:46:08+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "RS54RN",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T19:46:08+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "R82JYT",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-09T18:11:58+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-16T17:08:30+00:00"
+  "updated_at": "2026-12-17T01:33:32+00:00"
 }
