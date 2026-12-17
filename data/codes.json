@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "PGLHY2",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-17T14:04:28+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "QHB963",
       "source": "nyboys（X @网友报码)",
       "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
@@ -883,37 +891,13 @@
       "expires_exact": true
     },
     {
-      "code": "5NBLRP",
-      "source": "X @Jasmine240731",
-      "source_url": "https://x.com/Jasmine240731/status/2130993019159503159",
-      "found_at": "2026-12-10T19:48:22+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "WZKJJY",
-      "source": "X @KarineMert13625",
-      "source_url": "https://x.com/KarineMert13625/status/2130979858515640557",
-      "found_at": "2026-12-10T18:56:04+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "89WKE8",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-10T16:37:10+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "7DGSBE",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://yidinghuiziyou.com/alpha/2130691917759590574/",
-      "found_at": "2026-12-10T11:55:38+00:00",
-      "expires_at": "2026-12-18T15:59:41+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-17T09:53:26+00:00"
+  "updated_at": "2026-12-17T14:13:17+00:00"
 }
