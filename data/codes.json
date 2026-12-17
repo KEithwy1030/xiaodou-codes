@@ -1,6 +1,12 @@
 {
   "codes": [
     {
+      "code": "N6M7SL",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-17T06:48:47+00:00"
+    },
+    {
       "code": "39TX33",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -893,30 +899,6 @@
       "expires_exact": true
     },
     {
-      "code": "YGNKE5",
-      "source": "X @Xiaoyang9610",
-      "source_url": "https://x.com/Xiaoyang9610/status/2130917371993108573",
-      "found_at": "2026-12-10T14:47:46+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "3DDJ5M",
-      "source": "X @AiLifeNotes",
-      "source_url": "https://x.com/AiLifeNotes/status/2130891105034174948",
-      "found_at": "2026-12-10T13:03:24+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "AS3GLD",
-      "source": "X @mengxiangziyou",
-      "source_url": "https://x.com/mengxiangziyou/status/2130890939912925503",
-      "found_at": "2026-12-10T13:02:44+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "7DGSBE",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://yidinghuiziyou.com/alpha/2130691917759590574/",
@@ -931,23 +913,7 @@
       "found_at": "2026-12-10T09:31:07+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "WEV9FR",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-10T06:50:53+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "YDA6FU",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-10T06:31:13+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-17T02:53:24+00:00"
+  "updated_at": "2026-12-17T06:53:29+00:00"
 }
