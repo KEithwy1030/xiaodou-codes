@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "9MCS6Y",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-18T23:03:43+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "H55N45",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -947,5 +955,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-18T21:33:53+00:00"
+  "updated_at": "2026-12-18T23:04:28+00:00"
 }
