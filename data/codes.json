@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "EZ638F",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-18T06:37:15.267404+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "8G8LK3",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -857,42 +865,10 @@
       "expires_exact": true
     },
     {
-      "code": "WKFZUU",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-11T14:30:30+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "66FB87",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-11T14:29:56+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DX3EWU",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-11T14:29:07+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "G77FX5",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
       "found_at": "2026-12-11T14:06:38+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "3T5DT7",
-      "source": "X @Jasper88vip",
-      "source_url": "https://x.com/Jasper88vip/status/2131264564964778272",
-      "found_at": "2026-12-11T13:47:23+08:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
     },
@@ -945,5 +921,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-18T04:14:16+00:00"
+  "updated_at": "2026-12-18T06:38:32+00:00"
 }
