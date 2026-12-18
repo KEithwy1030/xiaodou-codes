@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "REHU2P",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-18T12:25:49+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "RT333Q",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -903,23 +911,7 @@
       "found_at": "2026-12-11T12:58:34+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "G4D5XG",
-      "source": "X @xw201221（Grok 搜索）",
-      "source_url": "https://x.com/xw201221/status/2131358763601060345",
-      "found_at": "2026-12-11T12:01:42+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8FTTEF",
-      "source": "X @xnglng1429（Grok 搜索）",
-      "source_url": "https://x.com/xnglng1429/status/2131357175587262955",
-      "found_at": "2026-12-11T11:55:24+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-18T11:53:47+00:00"
+  "updated_at": "2026-12-18T12:29:03+00:00"
 }
