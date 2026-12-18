@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "CM4J9D",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7715015574035631386",
+      "found_at": "2026-12-17T23:57:27+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "NW6Y54",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -28,7 +36,9 @@
       "code": "T7LHWN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-17T17:53:44+00:00"
+      "found_at": "2026-12-17T17:53:44+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
     },
     {
       "code": "MJ83NW",
@@ -919,5 +929,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-17T23:04:29+00:00"
+  "updated_at": "2026-12-18T00:00:11+00:00"
 }
