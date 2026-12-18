@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "P9JL6J",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-18T16:22:15.276188+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "N5S6TU",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -937,5 +945,5 @@
       "found_at": "2026-12-11T16:36:06+00:00"
     }
   ],
-  "updated_at": "2026-12-18T16:04:52+00:00"
+  "updated_at": "2026-12-18T16:23:50+00:00"
 }
