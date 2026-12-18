@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "S2PKKX",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/note/7720559428521255139",
+      "found_at": "2026-12-18T20:52:50+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "4RCLBH",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720224283837992243",
+      "found_at": "2026-12-18T20:52:50+00:00",
+      "expires_at": "2026-12-31T16:00:00+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "P9JL6J",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -921,29 +937,7 @@
       "source": "X @XiaoDouH（Grok 搜索）",
       "source_url": "https://x.com/XiaoDouH/status/2131708178362667435",
       "found_at": "2026-12-12T11:10:09+00:00"
-    },
-    {
-      "code": "QTMJRM",
-      "source": "X @zhngzhy34239502（Grok 搜索）",
-      "source_url": "https://x.com/zhngzhy34239502/status/2131475549616832544",
-      "found_at": "2026-12-11T19:45:46+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DM655A",
-      "source": "X @Wu_Chuxuan（Grok 搜索）",
-      "source_url": "https://x.com/Wu_Chuxuan/status/2131458187991920814",
-      "found_at": "2026-12-11T18:36:47+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DD25FR",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-11T16:36:06+00:00"
     }
   ],
-  "updated_at": "2026-12-18T16:23:50+00:00"
+  "updated_at": "2026-12-18T20:53:42+00:00"
 }
