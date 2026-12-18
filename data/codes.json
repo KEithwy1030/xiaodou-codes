@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "T99HUM",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-18T07:01:31.157159+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "HFSSVN",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -921,5 +929,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-18T06:53:22+00:00"
+  "updated_at": "2026-12-18T07:04:32+00:00"
 }
