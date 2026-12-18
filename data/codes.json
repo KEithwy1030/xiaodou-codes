@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "N5S6TU",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-18T16:03:01.428898+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "T3LK5P",
+      "source": "X @k68iq（Grok 搜索）",
+      "source_url": "https://x.com/k68iq/status/2133950611356090532",
+      "found_at": "2026-12-18T15:40:47+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "68WCQX",
       "source": "qiangsi（weibo）",
       "source_url": "https://x.com/huiyesaite_2/status/2127276141799256283",
@@ -921,5 +937,5 @@
       "found_at": "2026-12-11T16:36:06+00:00"
     }
   ],
-  "updated_at": "2026-12-18T15:19:56+00:00"
+  "updated_at": "2026-12-18T16:04:52+00:00"
 }
