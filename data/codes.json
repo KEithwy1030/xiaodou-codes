@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "AM4PHP",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-19T06:00:42+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "Q5E4CH",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1027,5 +1035,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-19T04:03:39+00:00"
+  "updated_at": "2026-12-19T06:09:09+00:00"
 }
