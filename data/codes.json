@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "RKKGVE",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-19T06:37:16.768209+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "EYF5PX",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1059,5 +1067,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-19T06:24:07+00:00"
+  "updated_at": "2026-12-19T06:38:54+00:00"
 }
