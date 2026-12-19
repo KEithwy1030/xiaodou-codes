@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "EYF5PX",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-19T06:22:19+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "AM4PHP",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1051,5 +1059,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-19T06:19:24+00:00"
+  "updated_at": "2026-12-19T06:24:07+00:00"
 }
