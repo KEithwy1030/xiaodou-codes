@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YTR3GX",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-19T18:35:52+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "ZBJ455",
       "source": "X @Jfliu3（Grok 搜索）",
       "source_url": "https://x.com/Jfliu3/status/2134306104209444911",
@@ -1029,29 +1037,7 @@
       "found_at": "2026-12-12T18:44:05+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "A5323N",
-      "source": "X @jiangfengwhu202（Grok 搜索）",
-      "source_url": "https://x.com/jiangfengwhu202/status/2131781896820629831",
-      "found_at": "2026-12-12T16:03:05+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "2N6MSL",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-12T15:59:47+00:00"
-    },
-    {
-      "code": "MPDXG5",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-12T15:35:59+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-19T15:19:31+00:00"
+  "updated_at": "2026-12-19T18:39:20+00:00"
 }
