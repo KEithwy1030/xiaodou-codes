@@ -9,6 +9,22 @@
       "expires_exact": true
     },
     {
+      "code": "MH7P3A",
+      "source": "X @linjulipmxz（Grok 搜索）",
+      "source_url": "https://x.com/linjulipmxz/status/2134154464684851274",
+      "found_at": "2026-12-19T05:10:49+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "D864ES",
+      "source": "X @Gotougefk（Grok 搜索）",
+      "source_url": "https://x.com/Gotougefk/status/2134146790870167627",
+      "found_at": "2026-12-19T04:40:20+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "Q5E4CH",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1035,5 +1051,5 @@
       "found_at": "2026-12-12T11:10:09+00:00"
     }
   ],
-  "updated_at": "2026-12-19T06:09:09+00:00"
+  "updated_at": "2026-12-19T06:19:24+00:00"
 }
