@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "V6SPP9",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-20T08:20:42.326648+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "QBMS59",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1071,5 +1079,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-20T07:14:18+00:00"
+  "updated_at": "2026-12-20T08:24:53+00:00"
 }
