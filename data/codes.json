@@ -1,6 +1,38 @@
 {
   "codes": [
     {
+      "code": "PT5B35",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720149348608118067",
+      "found_at": "2026-12-20T17:48:19+00:00",
+      "expires_at": "2026-12-31T16:00:10+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "JZ254H",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720586928302689536",
+      "found_at": "2026-12-20T17:48:19+00:00",
+      "expires_at": "2026-12-31T16:00:06+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "C5E3L8",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720556205478776107",
+      "found_at": "2026-12-20T17:48:19+00:00",
+      "expires_at": "2026-12-31T16:00:03+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "5X654Q",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720587582849043766",
+      "found_at": "2026-12-20T17:48:19+00:00",
+      "expires_at": "2026-12-31T16:00:07+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "NBBWGS",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1045,39 +1077,7 @@
       "found_at": "2026-12-13T22:23:46+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "2G7XUL",
-      "source": "X @Worldwide2060（Grok 搜索）",
-      "source_url": "https://x.com/Worldwide2060/status/2132146124857434163",
-      "found_at": "2026-12-13T16:10:24+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "MZSP63",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-13T13:23:31+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "22ZTMY",
-      "source": "GitHub 公开分享页",
-      "source_url": "https://github.com/JianJjian/xiaodou-codes-share",
-      "found_at": "2026-12-13T09:31:58+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "6Z682A",
-      "source": "GitHub 公开分享页",
-      "source_url": "https://github.com/JianJjian/xiaodou-codes-share",
-      "found_at": "2026-12-13T09:31:58+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-20T08:54:47+00:00"
+  "updated_at": "2026-12-20T17:50:26+00:00"
 }
