@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "MWQT39",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-21T01:24:52+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2YQ55L",
       "source": "NodeSeek（Keenable 搜索）",
       "source_url": "https://nodeseek.com/post-1144143-1",
@@ -1111,5 +1119,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T00:24:23+00:00"
+  "updated_at": "2026-12-21T01:29:28+00:00"
 }
