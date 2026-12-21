@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "HG74V3",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/note/7721539038084579510",
+      "found_at": "2026-12-21T22:43:55+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "C5NDTB",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7721664889592319258",
+      "found_at": "2026-12-21T22:43:55+00:00",
+      "expires_at": "2026-12-31T16:00:05+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "LSP8MM",
       "source": "nyboys（X @网友报码)",
       "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
@@ -1061,47 +1077,7 @@
       "found_at": "2026-12-15T03:03:33+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "2ALNXQ",
-      "source": "LINUX DO（Keenable 搜索）",
-      "source_url": "https://linux.do/t/topic/3362380/1",
-      "found_at": "2026-12-14T17:45:14+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "DY3EFB",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-14T16:19:18+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "6WUQSU",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T15:59:06+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "VCEJJJ",
-      "source": "X @solstice0808（Grok 搜索）",
-      "source_url": "https://x.com/solstice0808/status/2132504132552741233",
-      "found_at": "2026-12-14T15:52:59+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "X2DBD6",
-      "source": "X @jawbww（Grok 搜索）",
-      "source_url": "https://x.com/jawbww/status/2132501674271158467",
-      "found_at": "2026-12-14T15:43:13+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T15:26:46+00:00"
+  "updated_at": "2026-12-21T22:45:26+00:00"
 }
