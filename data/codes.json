@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "FFAZ7A",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-21T13:53:10.007654+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "SZMCZU",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1063,5 +1071,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T13:39:49+00:00"
+  "updated_at": "2026-12-21T13:54:42+00:00"
 }
