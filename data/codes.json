@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "VN9BYS",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-21T09:45:26+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "TV6659",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1069,39 +1077,7 @@
       "found_at": "2026-12-14T10:23:33+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "B45SKD",
-      "source": "X @dong4613（Grok 搜索）",
-      "source_url": "https://x.com/dong4613/status/2132410383914963017",
-      "found_at": "2026-12-14T09:40:28+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "KNL4WD",
-      "source": "X @dong4613（Grok 搜索）",
-      "source_url": "https://x.com/dong4613/status/2132410383914963017",
-      "found_at": "2026-12-14T09:40:28+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "NJ8LQ7",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-14T09:39:51.626625+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "7HCG9F",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T08:41:03+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T08:14:26+00:00"
+  "updated_at": "2026-12-21T09:49:31+00:00"
 }
