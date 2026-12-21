@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "YZWT3Y",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-21T03:26:22.982849+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "5LNBL6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1085,23 +1093,7 @@
       "found_at": "2026-12-14T06:14:38+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "FMHA6V",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T02:55:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "V4BLJ5",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T02:34:03+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T02:19:36+00:00"
+  "updated_at": "2026-12-21T03:29:22+00:00"
 }
