@@ -1,6 +1,38 @@
 {
   "codes": [
     {
+      "code": "LSP8MM",
+      "source": "nyboys（X @网友报码)",
+      "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
+      "found_at": "2026-12-21T17:06:32+08:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "5K682N",
+      "source": "nyboys（X @网友报码)",
+      "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
+      "found_at": "2026-12-21T17:06:31+08:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "KVU6TU",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7720953956100312363",
+      "found_at": "2026-12-21T15:23:38+00:00",
+      "expires_at": "2026-12-31T16:00:01+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "5LYXJJ",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7721553122816892755",
+      "found_at": "2026-12-21T15:23:38+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "D8LNJU",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1069,15 +1101,7 @@
       "found_at": "2026-12-14T15:43:13+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "K9US7M",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-14T14:17:13.569029+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T14:14:42+00:00"
+  "updated_at": "2026-12-21T15:26:46+00:00"
 }
