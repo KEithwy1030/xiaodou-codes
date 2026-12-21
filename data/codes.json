@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "HLESCL",
+      "source": "本站网友回传",
+      "source_url": "https://www.xiaodouzhinan.com/",
+      "found_at": "2026-12-21T07:53:05.389551+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "D99JKZ",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/note/7721507491205049427",
@@ -1085,23 +1093,7 @@
       "found_at": "2026-12-14T08:41:03+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "VA6VZF",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T07:14:05+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "XA75G3",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-14T06:14:38+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T06:09:29+00:00"
+  "updated_at": "2026-12-21T07:54:14+00:00"
 }
