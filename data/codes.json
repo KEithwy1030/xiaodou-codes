@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "2YQ55L",
+      "source": "NodeSeek（Keenable 搜索）",
+      "source_url": "https://nodeseek.com/post-1144143-1",
+      "found_at": "2026-12-21T00:00:30+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2WYHJV",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1093,15 +1101,7 @@
       "found_at": "2026-12-14T01:47:38+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "YV5UFY",
-      "source": "X @WL263096（Grok 搜索）",
-      "source_url": "https://x.com/WL263096/status/2132240087111057825",
-      "found_at": "2026-12-13T22:23:46+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-20T21:04:18+00:00"
+  "updated_at": "2026-12-21T00:14:20+00:00"
 }
