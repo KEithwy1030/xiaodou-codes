@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "TV6659",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-21T08:10:31+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "HLESCL",
       "source": "本站网友回传",
       "source_url": "https://www.xiaodouzhinan.com/",
@@ -1095,5 +1103,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T07:54:14+00:00"
+  "updated_at": "2026-12-21T08:14:26+00:00"
 }
