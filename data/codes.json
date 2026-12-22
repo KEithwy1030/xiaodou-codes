@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "BF7T7Q",
+      "source": "X @uriah_saroyan（Grok 搜索）",
+      "source_url": "https://x.com/uriah_saroyan/status/2135445417609547949",
+      "found_at": "2026-12-22T18:40:36+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "7DPVC2",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1095,5 +1103,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-22T17:56:21+00:00"
+  "updated_at": "2026-12-22T19:27:02+00:00"
 }
