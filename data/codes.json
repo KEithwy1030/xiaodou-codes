@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "J7QHKK",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-22T17:41:53+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "9Z2QMC",
       "source": "nyboys（X @网友报码)",
       "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
@@ -1087,5 +1095,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-22T14:27:43+00:00"
+  "updated_at": "2026-12-22T17:47:18+00:00"
 }
