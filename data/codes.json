@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "DA89TF",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-22T01:18:16+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "HHXBNU",
       "source": "X @JisorMind（Grok 搜索）",
       "source_url": "https://x.com/JisorMind/status/2135160323556655370",
@@ -1087,5 +1095,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-22T00:25:14+00:00"
+  "updated_at": "2026-12-22T01:20:09+00:00"
 }
