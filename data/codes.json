@@ -17,6 +17,12 @@
       "expires_exact": true
     },
     {
+      "code": "LUZ3BB",
+      "source": "X @BoleInChina（Grok 搜索）",
+      "source_url": "https://x.com/BoleInChina/status/2135208041180250224",
+      "found_at": "2026-12-22T02:57:21+00:00"
+    },
+    {
       "code": "FML9FY",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1059,57 +1065,7 @@
       "found_at": "2026-12-15T10:25:23.118612+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "N9RAFA",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T07:18:01+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8KK6RV",
-      "source": "X @bvipone（Grok 搜索）",
-      "source_url": "https://x.com/bvipone/status/2132729773680120100",
-      "found_at": "2026-12-15T06:49:36+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "5D4JKW",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T06:16:05+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "LMSGS8",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T06:10:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "4HTXNY",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-15T04:57:55.045148+00:00"
-    },
-    {
-      "code": "D2NJOP",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T04:52:51+00:00"
-    },
-    {
-      "code": "SJS6XH",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T04:52:29+00:00"
     }
   ],
-  "updated_at": "2026-12-22T03:20:12+00:00"
+  "updated_at": "2026-12-22T08:26:29+00:00"
 }
