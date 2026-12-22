@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "9Z2QMC",
+      "source": "nyboys（X @网友报码)",
+      "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
+      "found_at": "2026-12-22T14:28:57+08:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "G8JWNW",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -1057,23 +1065,7 @@
       "found_at": "2026-12-15T11:08:35+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "5WMG5R",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-15T10:40:19+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "54WM3S",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-15T10:25:23.118612+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-22T08:41:12+00:00"
+  "updated_at": "2026-12-22T10:50:51+00:00"
 }
