@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "HHXBNU",
+      "source": "X @JisorMind（Grok 搜索）",
+      "source_url": "https://x.com/JisorMind/status/2135160323556655370",
+      "found_at": "2026-12-21T23:47:45+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "HG74V3",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/note/7721539038084579510",
@@ -1079,5 +1087,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-21T22:45:26+00:00"
+  "updated_at": "2026-12-22T00:25:14+00:00"
 }
