@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "X6K3MH",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722022013644429233",
+      "found_at": "2026-12-23T22:10:25+00:00",
+      "expires_at": "2026-12-31T16:00:04+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "TC8BM7",
       "source": "X @eddyshi（Grok 搜索）",
       "source_url": "https://x.com/eddyshi/status/2135757983082840520",
@@ -965,37 +973,7 @@
       "source": "公共接力码池（网友分享）",
       "source_url": "https://qiangsi.github.io/xiaodou-codes/",
       "found_at": "2026-12-17T01:28:08+00:00"
-    },
-    {
-      "code": "NDUR9F",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-16T17:08:02+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "NU7YH2",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7719849840598977846",
-      "found_at": "2026-12-16T15:52:21+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "9H86RF",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-16T15:46:33.151384+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "BFMH0Q",
-      "source": "X @Minibean1121（Grok 搜索）",
-      "source_url": "https://x.com/Minibean1121/status/2133222592282861814",
-      "found_at": "2026-12-16T15:27:54+00:00"
     }
   ],
-  "updated_at": "2026-12-23T15:27:51+00:00"
+  "updated_at": "2026-12-23T22:12:08+00:00"
 }
