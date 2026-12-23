@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "UGYUY8",
+      "source": "X @Audis1974439（Grok 搜索）",
+      "source_url": "https://x.com/Audis1974439/status/2135681404222488998",
+      "found_at": "2026-12-23T10:18:20+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "W7JYEB",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -971,23 +979,7 @@
       "found_at": "2026-12-16T10:39:15.947847+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "89KEXY",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://activity.doubao.com/ug/invite-share/M-89KEXY",
-      "found_at": "2026-12-16T10:23:25+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "C2D234",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://activity.doubao.com/ug/invite-share/M-C2D234",
-      "found_at": "2026-12-16T10:23:25+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-23T09:47:09+00:00"
+  "updated_at": "2026-12-23T10:28:16+00:00"
 }
