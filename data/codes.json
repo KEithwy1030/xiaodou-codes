@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "RR78JN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-23T01:09:18+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "BF7T7Q",
       "source": "X @uriah_saroyan（Grok 搜索）",
       "source_url": "https://x.com/uriah_saroyan/status/2135445417609547949",
@@ -1077,31 +1085,7 @@
       "found_at": "2026-12-16T01:29:14+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "WBAYTA",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-16T00:18:38.269209+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "N52MEL",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-15T22:34:36.318463+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "EBKHP3",
-      "source": "NodeSeek（Keenable 搜索）",
-      "source_url": "https://nodeseek.com/post-1132872-1",
-      "found_at": "2026-12-15T21:29:34+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-22T19:27:02+00:00"
+  "updated_at": "2026-12-23T01:11:34+00:00"
 }
