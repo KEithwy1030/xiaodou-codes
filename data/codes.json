@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "TC8BM7",
+      "source": "X @eddyshi（Grok 搜索）",
+      "source_url": "https://x.com/eddyshi/status/2135757983082840520",
+      "found_at": "2026-12-23T15:22:38+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "QMPB3P",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -989,5 +997,5 @@
       "found_at": "2026-12-16T15:27:54+00:00"
     }
   ],
-  "updated_at": "2026-12-23T15:17:12+00:00"
+  "updated_at": "2026-12-23T15:27:51+00:00"
 }
