@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "PW4Z48",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-23T12:15:23+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "UGYUY8",
       "source": "X @Audis1974439（Grok 搜索）",
       "source_url": "https://x.com/Audis1974439/status/2135681404222488998",
@@ -971,15 +979,7 @@
       "found_at": "2026-12-16T14:24:30+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "YXST6L",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-16T10:39:15.947847+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-23T10:28:16+00:00"
+  "updated_at": "2026-12-23T12:16:51+00:00"
 }
