@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "5HV4XV",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-24T18:37:50+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "BA44DX",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/video/7720150920369098022",
@@ -987,23 +995,7 @@
       "found_at": "2026-12-17T20:42:21+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "T7LHWN",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-17T17:53:44+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "MJ83NW",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-17T16:50:40.996291+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T16:47:23+00:00"
+  "updated_at": "2026-12-24T18:43:03+00:00"
 }
