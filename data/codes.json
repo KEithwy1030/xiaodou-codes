@@ -25,6 +25,14 @@
       "expires_exact": true
     },
     {
+      "code": "8DFQY3",
+      "source": "X @pengjiayou（Grok 搜索）",
+      "source_url": "https://x.com/pengjiayou/status/2136182582484390145",
+      "found_at": "2026-12-24T19:29:50+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "YVTT55",
       "source": "X @xiaoyu0827a（Grok 搜索）",
       "source_url": "https://x.com/xiaoyu0827a/status/2136175769550553352",
@@ -1021,5 +1029,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T21:43:38+00:00"
+  "updated_at": "2026-12-24T22:28:42+00:00"
 }
