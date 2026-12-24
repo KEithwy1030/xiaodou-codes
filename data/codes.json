@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "KJY5WD",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-24T10:17:35+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CMRFTB",
       "source": "X @9w9SnLe6Rp4vviG（Grok 搜索）",
       "source_url": "https://x.com/9w9SnLe6Rp4vviG/status/2135994270691774523",
@@ -987,5 +995,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T07:27:15+00:00"
+  "updated_at": "2026-12-24T10:22:16+00:00"
 }
