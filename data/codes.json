@@ -1,6 +1,30 @@
 {
   "codes": [
     {
+      "code": "QY5WLR",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722702543901461800",
+      "found_at": "2026-12-24T21:40:51+00:00",
+      "expires_at": "2026-12-31T16:00:01+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "D9EWKY",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722667899932413258",
+      "found_at": "2026-12-24T21:40:51+00:00",
+      "expires_at": "2026-12-31T16:00:05+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "4Q5W3U",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722704677292313894",
+      "found_at": "2026-12-24T21:40:51+00:00",
+      "expires_at": "2026-12-31T16:00:08+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "YVTT55",
       "source": "X @xiaoyu0827a（Grok 搜索）",
       "source_url": "https://x.com/xiaoyu0827a/status/2136175769550553352",
@@ -995,23 +1019,7 @@
       "found_at": "2026-12-17T22:40:19+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "YJWG3Q",
-      "source": "X @noe60070375（Grok 搜索）",
-      "source_url": "https://x.com/noe60070375/status/2133678080548044855",
-      "found_at": "2026-12-17T21:37:50+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "LK6VNT",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7720202375928480463",
-      "found_at": "2026-12-17T20:42:21+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T19:28:23+00:00"
+  "updated_at": "2026-12-24T21:43:38+00:00"
 }
