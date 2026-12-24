@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "DWV2U7",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-24T03:19:31+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "ADD4KG",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-24T03:19:31+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "WKQC6G",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -939,14 +955,6 @@
       "expires_exact": true
     },
     {
-      "code": "QHB963",
-      "source": "nyboys（X @网友报码)",
-      "source_url": "https://raw.githubusercontent.com/nyboyscn-del/xiaodou-radar/main/codes.json",
-      "found_at": "2026-12-17T11:06:29+08:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
       "code": "N6M7SL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -959,29 +967,7 @@
       "found_at": "2026-12-17T05:18:00+00:00",
       "expires_at": "2027-01-14T08:39:05+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "39TX33",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-17T02:49:28+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "ZKQ6CV",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-17T01:30:21+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "81RAP0",
-      "source": "公共接力码池（网友分享）",
-      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
-      "found_at": "2026-12-17T01:28:08+00:00"
     }
   ],
-  "updated_at": "2026-12-24T01:21:30+00:00"
+  "updated_at": "2026-12-24T03:21:50+00:00"
 }
