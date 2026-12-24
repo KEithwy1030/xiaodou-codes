@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "CMRFTB",
+      "source": "X @9w9SnLe6Rp4vviG（Grok 搜索）",
+      "source_url": "https://x.com/9w9SnLe6Rp4vviG/status/2135994270691774523",
+      "found_at": "2026-12-24T07:01:33+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "E8GJNL",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -977,21 +985,7 @@
       "found_at": "2026-12-17T14:04:28+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "N6M7SL",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-17T06:48:47+00:00"
-    },
-    {
-      "code": "MRXX47",
-      "source": "X @NkaNkOMG（Grok 搜索）",
-      "source_url": "https://x.com/NkaNkOMG/status/2133431494743920877",
-      "found_at": "2026-12-17T05:18:00+00:00",
-      "expires_at": "2027-01-14T08:39:05+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T05:17:13+00:00"
+  "updated_at": "2026-12-24T07:27:15+00:00"
 }
