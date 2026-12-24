@@ -9,6 +9,14 @@
       "expires_exact": true
     },
     {
+      "code": "Y9BKVH",
+      "source": "X @0xaitj（Grok 搜索）",
+      "source_url": "https://x.com/0xaitj/status/2135951192622837776",
+      "found_at": "2026-12-24T04:10:23+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "DWV2U7",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -977,5 +985,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-24T04:12:40+00:00"
+  "updated_at": "2026-12-24T04:28:01+00:00"
 }
