@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "WKQC6G",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-24T01:17:43+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "X6K3MH",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/video/7722022013644429233",
@@ -975,5 +983,5 @@
       "found_at": "2026-12-17T01:28:08+00:00"
     }
   ],
-  "updated_at": "2026-12-23T22:12:08+00:00"
+  "updated_at": "2026-12-24T01:21:30+00:00"
 }
