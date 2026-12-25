@@ -1,6 +1,46 @@
 {
   "codes": [
     {
+      "code": "Z4S87L",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/note/7723161452270239849",
+      "found_at": "2026-12-25T21:15:51+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "YPPE7X",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722771215772863771",
+      "found_at": "2026-12-25T21:15:51+00:00",
+      "expires_at": "2026-12-31T16:00:00+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "UTUYL5",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/note/7723225463472922954",
+      "found_at": "2026-12-25T21:15:51+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "7EZSH4",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722808068333139642",
+      "found_at": "2026-12-25T21:15:51+00:00",
+      "expires_at": "2026-12-31T15:59:58+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "2C2TMD",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722779984338636082",
+      "found_at": "2026-12-25T21:15:51+00:00",
+      "expires_at": "2026-12-31T16:00:08+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "Z5TDTP",
       "source": "X @Josiahdeng（Grok 搜索）",
       "source_url": "https://x.com/Josiahdeng/status/2136484500842689019",
@@ -923,23 +963,7 @@
       "found_at": "2026-12-18T21:31:18.350882+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "S2PKKX",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7720559428521255139",
-      "found_at": "2026-12-18T20:52:50+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "4RCLBH",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7720224283837992243",
-      "found_at": "2026-12-18T20:52:50+00:00",
-      "expires_at": "2026-12-31T16:00:00+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-25T16:28:40+00:00"
+  "updated_at": "2026-12-25T21:17:44+00:00"
 }
