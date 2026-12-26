@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "8UP7CZ",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-26T13:00:27+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "XRL3U7",
       "source": "X @wzxnb666（Grok 搜索）",
       "source_url": "https://x.com/wzxnb666/status/2136783461193286106",
@@ -841,15 +849,7 @@
       "found_at": "2026-12-19T14:18:04.295571+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "UGKL5H",
-      "source": "X @RealCarryZ（Grok 搜索）",
-      "source_url": "https://x.com/RealCarryZ/status/2134272194104696999",
-      "found_at": "2026-12-19T12:58:38+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-26T11:33:04+00:00"
+  "updated_at": "2026-12-26T13:04:01+00:00"
 }
