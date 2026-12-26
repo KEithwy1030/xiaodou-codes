@@ -1,6 +1,30 @@
 {
   "codes": [
     {
+      "code": "SB2G4Q",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.nodeseek.com/post-1092301-1",
+      "found_at": "2026-12-26T19:10:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "3GKEM8",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://x.com/ShenW81363/status/2126217159835873719",
+      "found_at": "2026-12-26T19:10:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "2QWWVF",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://github.com/qiangsi/xiaodou-codes/issues/2",
+      "found_at": "2026-12-26T19:10:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "8SM3VW",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/note/7723274329966553315",
@@ -865,23 +889,7 @@
       "found_at": "2026-12-19T22:14:20+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "YTR3GX",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-19T18:35:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "ZBJ455",
-      "source": "X @Jfliu3（Grok 搜索）",
-      "source_url": "https://x.com/Jfliu3/status/2134306104209444911",
-      "found_at": "2026-12-19T15:13:23+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-26T14:48:02+00:00"
+  "updated_at": "2026-12-26T19:12:29+00:00"
 }
