@@ -1,6 +1,38 @@
 {
   "codes": [
     {
+      "code": "YWC6NR",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-28T01:16:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "FKRDR6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-28T01:16:49+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "F6UY5X",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-28T01:16:46+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "EE9728",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-28T01:16:34+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "2Z7HYG",
       "source": "LINUX DO（Keenable 搜索）",
       "source_url": "https://linux.do/t/topic/3440551",
@@ -763,5 +795,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-28T00:28:25+00:00"
+  "updated_at": "2026-12-28T01:17:59+00:00"
 }
