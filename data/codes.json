@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "E87WA6",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-28T13:17:23+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "VMTP5T",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -745,15 +753,7 @@
       "found_at": "2026-12-21T13:38:16.657999+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "KSTRL7",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-21T13:18:12+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-28T11:16:58+00:00"
+  "updated_at": "2026-12-28T13:21:15+00:00"
 }
