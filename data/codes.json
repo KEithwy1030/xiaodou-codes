@@ -9,6 +9,14 @@
       "expires_exact": true
     },
     {
+      "code": "FEUDPY",
+      "source": "X @celest9999（Grok 搜索）",
+      "source_url": "https://x.com/celest9999/status/2137427885950730683",
+      "found_at": "2026-12-28T05:58:14+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "5Q43V4",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -787,5 +795,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-28T06:28:58+00:00"
+  "updated_at": "2026-12-28T06:34:49+00:00"
 }
