@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "Y5K6T9",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-29T01:11:50+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "E87WA6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -689,71 +697,7 @@
       "found_at": "2026-12-22T01:18:16+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "HHXBNU",
-      "source": "X @JisorMind（Grok 搜索）",
-      "source_url": "https://x.com/JisorMind/status/2135160323556655370",
-      "found_at": "2026-12-21T23:47:45+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "HG74V3",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7721539038084579510",
-      "found_at": "2026-12-21T22:43:55+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "C5NDTB",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7721664889592319258",
-      "found_at": "2026-12-21T22:43:55+00:00",
-      "expires_at": "2026-12-31T16:00:05+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "KVU6TU",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7720953956100312363",
-      "found_at": "2026-12-21T15:23:38+00:00",
-      "expires_at": "2026-12-31T16:00:01+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "5LYXJJ",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7721553122816892755",
-      "found_at": "2026-12-21T15:23:38+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "D8LNJU",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-21T14:14:03.704919+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "FFAZ7A",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-21T13:53:10.007654+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "SZMCZU",
-      "source": "本站网友回传",
-      "source_url": "https://www.xiaodouzhinan.com/",
-      "found_at": "2026-12-21T13:38:16.657999+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-28T13:21:15+00:00"
+  "updated_at": "2026-12-29T01:13:06+00:00"
 }
