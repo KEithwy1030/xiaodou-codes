@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "XDMRN7",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-30T02:18:20+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "29GB8E",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -687,5 +695,5 @@
       "found_at": "2026-12-23T06:10:05+00:00"
     }
   ],
-  "updated_at": "2026-12-30T01:40:32+00:00"
+  "updated_at": "2026-12-30T02:20:19+00:00"
 }
