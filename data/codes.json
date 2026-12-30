@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "DMUZC5",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-30T08:05:48+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "M7F7WZ",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -711,5 +719,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-30T06:22:02+00:00"
+  "updated_at": "2026-12-30T08:11:49+00:00"
 }
