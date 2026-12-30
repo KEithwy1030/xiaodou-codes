@@ -41,6 +41,14 @@
       "expires_exact": true
     },
     {
+      "code": "TBGPXD",
+      "source": "X @linpi123456（Grok 搜索）",
+      "source_url": "https://x.com/linpi123456/status/2138224350591688897",
+      "found_at": "2026-12-30T10:43:06+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CATWK6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -753,5 +761,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-30T11:11:41+00:00"
+  "updated_at": "2026-12-30T11:22:07+00:00"
 }
