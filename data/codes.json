@@ -1,6 +1,46 @@
 {
   "codes": [
     {
+      "code": "X5XDPX",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7724590071411641627",
+      "found_at": "2026-12-30T11:08:47+00:00",
+      "expires_at": "2026-12-31T16:00:18+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "KLYZU6",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7724590480813575464",
+      "found_at": "2026-12-30T11:08:47+00:00",
+      "expires_at": "2026-12-31T16:00:18+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "C52V37",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7723079424874122506",
+      "found_at": "2026-12-30T11:08:47+00:00",
+      "expires_at": "2026-12-31T16:00:02+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "99NN4E",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7724613976327277834",
+      "found_at": "2026-12-30T11:08:47+00:00",
+      "expires_at": "2026-12-31T16:00:18+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "695ESE",
+      "source": "nyboys（X @Quora 用户)",
+      "source_url": "https://www.douyin.com/video/7722037035220913417",
+      "found_at": "2026-12-30T11:08:47+00:00",
+      "expires_at": "2026-12-31T16:00:02+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "CATWK6",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -711,29 +751,7 @@
       "found_at": "2026-12-23T12:15:23+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "UGYUY8",
-      "source": "X @Audis1974439（Grok 搜索）",
-      "source_url": "https://x.com/Audis1974439/status/2135681404222488998",
-      "found_at": "2026-12-23T10:18:20+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "W7JYEB",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T09:43:33+00:00"
-    },
-    {
-      "code": "V5QJX2",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T09:15:06+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-30T08:20:30+00:00"
+  "updated_at": "2026-12-30T11:11:41+00:00"
 }
