@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "KZ27GK",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2026-12-31T03:06:48+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "ZR8M4B",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -703,63 +711,7 @@
       "found_at": "2026-12-24T03:19:31+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "WKQC6G",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-24T01:17:43+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "X6K3MH",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7722022013644429233",
-      "found_at": "2026-12-23T22:10:25+00:00",
-      "expires_at": "2026-12-31T16:00:04+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "TC8BM7",
-      "source": "X @eddyshi（Grok 搜索）",
-      "source_url": "https://x.com/eddyshi/status/2135757983082840520",
-      "found_at": "2026-12-23T15:22:38+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "QMPB3P",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T15:14:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "UPF859",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T15:14:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "CVXG62",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T15:14:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "KF4VSL",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-23T14:16:27+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-30T13:40:57+00:00"
+  "updated_at": "2026-12-31T03:11:56+00:00"
 }
