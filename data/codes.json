@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "V2ZZ3G",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2027-01-01T11:20:21+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "3D4FBN",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -609,5 +617,5 @@
       "expires_exact": true
     }
   ],
-  "updated_at": "2027-01-01T07:51:14+00:00"
+  "updated_at": "2027-01-01T11:21:39+00:00"
 }
