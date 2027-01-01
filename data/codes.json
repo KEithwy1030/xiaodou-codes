@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "3D4FBN",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2027-01-01T05:28:04+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "HA94EY",
+      "source": "xiaodou.pro",
+      "source_url": "https://xiaodou.pro/",
+      "found_at": "2027-01-01T05:28:04+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "AYLC87",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/video/7725422307292167027",
@@ -589,15 +605,7 @@
       "found_at": "2026-12-25T11:53:20+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "7KMKRE",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-25T05:16:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2027-01-01T01:51:40+00:00"
+  "updated_at": "2027-01-01T05:30:38+00:00"
 }
