@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "9US48G",
+      "source": "公共接力码池（网友分享）",
+      "source_url": "https://qiangsi.github.io/xiaodou-codes/",
+      "found_at": "2027-01-01T16:08:24+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "G8AFJ0",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -589,23 +597,7 @@
       "found_at": "2026-12-25T21:15:51+00:00",
       "expires_at": "2026-12-31T16:00:08+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "Z5TDTP",
-      "source": "X @Josiahdeng（Grok 搜索）",
-      "source_url": "https://x.com/Josiahdeng/status/2136484500842689019",
-      "found_at": "2026-12-25T15:29:33+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "EW8T6N",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-25T14:14:44+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2027-01-01T13:40:26+00:00"
+  "updated_at": "2027-01-01T16:10:18+00:00"
 }
