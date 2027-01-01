@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "code": "SYWE26",
+      "source": "X @Sdertpikt（Grok 搜索）",
+      "source_url": "https://x.com/Sdertpikt/status/2138792839215739086",
+      "found_at": "2027-01-01T00:22:04+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "8NWXL3",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -575,87 +583,7 @@
       "found_at": "2026-12-25T01:24:04+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "QY5WLR",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7722702543901461800",
-      "found_at": "2026-12-24T21:40:51+00:00",
-      "expires_at": "2026-12-31T16:00:01+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "D9EWKY",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7722667899932413258",
-      "found_at": "2026-12-24T21:40:51+00:00",
-      "expires_at": "2026-12-31T16:00:05+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "4Q5W3U",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7722704677292313894",
-      "found_at": "2026-12-24T21:40:51+00:00",
-      "expires_at": "2026-12-31T16:00:08+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8DFQY3",
-      "source": "X @pengjiayou（Grok 搜索）",
-      "source_url": "https://x.com/pengjiayou/status/2136182582484390145",
-      "found_at": "2026-12-24T19:29:50+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "YVTT55",
-      "source": "X @xiaoyu0827a（Grok 搜索）",
-      "source_url": "https://x.com/xiaoyu0827a/status/2136175769550553352",
-      "found_at": "2026-12-24T19:02:46+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "X7RDCB",
-      "source": "X @xiaoyu0827a（Grok 搜索）",
-      "source_url": "https://x.com/xiaoyu0827a/status/2136174665651589622",
-      "found_at": "2026-12-24T18:58:23+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "5HV4XV",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-24T18:37:50+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "BA44DX",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/video/7720150920369098022",
-      "found_at": "2026-12-24T16:45:52+00:00",
-      "expires_at": "2026-12-31T16:00:03+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "5K3E78",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-24T15:18:04+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "S2MDLN",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-24T13:14:16+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2026-12-31T12:16:16+00:00"
+  "updated_at": "2027-01-01T00:50:57+00:00"
 }
