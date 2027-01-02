@@ -1,6 +1,20 @@
 {
   "codes": [
     {
+      "code": "LT7GAB",
+      "source": "Keenable 搜索",
+      "source_url": "https://instagram.com/p/DhsNi5sD4eI",
+      "found_at": "2027-01-02T10:55:46+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "SERVED",
+      "source": "Keenable 搜索",
+      "source_url": "https://instagram.com/p/DhsNi5sD4eI",
+      "found_at": "2027-01-02T10:55:46+00:00"
+    },
+    {
       "code": "3U42NP",
       "source": "xiaodou.pro",
       "source_url": "https://xiaodou.pro/",
@@ -535,71 +549,7 @@
       "found_at": "2026-12-26T19:10:54+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "8SM3VW",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7723274329966553315",
-      "found_at": "2026-12-26T14:45:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "7CTBAR",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7723234314750761039",
-      "found_at": "2026-12-26T14:45:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "4R8AQQ",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7723463659824942379",
-      "found_at": "2026-12-26T14:45:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "2NJP55",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://www.douyin.com/note/7723366630834644570",
-      "found_at": "2026-12-26T14:45:52+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "NQU3QB",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-26T13:38:41+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "8UP7CZ",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-26T13:00:27+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "XRL3U7",
-      "source": "X @wzxnb666（Grok 搜索）",
-      "source_url": "https://x.com/wzxnb666/status/2136783461193286106",
-      "found_at": "2026-12-26T11:17:31+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
-    },
-    {
-      "code": "EAD7KR",
-      "source": "nyboys（X @Quora 用户)",
-      "source_url": "https://tieba.baidu.com/p/11332964924",
-      "found_at": "2026-12-26T07:45:51+00:00",
-      "expires_at": "2027-12-30T15:59:59+00:00",
-      "expires_exact": true
     }
   ],
-  "updated_at": "2027-01-02T04:20:33+00:00"
+  "updated_at": "2027-01-02T17:51:38+00:00"
 }
