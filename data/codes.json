@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "code": "6RHXTR",
+      "source": "qiangsi（weibo）",
+      "source_url": "https://x.com/doubaowudi/status/2125199754799775890",
+      "found_at": "2027-01-02T02:59:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
+      "code": "ZH3ZJK",
+      "source": "qiangsi（weibo）",
+      "source_url": "https://x.com/doubaowudi/status/2125199754799775890",
+      "found_at": "2027-01-02T02:59:54+00:00",
+      "expires_at": "2027-12-30T15:59:59+00:00",
+      "expires_exact": true
+    },
+    {
       "code": "6NGUS9",
       "source": "nyboys（X @Quora 用户)",
       "source_url": "https://www.douyin.com/video/7725416177519195554",
@@ -559,13 +575,7 @@
       "found_at": "2026-12-26T07:45:51+00:00",
       "expires_at": "2027-12-30T15:59:59+00:00",
       "expires_exact": true
-    },
-    {
-      "code": "FT6U0P",
-      "source": "xiaodou.pro",
-      "source_url": "https://xiaodou.pro/",
-      "found_at": "2026-12-26T00:50:55+00:00"
     }
   ],
-  "updated_at": "2027-01-01T22:51:34+00:00"
+  "updated_at": "2027-01-02T03:05:51+00:00"
 }
